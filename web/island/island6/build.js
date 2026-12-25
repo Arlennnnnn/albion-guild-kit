@@ -1,6 +1,6 @@
 // 建筑拼装器：把盒子、圆柱、坡屋顶拼成一整块网格，附带颜色和材质编号
 import*as T from'../three.module.min.js?v=r170';
-import{rng}from'./world.js?v=fa7d689bd3';
+import{rng}from'./world.js?v=0ba7eeff51';
 export const K={plain:0,roof:1,stone:2,plaster:3,wood:4,cloth:5,glow:6};
 export const P={ivory:'#f3ead6',plaster:'#f7efdd',stone:'#cfc6b4',dark:'#a99f90',wood:'#7a5236',woodD:'#573a28',tile:'#dd7146',tile2:'#cf5f3c',tile3:'#e58a55',red:'#c8313a',redD:'#a3242f',gold:'#e9b84a',glass:'#3f6383',teal:'#4c9c94',cream:'#fff6e2',iron:'#4b5058'};
 const X=new T.Matrix4(),Q=new T.Quaternion(),E=new T.Euler(),V=new T.Vector3(),C=new T.Color(),NM=new T.Matrix3();

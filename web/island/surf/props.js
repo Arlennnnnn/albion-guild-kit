@@ -1,5 +1,5 @@
 // 冲浪手、冲浪板、椰树、石头、旗子的造型
-import{T}from'./engine.js?v=fa7d689bd3';
+import{T}from'./engine.js?v=0ba7eeff51';
 export const V=(x,y,z)=>new T.Vector3(x,y,z);const TAU=Math.PI*2,rgb=h=>{const c=new T.Color(h);if(!T.ColorManagement.enabled&&typeof h!=='object')c.convertSRGBToLinear();return[c.r,c.g,c.b]};
 // 收集几何，带颜色和材质号（0 普通 1 湿胶衣 2 板面 3 印标志 5 皮肤），一次合并
 export class Bag{constructor(){this.p=[];this.n=[];this.c=[];this.m=[];this.u=[];this.i=[]}

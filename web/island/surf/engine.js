@@ -1,7 +1,7 @@
 // 冲浪场景的渲染底座：天空、浪、飞沫、海滩、后期。gfx.js 只管画，不管玩法
 import*as T from'../three.module.min.js?v=r170';
-import*as W from'./wave.js?v=fa7d689bd3';
-import{COMMON,SURF,WATER_VS,WATER_FS,SPRAY_VS,SPRAY_FS,OBJ_VS,OBJ_FS,SAND_FS,TRAIL_VS,TRAIL_FS,SHEET_VS,SHEET_FS,FAN_VS,SKY_FS,SKY_ISLE_FS,TONE,FOAM_FS,NORM_FS}from'./glsl.js?v=fa7d689bd3';
+import*as W from'./wave.js?v=0ba7eeff51';
+import{COMMON,SURF,WATER_VS,WATER_FS,SPRAY_VS,SPRAY_FS,OBJ_VS,OBJ_FS,SAND_FS,TRAIL_VS,TRAIL_FS,SHEET_VS,SHEET_FS,FAN_VS,SKY_FS,SKY_ISLE_FS,TONE,FOAM_FS,NORM_FS}from'./glsl.js?v=0ba7eeff51';
 export{T,W};
 export const SUN=new T.Vector3(.46,.36,-.81).normalize(),SUNC=new T.Color(3.6,3.0,2.25);
 /* 阳光方向的影子贴图，只画人和板 */

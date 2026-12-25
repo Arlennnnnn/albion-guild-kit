@@ -1,6 +1,6 @@
 // 冲浪玩法：一片海、一道接一道的大浪，随便往哪冲。人贴着浪面走（和着色器同一张截面表），冲过浪顶就飞出去
-import{T,W}from'./engine.js?v=fa7d689bd3';
-import{V,surfer,shore,logoTex}from'./props.js?v=fa7d689bd3';
+import{T,W}from'./engine.js?v=0ba7eeff51';
+import{V,surfer,shore,logoTex}from'./props.js?v=0ba7eeff51';
 const cl=(v,a,b)=>Math.min(b,Math.max(a,v)),mix=(a,b,t)=>a+(b-a)*t,ss=(a,b,x)=>{const t=cl((x-a)/(b-a),0,1);return t*t*(3-2*t)},wrap=a=>Math.atan2(Math.sin(a),Math.cos(a)),{C,GAP,FL,BL,FR,BK}=W,TAU=Math.PI*2,rn=()=>Math.random()-.5;
 export function game(E,hud,bin){E.U.uLg.value=logoTex();const S=surfer(E,bin),SH=E.embed?null:shore(E),EM=E.embed,U=E.U,cam=E.cam,WS=E.WS,keys=new Set(),LIVES=3;
  const st={mode:'menu',t:0,x:0,z:0,xp:0,w:WS[1],u:0,e:20,th:0,v:12,air:null,score:0,pend:0,mult:1,combo:-9,tube:0,tubeT:0,best:0,dead:0,wet:0,time:0,turn:0,lives:LIVES,p:0,side:1};

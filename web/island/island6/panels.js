@@ -28,6 +28,7 @@ MASS记录|MASS紀錄|MASS History|ประวัติ MASS|MASS 기록|Lịch
 经典版|經典版|Classic site|เว็บแบบเดิม|클래식 버전|Bản cổ điển
 换回经典版成员站，这台电脑以后默认打开它|換回經典版成員站，這台電腦以後預設開啟它|Switch to the classic site and open it by default on this computer|กลับไปใช้เว็บแบบเดิม และเปิดเป็นค่าเริ่มต้นบนเครื่องนี้|클래식 버전으로 전환하고 이 컴퓨터의 기본값으로 사용|Chuyển về bản cổ điển và mặc định mở trên máy này
 语言|語言|Language|ภาษา|언어|Ngôn ngữ
+选择语言|選擇語言|Choose your language|เลือกภาษา|언어 선택|Chọn ngôn ngữ
 语言没有保存成功，请重试|語言沒有儲存成功，請重試|Couldn't save the language, please try again|บันทึกภาษาไม่สำเร็จ ลองอีกครั้ง|언어를 저장하지 못했습니다. 다시 시도해 주세요|Chưa lưu được ngôn ngữ, hãy thử lại
 今日待办|今日待辦|Today|วันนี้|오늘 할 일|Việc hôm nay
 正在读取 MASS…|正在讀取 MASS…|Loading MASS…|กำลังโหลด MASS…|MASS 불러오는 중…|Đang tải MASS…
@@ -384,6 +385,11 @@ if(LIVE){
  LV.expired=()=>{if(LV.gone)return;LV.gone=1;gate('登录已过期','<p>重新登录后回到这一页，会自动继续。</p>'+LOGIN);back()};
  let ses=null;for(let k=0;;k++){try{ses=await API('session');break}catch(e){gate('连不上服务器','<p>'+e.message+'。会自动重试，也可以马上再试一次。</p><button type="button" data-rt>重试</button>');await new Promise(ok=>{const t=setTimeout(ok,6000);document.querySelector('[data-rt]').onclick=()=>{clearTimeout(t);ok()}})}}document.getElementById('liveGate')?.remove();
  if(!ses||!ses.logged){LV.gone=1;gate('请先登录','<p>登录后回到这一页，会自动进岛。</p>'+LOGIN);back();await new Promise(()=>{})}
+ // 从没选过语言的成员：原版页面会一直停在选语言，内嵌页打不开。在这里先选好再进岛
+ if(ses.viewer&&!ses.viewer.lang){document.head.insertAdjacentHTML('beforeend','<style>#liveGate .lg{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:16px}#liveGate .lg button{margin:0}#liveGate .lg button:disabled{opacity:.5}</style>');
+  gate('选择语言',`<p id="lgMsg" role="status">${lang().startsWith('zh')?'Choose your language':''}</p><div class="lg">${Object.entries(LANGS).map(([k,n])=>`<button type="button" lang="${k}" data-lg="${k}">${n}</button>`).join('')}</div>`);
+  const box=document.querySelector('#liveGate .lg'),bs=[...box.children];(bs.find(b=>b.dataset.lg===lang())||bs[0]).focus();
+  await new Promise(ok=>{box.onclick=async e=>{const b=e.target.closest('[data-lg]');if(!b)return;const c=b.dataset.lg;setLang(c);bs.forEach(x=>x.disabled=true);try{await API('language',{lang:c});ses.viewer.lang=c;document.getElementById('liveGate').remove();ok()}catch(x){if(LV.gone)return;bs.forEach(y=>y.disabled=false);$('lgMsg').textContent=T('语言没有保存成功，请重试');b.focus()}}})}
  LV.name=(ses.viewer&&ses.viewer.name)||'';if(ses.viewer&&ses.viewer.lang&&ses.viewer.lang!==lang())setLang(ses.viewer.lang);
  const T0=['mass-weapons','mass','card-styles','summary','coin','guild-battles?grouping=saved','cards','honors'];
  const R=await Promise.all(T0.map(p=>API(p).catch(e=>({__err:e.message}))));LV.err=T0.filter((p,i)=>R[i]&&R[i].__err).map((p,i)=>p);if(/没开放/.test((R[T0.indexOf('cards')]||{}).__err||''))document.head.insertAdjacentHTML('beforeend','<style>[data-go=cards]{display:none!important}</style>');
@@ -815,7 +821,7 @@ const ORG={
    w.addEventListener('hashchange',()=>this.sync());w.addEventListener('keydown',e=>{if(e.key==='Escape'&&!e.defaultPrevented&&!w.document.querySelector('dialog[open],[role=dialog]')){window.focus();__isle.go(null)}});
    const dress=()=>{const d=w.document;if(!d.head||d.getElementById('isleCss'))return;const s=d.createElement('style');s.id='isleCss';s.textContent=this.CSS;d.head.appendChild(s)};dress();
    const go=()=>{dress();const fix=L=>{for(const r of L){if(r.cssRules&&r.cssRules.length)fix(r.cssRules);if(!r.style)continue;for(const p of['height','min-height','max-height']){const v=r.style.getPropertyValue(p),n=/100vh - (\d+)px|-(\d+)px \+ 100vh/.exec(v),k=n&&+(n[1]||n[2]);if(k>=80)r.style.setProperty(p,v.replace(n[0],`100vh - ${k-80}px`),r.style.getPropertyPriority(p))}}};for(const s of w.document.styleSheets)try{fix(s.cssRules)}catch{}
-    let k=0;const rdy=setInterval(()=>{const a=w.document.body.dataset.auth;if(a==='in'&&!w.document.documentElement.hasAttribute('data-boot')){clearInterval(rdy);f.classList.add('ok');this.sync()}else if(++k>160){clearInterval(rdy);$('obW').textContent=a==='out'?(LV.expired(),''):'页面没有打开，请返回岛上再试一次'}},100)};
+    let k=0;const rdy=setInterval(()=>{const a=w.document.body.dataset.auth;if(a==='in'&&!w.document.documentElement.hasAttribute('data-boot')){clearInterval(rdy);f.classList.add('ok');this.sync()}else if(++k>160){clearInterval(rdy);$('obW').textContent='页面没有打开，请返回岛上再试一次';if(a==='out')API('session').then(x=>{if(!x.logged)LV.expired()}).catch(()=>{})}},100)};
    w.document.readyState==='complete'?go():w.addEventListener('load',go);return true};
   let t0=Date.now();const tick=setInterval(()=>{if(hook()||Date.now()-t0>30000)clearInterval(tick)},4);f.addEventListener('load',hook)},
  to(h){const w=this.f&&this.f.contentWindow;if(w&&w.__isle&&w.location.hash!=='#'+h)w.location.replace('/#'+h)},

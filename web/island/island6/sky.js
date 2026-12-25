@@ -1,8 +1,8 @@
 // 浮空水道：岛上引出来的一条悬空的河。这里造水、石环、引水渠、浮岛，也管在水道里划船的一局
 import*as T from'../three.module.min.js?v=r170';
-import{L,HW,GAPS,START,FIN,RINGS,PACK,ROCK,ISLES,hw,lift,frame,mkF,pos,val,PY,inGap,FULL}from'./skypath.js?v=fa7d689bd3';
-import{hAt,river,rng,ss,fbm,seaY,W}from'./world.js?v=fa7d689bd3';
-import{B,K,P}from'./build.js?v=fa7d689bd3';
+import{L,HW,GAPS,START,FIN,RINGS,PACK,ROCK,ISLES,hw,lift,frame,mkF,pos,val,PY,inGap,FULL}from'./skypath.js?v=0ba7eeff51';
+import{hAt,river,rng,ss,fbm,seaY,W}from'./world.js?v=0ba7eeff51';
+import{B,K,P}from'./build.js?v=0ba7eeff51';
 export{L,FIN,RINGS};
 export function sky(X){
 const{scene,add,bld,mesh,U,ROCKS,PT,wakeFS,packMesh,jflag,flagsTex}=X,V=(x,y,z)=>new T.Vector3(x,y,z),cl=(v,a,b)=>Math.min(b,Math.max(a,v)),rnd=(a=1)=>(Math.random()*2-1)*a,F=mkF(),F2=mkF(),m4=new T.Matrix4();

@@ -1,10 +1,10 @@
 // 把冲浪放进公会岛的海里：平时在岛的左前方外海一道道来浪；冲浪时岛、天空、大浪合成同一个画面
 // 两个坐标系：冲浪里 +z 永远朝岸，人沿 x 走就是绕着岛走；这里负责和岛的坐标互换
-import{engine,T,W,SUN}from'./engine.js?v=fa7d689bd3';import{game}from'./game.js?v=fa7d689bd3';import{audio}from'./audio.js?v=fa7d689bd3';
+import{engine,T,W,SUN}from'./engine.js?v=0ba7eeff51';import{game}from'./game.js?v=0ba7eeff51';import{audio}from'./audio.js?v=0ba7eeff51';
 const D0=520,BE=.34,CB=Math.cos(BE),SB=Math.sin(BE),N0=[-.367,.930],PH0=Math.atan2(N0[1],N0[0]),PR=230,ez=x=>{x=Math.min(1,Math.max(0,x));return x*x*x*(x*(6*x-15)+10)};
 export async function surfIsle(X){
  const{R,cam,U}=X,zz=()=>new Promise(r=>setTimeout(r,16));await W.bakeSlow(SUN.toArray());
- const bin=await fetch(new URL('./surfer.bin?v=fa7d689bd3',import.meta.url)).then(async r=>{if(!r.ok)throw Error('surfer '+r.status);const b=await r.arrayBuffer(),h=new Uint8Array(b,0,2);return h[0]===31&&h[1]===139?new Response(new Blob([b]).stream().pipeThrough(new DecompressionStream('gzip'))).arrayBuffer():b});
+ const bin=await fetch(new URL('./surfer.bin?v=0ba7eeff51',import.meta.url)).then(async r=>{if(!r.ok)throw Error('surfer '+r.status);const b=await r.arrayBuffer(),h=new Uint8Array(b,0,2);return h[0]===31&&h[1]===139?new Response(new Blob([b]).stream().pipeThrough(new DecompressionStream('gzip'))).arrayBuffer():b});
  const hud={};
  const E=engine(null,{embed:{R,pa:U.uPa.value,sd:X.sd,fog:[0.2541,0.7509,2.3504],world(rt){R.setRenderTarget(rt);R.render(X.scene,cam)}}});await zz();
  const G=game(E,hud,bin),st=G.st,A=audio(),M=new T.Matrix4(),Mi=new T.Matrix4(),pa=U.uPa.value;let phi=PH0,D=D0,px=0,pz=0,on=false,fly=9,cut=true;
