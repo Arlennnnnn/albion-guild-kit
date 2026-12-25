@@ -1,0 +1,54 @@
+/* 成员卡片展示页 · 3D 轮转陈列台 */
+.sc-box{position:relative;border-radius:22px;padding:22px 26px 18px;background:radial-gradient(ellipse at 50% 72%,#2a1450 0,#0d0818 62%);box-shadow:inset 0 0 0 1px #ffffff14;overflow:hidden;color:#f3eee8}
+.sc-top{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap}
+.sc-who{display:flex;align-items:center;gap:14px;min-width:0}
+.sc-av{width:54px;height:54px;flex:none;border-radius:14px;display:grid;place-items:center;font:800 26px/1 "Barlow Condensed",Impact,sans-serif;color:#fff;background:linear-gradient(135deg,#ff6fd8,#6b2bd8);box-shadow:0 0 0 2px #ffffff22,0 10px 24px -8px #b47bff}
+.sc-nm{font:800 30px/1.05 "Barlow Condensed",Impact,sans-serif;letter-spacing:.02em;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.sc-tg{display:flex;gap:6px;margin-top:6px;flex-wrap:wrap}.sc-tg span{font-size:12px;padding:2px 9px;border-radius:999px;background:#ffffff14;color:#d9d0c8}.sc-tg b{color:#fff}
+.sc-act{display:flex;gap:8px;flex-wrap:wrap}
+.sc-btn{border:1px solid #ffffff3a;background:#ffffff10;color:#fff;border-radius:10px;padding:8px 14px;font:inherit;font-size:13px;cursor:pointer}
+.sc-btn.pri{background:linear-gradient(135deg,#ff4a7a,#8b3bff);border-color:transparent}
+.sc-btn:disabled{opacity:.5;cursor:default}
+.sc-ring{position:relative;height:calc(470px*var(--sc-z,1) + 40px);perspective:1400px;margin-top:6px;touch-action:pan-y;user-select:none;cursor:grab;outline:none}
+.sc-ring:active{cursor:grabbing}
+.sc-rot{position:absolute;left:50%;top:34px;width:0;height:0;transform-style:preserve-3d;will-change:transform}
+.sc-card{position:absolute;left:calc(-129px*var(--sc-z,1));top:0;width:258px;height:386px;zoom:var(--sc-z,1);transform-style:preserve-3d;will-change:transform;cursor:pointer}
+.sc-card .jcell{position:absolute;left:0;top:0}
+.sc-sh,.sc-gw{position:absolute;left:20px;top:35px;width:218px;height:316px;border-radius:12px;pointer-events:none}
+.sc-sh{background:#0d0818;z-index:3}.sc-gw{box-shadow:0 0 34px 6px #c07bffaa;z-index:-1}
+.sc-stage{position:absolute;left:50%;bottom:30px;width:min(640px,90%);height:86px;transform:translateX(-50%);border-radius:50%;background:radial-gradient(closest-side,#b47bff55,#b47bff11 70%,transparent);box-shadow:0 0 0 1px #b47bff33}
+.sc-nav{position:absolute;top:calc(200px*var(--sc-z,1));width:44px;height:44px;border-radius:50%;border:1px solid #ffffff33;background:#ffffff12;color:#fff;font-size:22px;line-height:1;cursor:pointer;z-index:200}
+.sc-nav.l{left:8px}.sc-nav.r{right:8px}
+.sc-cap{position:absolute;left:0;right:0;bottom:4px;margin:0;text-align:center;color:#c9b6ea;font-size:13px}
+.sc-empty{padding:60px 10px 40px;text-align:center;color:#a99cc0}
+.sc-find{display:flex;gap:8px;align-items:center;margin:14px 0 0;flex-wrap:wrap}
+.sc-find input{flex:1;min-width:160px;max-width:280px;border-radius:10px;border:1px solid #ffffff2a;background:#0b0912;color:#fff;padding:8px 12px;font:inherit}
+.sc-err{color:#ff8f95;font-size:13px;margin:8px 0 0}
+/* 编辑：挑卡 */
+.sc-ed{margin-top:16px;display:grid;grid-template-columns:1fr 300px;gap:16px}
+.sc-pk{background:#0b0a0d;border-radius:14px;padding:14px;box-shadow:inset 0 0 0 1px #ffffff14;min-width:0}
+.sc-pk h4{margin:0 0 8px;font-size:14px}.sc-pk p.h{margin:0 0 10px;color:#9b928a;font-size:12px}
+.sc-flt{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:12px}
+.sc-flt button{font:inherit;font-size:12px;padding:3px 10px;border-radius:999px;background:#ffffff12;color:#eee;border:0;cursor:pointer}.sc-flt button[aria-pressed=true]{background:#8b3bff}
+.sc-grid{display:grid;grid-template-columns:repeat(auto-fill,104px);gap:12px;max-height:520px;overflow:auto;padding:2px}
+.sc-mini{position:relative;width:104px;height:155px;overflow:hidden;border-radius:8px;border:0;padding:0;background:none;cursor:pointer}
+.sc-mini .jcell{transform:scale(.403);transform-origin:0 0;pointer-events:none}
+.sc-mini[data-n]::after{content:attr(data-n);position:absolute;left:6px;top:6px;min-width:20px;height:20px;border-radius:999px;background:#8b3bff;color:#fff;font:700 12px/20px sans-serif;text-align:center}
+.sc-mini[data-n]{box-shadow:0 0 0 2px #c07bff}
+.sc-order{display:flex;flex-direction:column;gap:6px}
+.sc-order li{display:flex;align-items:center;gap:8px;font-size:13px;background:#ffffff0c;border-radius:8px;padding:6px 8px;list-style:none}
+.sc-order li b{width:20px;height:20px;border-radius:999px;background:#8b3bff;display:grid;place-items:center;font-size:11px;flex:none}
+.sc-order li span{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.sc-order li button{border:0;background:#ffffff14;color:#fff;border-radius:6px;width:24px;height:24px;cursor:pointer;flex:none}
+ol.sc-order{margin:0;padding:0}
+/* 看别人：全屏弹层 */
+.sc-modal{position:fixed;inset:0;z-index:9000;background:#07050cdd;backdrop-filter:blur(6px);display:grid;place-items:center;padding:20px;overflow:auto}
+.sc-modal .sc-box{width:min(1100px,100%)}
+.sc-x{position:absolute;right:14px;top:12px;width:36px;height:36px;border-radius:50%;border:1px solid #ffffff33;background:#ffffff12;color:#fff;font-size:20px;cursor:pointer;z-index:300}
+@media (max-width:760px){
+ .sc-box{padding:16px 12px 12px;border-radius:16px}.sc-nm{font-size:24px}.sc-av{width:44px;height:44px;font-size:22px}
+ .sc-ed{grid-template-columns:1fr}.sc-grid{grid-template-columns:repeat(auto-fill,82px);gap:8px;max-height:380px}
+ .sc-mini{width:82px;height:122px}.sc-mini .jcell{transform:scale(.318)}
+ .sc-nav{display:none}      /* 手机用手指左右滑，箭头会挡住正面的卡 */
+ .sc-modal{padding:8px}
+}

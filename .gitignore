@@ -1,0 +1,13 @@
+# 私密内容和运行数据，绝不提交
+config.toml
+secrets/
+data/
+*.sqlite3*
+*.token
+*.secret
+*.log
+*.pem
+*.key
+
+.venv/
+__pycache__/

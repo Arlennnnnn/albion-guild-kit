@@ -1,0 +1,165 @@
+/* ledger / siphon big cards (works with theme.js): slate title bar, count chip top-right, scrollable compact list. */
+body[data-page=siphon] #view{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 18px;align-items:start}
+body[data-page=siphon] #view>*{grid-column:1/-1}body[data-page=siphon] #view>.bc-half{grid-column:auto}
+.panel.bigcard{padding:0;overflow:hidden;background:#fff;border:1px solid #cfd8e5;border-radius:16px;box-shadow:0 1px 2px #1f2a3b14,0 8px 22px #1f2a3b0d}
+.bigcard>.panelhead{margin:0;padding:14px 18px;background:#1f2a3b;color:#fff;gap:12px;align-items:center}
+.bigcard>.panelhead h2{color:#fff;font-size:15px;margin:0}.bigcard>.panelhead p{color:#a9b6c9;margin:3px 0 0}
+.bigcard>.panelhead input{background:#2c3a50;border-color:#44556f;color:#fff;padding:6px 10px;width:150px}.bigcard>.panelhead input::placeholder{color:#8fa0b8}
+.bigcard>.panelhead button{background:#2c3a50;border-color:#44556f;color:#e8eef7}
+.bc-count{background:#3b4d68;color:#e8eef7;border-radius:999px;padding:3px 11px;font-size:12px;font-weight:600;white-space:nowrap}
+.bigcard>.toolbar{margin:0;padding:10px 18px;background:#eef2f8;border-bottom:1px solid #dbe3ee;font-size:12px;color:#46566d}
+.bigcard>.toolbar button{background:#fff;border-color:#cfd8e5;color:#1f2a3b}
+.bigcard>.siphon-table,.bigcard>.coin-table,.coin-ledger-main>.bigcard>table,.bigcard>table{display:block;max-height:560px;overflow:auto}
+.bigcard>.siphon-table{max-height:560px;overflow:auto;padding:0}
+.bigcard table{min-width:0!important;width:100%;white-space:normal;font-size:12px}
+.bigcard th{position:sticky;top:0;z-index:1;background:#f3f6fb;color:#5b6a80;font-weight:600;border-bottom:1px solid #dbe3ee;padding:9px 12px;white-space:nowrap}
+.bigcard td{padding:9px 12px;border-bottom:1px solid #edf1f7;color:#334155;vertical-align:middle}
+.bigcard tbody tr:nth-child(even){background:#f8fafc}.bigcard tbody tr:hover{background:#eaf0f8}
+.bigcard td .name{color:#111c2d;font-weight:650}.bigcard td .binding-id{display:block;margin-top:3px;font-size:10px;color:#7a879a;max-width:none}
+.bigcard td.positive,.bigcard .positive{color:#1f8a5b}.bigcard td.negative,.bigcard .negative{color:#d6455d}
+.bigcard .sort-heading{color:#5b6a80;white-space:nowrap}.bigcard .sort-heading.selected,.bigcard .sort-heading.selected span{color:#1f2a3b}
+.bigcard button.small{background:#1f2a3b;border-color:#1f2a3b;color:#fff;padding:4px 10px}.bigcard button.small.danger{background:#fff;color:#d6455d;border-color:#efc2ca}
+.bigcard .siphon-debt{background:#fff4f5}.bigcard>.pagination,.bigcard>.note,.bigcard>form,.bigcard>.panelhead+p{margin:0;padding:10px 18px}
+.bigcard>.pagination{border-top:1px solid #dbe3ee;background:#f3f6fb}
+body[data-page=ledger] .coin-ledger-main>.bigcard{overflow:hidden}
+@media(max-width:1100px){body[data-page=siphon] #view{grid-template-columns:1fr}body[data-page=siphon] #view>.bc-half{grid-column:1/-1}}
+
+.coin-ledger-main>.bigcard{overflow:auto!important;max-height:640px}.coin-ledger-main>.bigcard>.panelhead{position:sticky;top:0;z-index:3}.coin-ledger-main>.bigcard>table{display:table;max-height:none;overflow:visible}.coin-ledger-main>.bigcard>table th{top:48px}
+
+/* ===== 全站统一：冷灰蓝 + 白色大卡片 + 深蓝灰标题条（红色仅用于品牌主按钮/强调） ===== */
+:root{background:#e9edf4}:root body{background:#e9edf4;color:#1f2a3b}
+:root body>.sidebar{background:#17202e;border-right:1px solid #243145}
+:root body nav a{color:#aebbd0}:root body nav a:hover{background:#243145;color:#fff}:root body nav a.active{background:#2c3a50;color:#fff}
+:root body .navlabel,:root body .brand small,:root body .asidebottom small{color:#7d8da6}:root body .asidebottom{color:#d5deec}:root body .workspace-avatar{background:#2c3a50;color:#d5deec}:root body .nav-toggle{color:#8fa0b8}
+:root body main>header{border-bottom-color:#d3dbe7}:root body .header-location,:root body .header-location b{color:#61708a}
+:root body .topactions button,:root body .topactions #quickNavigate{background:#fff;border-color:#cfd8e5;color:#46566d}:root body .topactions [aria-pressed=true]{background:#1f2a3b;color:#fff;border-color:#1f2a3b}:root body kbd{background:#f3f6fb;border-color:#dbe3ee;color:#7a879a}
+:root body h1,:root body .page-heading h1{color:#111c2d}:root body .page-heading p,:root body .summaryheading p,:root body .panelhead p{color:#61708a}
+:root body h2,:root body h3,:root body .summaryheading h2{color:#111c2d}
+:root body .page-indicator{background:#fff;border-color:#cfd8e5;color:#46566d}
+/* 大卡片 */
+:root body .panel,:root body .stat,:root body .hero,:root body .leaderboard-card,:root body .battleitem,:root body .profilecard,:root body .statpanel,:root body .claimcard,:root body .listactions,:root body .browsefilters,:root body .history-filter-panel,:root body .overview-tools>a,:root body .profileempty,:root body .podium article,:root body .teamcard{background:#fff;border:1px solid #cfd8e5;border-radius:16px;box-shadow:0 1px 2px #1f2a3b14,0 8px 22px #1f2a3b0d;color:#1f2a3b}
+:root body .panel:not(.bigcard){padding:0 18px 16px}
+:root body .panel:not(.bigcard):not(:has(>.panelhead:first-child)){padding-top:16px}
+:root body .panel:not(.bigcard)>.panelhead:first-child{margin:0 -18px 14px;padding:13px 18px;background:#1f2a3b;border-radius:15px 15px 0 0;align-items:center}
+:root body .panel>.panelhead h2,:root body .panel>.panelhead:first-child h2{color:#fff;font-size:15px;margin:0}:root body .panel>.panelhead p{color:#a9b6c9}
+:root body .panel>.panelhead a{color:#9fc0ff}:root body .panel>.panelhead .tag,:root body .panel>.panelhead .badge{background:#3b4d68;color:#e8eef7;border-radius:999px;padding:3px 11px}
+:root body .panel>.panelhead input,:root body .panel>.panelhead select{background:#2c3a50;border-color:#44556f;color:#fff}:root body .panel>.panelhead button{background:#2c3a50;border-color:#44556f;color:#e8eef7}
+:root body .reward-content>.panel{background:transparent;border:0;box-shadow:none;padding:0}:root body .reward-content>.panel>.panelhead:first-child{margin:0 0 8px;padding:5px 0;background:none;border-radius:0}:root body .reward-content>.panel>.panelhead h2{color:#111c2d}
+:root body .stat label,:root body .battletotals small,:root body .largekd small{color:#5b6a80}:root body .stat strong,:root body .battletotals b,:root body .largekd strong,:root body .claimtotal,:root body .battlemetric b{color:#111c2d}:root body .stat small{color:#7a879a}
+:root body .hero{background:linear-gradient(120deg,#fff,#eef2f8)}:root body .hero .eyebrow{color:#7a879a}
+/* 文字 */
+:root body td,:root body .name,:root body .battleparties b,:root body .rank-person b,:root body .overview-leader b,:root body .claimcard .split b,:root body .task-row,:root body .history-member-table .name{color:#1f2a3b}
+:root body .note,:root body .sub,:root body .muted,:root body .battleitem small,:root body .rank-person small,:root body .rank-total,:root body .binding-id,:root body .history-team,:root body .siphon-coverage,:root body .chart-foot,:root body .history-table-tools>span,:root body .empty,:root body footer{color:#7a879a}
+:root body .positive{color:#1f8a5b}:root body .negative{color:#d6455d}:root body .battleown b{color:#d6455d}
+:root body table th,:root body .history-member-table th,:root body .siphon-table th{background:#f3f6fb;color:#5b6a80;border-bottom-color:#dbe3ee}:root body td{border-bottom-color:#edf1f7}:root body tbody tr:hover{background:#eaf0f8}
+/* 按钮 / 输入 / 标签 */
+:root body button{background:#fff;border-color:#cfd8e5;color:#1f2a3b}:root body button:hover{background:#eef2f8;border-color:#9fb0c8}
+:root body button.primary{background:#e42930;border-color:#e42930;color:#fff}:root body button.primary:hover{background:#c42328}:root body button.danger{color:#d6455d}
+:root body input,:root body select,:root body textarea{background:#fff;border-color:#cfd8e5;color:#1f2a3b}:root body input::placeholder{color:#93a0b3}:root body input:focus,:root body select:focus,:root body textarea:focus{outline:2px solid #8fa8d0}
+:root body label.field{color:#5b6a80}
+:root body .tag,:root body .badge{background:#e6ecf5;color:#3b4d68}:root body .tag.bs{background:#fdf0d5;color:#9a6b23}:root body .tag.main{background:#dde9f7;color:#2f5d95}
+:root body .section-tabs{border-color:#d3dbe7}:root body .section-tabs button{background:none;border:0;color:#61708a}:root body .section-tabs button[aria-selected=true]{color:#e42930}:root body .section-tabs span{background:#e6ecf5;color:#3b4d68}
+:root body .reporttabs button{background:none;border:0;color:#61708a}:root body .reporttabs button.chosen{background:#1f2a3b;color:#fff}
+:root body .sort-heading{background:transparent;border:0;color:#5b6a80}:root body .sort-heading.selected,:root body .sort-heading.selected span{color:#1f2a3b}
+:root body .coverage,:root body .coverage.complete,:root body .attendance-rule,:root body .data-status .coverage,:root body .data-status .attendance-rule,:root body .batchbar{background:#eef2f8;border:1px solid #dbe3ee;color:#46566d}:root body .attendance-rule b,:root body .attendance-rule small{color:#1f2a3b}:root body .coverage i{background:#3f6fb5}:root body .coverage.complete i{background:#2f9e6f}
+/* 总览 */
+:root body .guild-intro{border-bottom-color:#1f2a3b}:root body .guild-intro p{color:#61708a}:root body .guild-intro>a{background:#fff;border-color:#cfd8e5;color:#1f2a3b}
+:root body .feature-metrics{background:#1f2a3b;border-radius:16px;box-shadow:0 8px 22px #1f2a3b22}:root body .feature-heading h2{color:#fff}:root body .feature-heading>span{color:#9fb0c8}
+:root body .overview-kpis .stat,:root body .overview-kpis .stat:first-child{background:#2c3a50;border-color:#44556f;box-shadow:none}:root body .overview-kpis .stat:first-child{background:#33425c;border-color:#55698a}
+:root body .overview-kpis .stat label{color:#aebbd0}:root body .overview-kpis .stat strong{color:#fff}:root body .overview-kpis .stat:nth-child(2) strong{color:#ff8a94}:root body .overview-kpis .stat small{color:#8fa0b8}
+:root body .dailybars i{background:#c4d0e2}:root body .dailybars>div:nth-last-child(-n+3) i{background:#e42930}:root body .dailybars b,:root body .dailybars small,:root body .dailybars>div{color:#7a879a}:root body .chart-foot{border-top-color:#e3e9f2}
+:root body .task-row{border-color:#edf1f7;color:#334155}:root body .task-row:hover{background:#f3f6fb}:root body .task-icon,:root body .task-row:nth-of-type(2) .task-icon{background:#e6ecf5;color:#3b4d68}:root body .task-link{color:#61708a}
+:root body .overview-leader{border-color:#edf1f7}:root body .overview-leader>span{color:#93a0b3}:root body .overview-leader:first-child>span{color:#e42930}:root body .overview-leader strong{color:#111c2d}:root body .overview-leader small{color:#7a879a}:root body .leader-more{color:#3f6fb5;border-color:#e3e9f2}
+:root body .rank-switch{border-color:#cfd8e5}:root body .rank-switch button{background:transparent;color:#61708a}:root body .rank-switch button[aria-pressed=true]{background:#1f2a3b;color:#fff}
+:root body .tool-icon,:root body .overview-tools>a:nth-of-type(2) .tool-icon{background:#e6ecf5;color:#3b4d68}:root body .overview-tools>a{color:#1f2a3b}:root body .overview-tools>a small{color:#7a879a}:root body .overview-tools>a>span:last-child{color:#e42930}:root body .data-status summary,:root body .data-status summary span{color:#46566d}
+/* 排行 / 战报 / 面板色块 */
+:root body .leaderboard-card{--rank-color:#d6455d;--rank-tint:#fbe9ec}:root body .rank-blue{--rank-color:#3f6fb5;--rank-tint:#e4edf9}:root body .rank-purple{--rank-color:#7a6cc4;--rank-tint:#ece9f8}:root body .rank-gold{--rank-color:#b8862b;--rank-tint:#f7efd9}
+:root body .leaderboard-head h3,:root body .leaderboard-card .leaderboard-head h3{color:var(--rank-color)}:root body .leaderboard-row{border-top-color:#edf1f7}:root body .leaderboard-row:hover,:root body .battleitem:hover{background:#f3f6fb;border-color:#8fa8d0}:root body .leaderboard-hint{background:#f3f6fb;color:#7a879a}:root body .rank-number{color:#93a0b3}:root body .coin-balance-ranking .leaderboard-head h3{color:#1f8a5b}
+:root body .statpanel{border-top:3px solid #3f6fb5}:root body .statpanel.blue{background:#1f2a3b;border-color:#1f2a3b;border-top-color:#e42930}:root body .statpanel.blue h3,:root body .statpanel.blue .largekd strong{color:#fff}:root body .statpanel.blue .largekd small,:root body .statpanel.blue>.split{color:#aebbd0}:root body .statpanel.blue>.split b{color:#fff}:root body .statpanel.gold{background:#fff;border-top-color:#b8862b}:root body .statpanel h3{color:#3b4d68}:root body .squadbreakdown{color:#46566d}:root body .squadbreakdown>div{border-color:#e3e9f2}
+:root body .history-bomb-stat{background:#f4f7fb;border-top:3px solid #b8862b}:root body .history-bomb-stat>label,:root body .history-bomb-values strong{color:#8a6420}:root body .profilecard{box-shadow:inset 4px 0 #3f6fb5,0 1px 2px #1f2a3b14}:root body .profilecard h3{color:#111c2d}:root body .profilecard p{color:#7a879a}
+:root body .ownrow{background:#fff3f4}:root body .battletotals{border-color:#e3e9f2}:root body #siphonFiles{background:#f3f6fb;border-color:#b8c4d8;color:#46566d}:root body .siphon-debt{background:#fff4f5}:root body .siphon-preview{border-color:#e3e9f2}
+:root body .command-results a{background:#f3f6fb;color:#1f2a3b}:root body .command-results a:hover{background:#e6ecf5}:root body .dialog-close{background:#eef2f8;color:#61708a}
+:root body dialog{background:#fff;border-color:#cfd8e5;box-shadow:-20px 0 90px #1f2a3b30}:root body dialog h2{color:#111c2d}:root body dialog::backdrop{background:#17202e88}
+:root body #message{background:#fff;border-color:#cfd8e5;border-left-color:#2f9e6f;color:#334155}:root body #message.error{border-left-color:#d6455d;color:#b03045}
+/* MASS / 关注公会 / 语音：米色块改冷灰 */
+:root body .mass-commander{background:#eef2f8;border-color:#dbe3ee;color:#46566d}:root body .mass-activity-card.is-selected{background:#eaf0f8;border-color:#3f6fb5}:root body .mass-activity-card:hover{border-color:#8fa8d0}
+:root body .watch-card-kd,:root body .watch-merged{background:#fdeceb}
+:root *{scrollbar-color:#b8c4d8 transparent}
+
+:root body .guild-intro p b{color:#93a0b3}:root body .rank-number.medal{background:var(--rank-tint);color:var(--rank-color)}:root body .sort-heading span{color:#93a0b3}:root body .reward-content>.panel>.panelhead p{color:#61708a}
+
+/* Coin ledger: explicit member lookup above the existing record panels. */
+.coin-member-search{margin:0 0 16px;padding:16px}
+.coin-search-form>label{display:block;font-size:13px;font-weight:700;margin-bottom:8px}
+.coin-search-form>div{display:flex;align-items:center;gap:8px}
+.coin-search-form input{min-width:0;flex:1}
+.coin-search-form button{white-space:nowrap}
+.coin-selected-member{display:flex;align-items:center;gap:14px;margin-top:12px;padding-top:12px;border-top:1px solid #dbe3ec}
+.coin-selected-member>div{flex:1;min-width:0}.coin-selected-member b{font-size:14px;overflow-wrap:anywhere}
+.coin-selected-member small{display:block;font-size:11px;color:#64748b;margin-top:4px}.coin-selected-member strong{font-size:20px;font-variant-numeric:tabular-nums}
+.coin-search-results{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:8px;max-height:260px;overflow:auto;margin-top:12px}
+.coin-search-results button{display:flex;align-items:center;gap:8px;text-align:left;padding:10px;background:#f1f5f9;border:1px solid #dbe3ec}
+.coin-search-results button b{flex:1;overflow:hidden;text-overflow:ellipsis}.coin-search-results small{font-size:10px;color:#64748b}.coin-search-results span{font-size:12px;font-variant-numeric:tabular-nums}
+@media(max-width:600px){.coin-search-form>div{flex-wrap:wrap}.coin-search-form input{flex-basis:100%}.coin-selected-member{flex-wrap:wrap}.coin-selected-member>div{min-width:55%}}
+
+/* Coin workspace: narrower ledger left, compact member search middle, rank right. */
+:root body[data-page="ledger"] .coin-ledger-workspace{display:grid;grid-template-columns:minmax(0,1fr) minmax(280px,360px);grid-template-areas:"ledger search" "ledger rank";gap:16px;align-items:start}
+.coin-ledger-workspace>.coin-ledger-main{grid-area:ledger;min-width:0}
+.coin-ledger-search-column{grid-area:search;min-width:0}
+.coin-ledger-workspace>.coin-ledger-side{grid-area:rank;min-width:0}
+:root body[data-page="ledger"] .coin-member-search{width:100%;max-width:460px;margin:0;padding:14px;border-radius:14px}
+.coin-search-form>label{font-size:12px;margin-bottom:7px}
+.coin-search-form>div{gap:6px}
+:root body .coin-search-form input{width:100%;min-width:0;font-size:12px;padding:7px 9px;height:34px;min-height:34px}
+:root body .coin-search-form button{font-size:11px;padding:6px 9px;min-height:34px;height:34px}
+:root body .coin-member-search .note{font-size:11px;line-height:1.6;margin:10px 0 0}
+.coin-member-search .coin-search-results{grid-template-columns:minmax(0,1fr);max-height:440px;margin-top:10px;gap:5px}
+.coin-search-results button>span{display:grid;gap:3px;min-width:0;flex:1}
+.coin-search-results button b{font-size:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.coin-search-results button small{font-size:10px}
+.coin-search-results button>strong{font-size:13px;white-space:nowrap}
+.coin-search-results button:hover{background:#e7eef8;border-color:#8aa4c7}
+.coin-member-search .coin-selected-member{flex-wrap:wrap;gap:8px}
+.coin-selected-member>strong{font-size:18px}
+.coin-selected-member>button{font-size:11px;min-height:30px}
+:root body[data-page="ledger"] .coin-ledger-main .bigcard{width:100%;max-width:none}
+:root body[data-page="ledger"] .coin-ledger-main table{width:100%;min-width:0;table-layout:fixed}
+:root body[data-page="ledger"] .coin-ledger-main th,:root body[data-page="ledger"] .coin-ledger-main td{padding:10px 8px;font-size:11px;white-space:normal;overflow-wrap:anywhere}
+.coin-ledger-main th:nth-child(1){width:17%}.coin-ledger-main th:nth-child(2){width:13%}.coin-ledger-main th:nth-child(3){width:10%}.coin-ledger-main th:nth-child(4){width:11%}.coin-ledger-main th:nth-child(5){width:24%}.coin-ledger-main th:nth-child(6){width:14%}.coin-ledger-main th:nth-child(7){width:11%}
+@media(min-width:1500px){:root body[data-page="ledger"] .coin-ledger-workspace{grid-template-columns:minmax(0,1fr) minmax(280px,1.2fr) minmax(230px,.32fr);grid-template-areas:"ledger search rank"}}
+@media(max-width:1000px){:root body[data-page="ledger"] .coin-ledger-workspace{grid-template-columns:minmax(0,1fr);grid-template-areas:"search" "ledger" "rank"}.coin-ledger-search-column{width:100%}:root body[data-page="ledger"] .coin-member-search{max-width:none}}
+@media(max-width:600px){:root body[data-page="ledger"] .coin-ledger-main th,:root body[data-page="ledger"] .coin-ledger-main td{padding:8px 4px;font-size:10px}}
+
+:root body .siphon-exempt-tag{font-size:10px;background:#e7eefc;color:#345b97;margin-left:6px;padding:2px 6px;border-radius:5px;white-space:nowrap}
+
+/* Compact roster stays aligned left; on smaller screens retain readable columns. */
+.roster-workspace{width:50%;min-width:min(100%,860px);max-width:100%;box-sizing:border-box}
+.roster-workspace .panel{padding:16px}.roster-tools{gap:8px}.roster-tools .search{flex:1;min-width:180px;max-width:380px}
+.roster-sync-note{flex-basis:100%;font-size:11px;color:#58677b}
+.roster-result-count{font-size:11px;font-weight:400;color:#59677b;margin-left:10px}
+.roster-binding-legend{display:flex;align-items:center;gap:8px;margin-bottom:12px;font-size:11px;color:#476257}
+:root body .roster-workspace tr.roster-bound{background:#e1f2e9}
+:root body .roster-workspace tr.roster-bound:hover{background:#cce8d9}
+:root body .roster-workspace tr.roster-unbound{background:#fff}
+:root body .roster-workspace td{padding:10px 8px;font-size:12px}
+.roster-bound-badge,.roster-unbound-badge{display:inline-flex;white-space:nowrap;border-radius:5px;padding:4px 7px;font-size:11px;font-weight:650}
+.roster-bound-badge{background:#c4e5d2;color:#195234}.roster-unbound-badge{background:#eef1f5;color:#536074}
+/* 已绑定 Discord：淡蓝色，和 KOOK 的绿色区分 */
+:root body .roster-workspace tr.roster-bound.roster-discord{background:#e2f0fb}
+:root body .roster-workspace tr.roster-bound.roster-discord:hover{background:#cde4f6}
+.roster-bound-badge.roster-discord{background:#cde5f8;color:#1d4e79}
+.roster-workspace .roster-sort{padding:0;min-height:0;border:0;background:transparent;color:#27374d;font:inherit;font-weight:650;box-shadow:none;white-space:nowrap}
+.roster-sort span{color:#a82732;margin-left:4px}.roster-sort:focus-visible{outline:2px solid #a82732;outline-offset:4px}
+@media(max-width:1100px){.roster-workspace{width:100%;min-width:0}}
+
+/* Separate current and former members; independent card tools. */
+.roster-workspace{width:100%;min-width:0}.roster-columns{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px;align-items:start}
+.roster-list{min-width:0}.roster-list>.panel{margin-bottom:0}.roster-list .panelhead{gap:10px;align-items:center;flex-wrap:wrap}
+.roster-list .panelhead h2{font-size:14px;white-space:nowrap}.roster-card-search{width:240px;max-width:100%;min-width:160px;box-sizing:border-box;font-size:12px;padding:8px 10px}
+.roster-list table{min-width:740px}.roster-list .panelhead{position:sticky;left:0}.roster-tools .roster-sync-note{flex-basis:auto}
+@media(max-width:1400px){.roster-columns{grid-template-columns:minmax(0,1fr)}}
+
+.roster-list table{min-width:820px}.roster-list [data-roster-siphon] .siphon-exempt-tag{display:block;width:fit-content;margin-top:3px;font-size:10px}
+
+/* 首页统计范围切换：按内容宽度，不拉满整行 */
+.guild-intro .overview-range{width:max-content;max-width:100%;justify-self:start;align-self:center;flex:0 0 auto}

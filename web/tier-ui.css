@@ -1,0 +1,52 @@
+/* 成就页：顶部五档展示金边武器图标；每张成就卡底部的“外环”按钮切换这张卡的外框与图标。 */
+.tier-weapon{display:block;width:60px;height:60px;margin:0 auto 4px;object-fit:contain}
+.ring-picker{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:10px 0 6px}
+.ring-picker > span{font-size:12px;color:var(--muted);margin-right:2px}
+.ring-chip{min-height:30px;padding:0 11px;border:1px solid var(--line);border-radius:999px;background:#fff;color:var(--ink);font-size:13px;cursor:pointer;transition:background .12s,border-color .12s,color .12s}
+.ring-chip[aria-pressed="true"]{background:var(--red);border-color:var(--red);color:#fff}
+.ring-chip:active{transform:scale(.96)}
+
+/* 主武器卡底部的五档：已达到的可点击切换外环，当前使用的高亮 */
+.profile-v3-levels > span.ring-option{cursor:pointer;transition:transform .12s,box-shadow .12s}
+.profile-v3-levels > span.ring-option:active{transform:scale(.96)}
+.profile-v3-levels > span.ring-option[aria-pressed="true"]{box-shadow:0 0 0 2px var(--red)}
+.profile-v3-levels > span.ring-option:not(.achieved){opacity:.85;outline:1px dashed rgba(255,255,255,.55);outline-offset:-3px}
+.profile-v3-levels > span.ring-option:focus-visible{outline:2px solid var(--red);outline-offset:2px}
+.profile-v3-levels > span.ring-option:not(.achieved){background:#141416;color:#fff;opacity:.7}
+.profile-v3-levels > span.ring-option:not(.achieved) small{color:#fff}
+
+/* 五档按钮用游戏里的品质主题色：T4 老手蓝、T5 专家红、T6 大师橙、T7 宗师黄、T8 禅师白。
+   已达到的全彩（不论当前用哪个外环），未达到的灰掉；当前使用的加红框 + 对勾。 */
+.profile-v3-levels > span.ring-option:nth-child(1){--tc:#4a80ba;--tt:#fff}
+.profile-v3-levels > span.ring-option:nth-child(2){--tc:#bf4a48;--tt:#fff}
+.profile-v3-levels > span.ring-option:nth-child(3){--tc:#dc8641;--tt:#fff}
+.profile-v3-levels > span.ring-option:nth-child(4){--tc:#e2bc3e;--tt:#3b2f00}
+.profile-v3-levels > span.ring-option:nth-child(5){--tc:#f6f5f2;--tt:#2b2a28}
+.profile-v3-levels > span.ring-option,.profile-v3-levels > span.ring-option:not(.achieved){background:var(--tc)!important;color:var(--tt)!important;opacity:1!important;outline:0!important;border:1px solid rgba(0,0,0,.12)}
+.profile-v3-levels > span.ring-option small{color:var(--tt)!important;opacity:.85}
+.profile-v3-levels > span.ring-option[aria-pressed="true"]{box-shadow:0 0 0 2px #fff,0 0 0 4px var(--red)!important}
+.profile-v3-levels > span.ring-option[aria-pressed="true"]:after{content:"✓";margin-left:3px;font-size:11px}
+.profile-v3-levels > span:not(.ring-option){background:#e3e1de!important;color:#8d8a86!important;filter:grayscale(1);opacity:.55}
+.profile-v3-levels > span:not(.ring-option) small{color:#8d8a86!important}
+
+/* 五档按钮设计：品质色渐变底 + 背后的武器虚影（该档品质的金边图标放大、去色、半透明）+ 名称与次数压在左下 */
+.profile-v3-levels > span{position:relative;overflow:hidden;isolation:isolate;min-height:74px;display:flex;flex-direction:column;justify-content:flex-end;align-items:flex-start;padding:8px 8px 8px 9px;text-align:left;border-radius:12px}
+.profile-v3-levels > span:before{content:"";position:absolute;z-index:-1;right:-26%;top:-12%;width:104%;aspect-ratio:1;background:var(--ghost,none) center/contain no-repeat;opacity:.58;filter:grayscale(1) contrast(1.25) brightness(1.5);mix-blend-mode:soft-light;transform:rotate(8deg)}
+.profile-v3-levels > span:after{content:"";position:absolute;z-index:-1;inset:0;background:linear-gradient(180deg,rgba(255,255,255,.22),rgba(255,255,255,0) 45%,rgba(0,0,0,.22))}
+.profile-v3-levels > span.ring-option[aria-pressed="true"]:after{position:static;inset:auto;background:none;z-index:auto;margin-left:3px;font-size:11px}
+.profile-v3-levels > span.ring-option:nth-child(5):before{filter:grayscale(1) contrast(1.2) brightness(.55);mix-blend-mode:multiply;opacity:.3}
+.profile-v3-levels > span:not(.ring-option):before{opacity:.18;mix-blend-mode:normal;filter:grayscale(1)}
+.profile-v3-levels > span b,.profile-v3-levels > span{font-weight:800;line-height:1.15}
+.profile-v3-levels > span small{display:block;font-size:12px;font-weight:700;margin-top:2px}
+
+/* 禅师（T8）：游戏里是珍珠白/银白。去掉下半部的暗色罩层，改成白到浅银的渐变，虚影用深灰压印，边线清晰。 */
+.profile-v3-levels > span.ring-option:nth-child(5){background:linear-gradient(180deg,#ffffff 0%,#f1f0ec 60%,#e2e0da 100%)!important;border:1px solid #d6d3cc}
+.profile-v3-levels > span.ring-option:nth-child(5):after{background:none}
+.profile-v3-levels > span.ring-option:nth-child(5):before{mix-blend-mode:multiply;filter:grayscale(1) contrast(1.1) brightness(.8);opacity:.22}
+.profile-v3-levels > span.ring-option:nth-child(5) small{color:#5a5853!important}
+.profile-v3-levels > span.ring-option:nth-child(5)[aria-pressed="true"]:after{background:none;color:#2b2a28}
+/* 禅师：银白（金属银，带斜向高光），不是灰白。 */
+.profile-v3-levels > span.ring-option:nth-child(5){background:linear-gradient(135deg,#fdfeff 0%,#dfe6ee 32%,#fbfcfe 52%,#c3ccd6 78%,#e9eef4 100%)!important;border:1px solid #b9c3ce;box-shadow:inset 0 1px 0 #fff,inset 0 -6px 10px rgba(120,135,150,.18)}
+.profile-v3-levels > span.ring-option:nth-child(5):before{mix-blend-mode:multiply;filter:grayscale(1) contrast(1.15) brightness(.7);opacity:.2}
+.profile-v3-levels > span.ring-option:nth-child(5),.profile-v3-levels > span.ring-option:nth-child(5) small{color:#3c4550!important}
+.profile-v3-levels > span.ring-option:nth-child(5)[aria-pressed="true"]{box-shadow:inset 0 1px 0 #fff,0 0 0 2px #fff,0 0 0 4px var(--red)!important}

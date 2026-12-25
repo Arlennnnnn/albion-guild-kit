@@ -1,0 +1,97 @@
+/* 战报页：顶部筛选卡压紧凑（五个按钮同一排）+ 关注公会（与 theme-red 同一套颜色） */
+.battle-controls{display:flex;flex-wrap:wrap;align-items:center;gap:6px 5px;padding:9px 11px;margin-bottom:12px}
+.battle-controls .battle-date-tabs,.battle-controls .battle-source-line{display:contents}
+.battle-controls button{flex:1 1 0;min-width:0;min-height:0;padding:7px 2px;font-size:11px;line-height:1.2;border-radius:8px;white-space:nowrap;text-align:center}
+.battle-controls .battle-source-line span{order:9;flex:1 1 100%;font-size:10px;line-height:1.3;color:#75757b}
+.battle-controls .battle-source-line button{order:1}
+.battle-controls .battle-custom-range{order:5;flex:1 1 100%;display:flex;align-items:center;gap:6px}
+.battle-controls .battle-custom-range label{display:flex;align-items:center;gap:4px;flex:1 1 0;min-width:0;font-size:11px;color:#55555b}
+.battle-controls .battle-custom-range button{flex:0 0 auto;padding:7px 12px}
+.battle-controls input[type=date]{min-height:0;min-width:0;width:100%;padding:4px 4px;font-size:11px}
+
+/* 战报页最上面：关注公会列表 */
+.wt{padding:12px 14px 4px;margin-bottom:12px}
+.wt-title{margin-bottom:2px}.wt-title h2{margin:0;font-size:17px}
+a.wt-guild-head{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 2px;border-top:1px solid #eceae6;color:inherit;text-decoration:none}
+.wt-title+a.wt-guild-head{border-top:0}
+.wt-name{display:grid;gap:1px;min-width:0}.wt-name b{font-size:15px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.wt-name small{color:#75757b;font-size:10px}
+.wt-stat{display:flex;align-items:baseline;gap:8px;flex-shrink:0;color:#55555b}.wt-stat>i{font-style:normal;font-size:20px;color:#b0aaa2;align-self:center}
+.wt-kd{font:400 26px/1 Impact,"Arial Narrow",sans-serif;color:#dc2f36}
+.wt-stat small{font-size:10px;color:#75757b}.wt-att b{font:400 20px/1 Impact,"Arial Narrow",sans-serif;color:#18181b}
+.wt-err{color:#c1222b}
+
+/* 公会详情页（复用 .guild-war-summary / .battle-metrics / .saved-battle 的样式，这里只补充配置表） */
+.back-link{display:inline-block;margin:4px 0 0;color:#b3202a;font-weight:700;text-decoration:none}
+.wt-busy{padding:8px 2px}.wt-detail{padding:2px 0 8px}
+.wt-squad{margin:10px 0;border:1px solid #e6e3de;border-radius:12px;overflow:hidden;background:#fff}
+.wt-squad>header{display:flex;flex-wrap:wrap;align-items:center;gap:4px 10px;padding:8px 11px;background:#faf9f7;border-bottom:1px solid #e6e3de;font-size:12px}
+.wt-squad>header b{font-size:14px}.wt-squad>header>span{color:#75757b}.wt-squad>header .wt-caller{margin-left:auto;color:#dc2f36;font-weight:800}
+.wt-chips{flex:1 1 100%;display:flex;flex-wrap:wrap;gap:4px}.wt-chips em{padding:1px 7px;border-radius:999px;background:#fdeceb;color:#b3202a;font-size:10px;font-style:normal;font-weight:700}
+.wt-squad ol{list-style:none;margin:0;padding:0}
+.wt-squad li{display:grid;grid-template-columns:20px 30px minmax(0,1fr) 34px 38px 34px;align-items:center;gap:5px;padding:6px 10px;border-bottom:1px solid #f1efec;font-size:11px}
+.wt-squad li:nth-child(even){background:#faf9f7}.wt-squad li:last-child{border-bottom:0}.wt-squad li.is-caller{background:#fdeceb}
+.wt-squad li>i{font:italic 400 13px Impact,"Arial Narrow",sans-serif;color:#9a9aa0}
+.wt-squad li>b{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:12px}.wt-squad li>b .wt-tag{margin-left:5px;padding:0 6px;border-radius:999px;background:#dc2f36;color:#fff;font-size:9px;font-style:normal}
+.wt-ip,.wt-fame{color:#75757b;text-align:right}.wt-kdv{text-align:right;font-weight:700}
+.wt-weapon{display:flex;align-items:center;gap:4px;min-width:0}.wt-weapon img{width:24px;height:24px;flex:none}.wt-weapon span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.wt-main{margin:8px 0 2px;padding:8px 11px;border-radius:10px;background:#fdeceb;color:#b3202a;font-size:13px}.wt-main b{margin-right:6px}
+.wt-squad.is-bomb{border-color:#dc2f36}.wt-squad.is-bomb>header{background:#fdeceb}.wt-bomb{padding:1px 8px;border-radius:999px;background:#dc2f36;color:#fff!important;font-size:10px;font-weight:700}.wt-main small{margin-left:6px;color:#8a4a4d;font-weight:400}
+.wt-squad li>b .wt-tag{background:#dc2f36}
+
+/* 小队左右滑：一屏一队，上面一排队号可点；武器只显示图标 */
+.wt-nav{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;margin:10px 0 6px;padding:2px 0}.wt-nav::-webkit-scrollbar{display:none}
+.wt-nav button{flex:none;padding:5px 12px;border:1px solid #d9d5ce;border-radius:999px;background:#fff;color:#55555b;font-size:12px;font-weight:700}
+.wt-nav button.on{background:#18181b;border-color:#18181b;color:#fff}.wt-nav button.bomb.on{background:#dc2f36;border-color:#dc2f36}
+.wt-swipe{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;-webkit-overflow-scrolling:touch;overscroll-behavior-x:contain}.wt-swipe::-webkit-scrollbar{display:none}
+.wt-swipe>.wt-squad{flex:0 0 100%;scroll-snap-align:start;scroll-snap-stop:always;margin:0;box-sizing:border-box}
+.wt-swipe-hint{text-align:center;margin:4px 0 8px;font-size:11px}
+.wt-weapon{justify-content:center}.wt-weapon img{width:28px;height:28px}.wt-noicon{display:grid;place-items:center;width:28px;height:28px;border-radius:6px;background:#ebe8e4;color:#9a9aa0;font-style:normal;font-size:12px}
+.wt-squad li{min-height:38px}
+/* 各位置按职责着色（和后台、MASS 报名一致）：坦克蓝、辅助黄、治疗绿、输出红 */
+.wt-squad li{--rc:#c9c5be;--rt:#f1efec;border-left:5px solid var(--rc);background:linear-gradient(90deg,var(--rt) 0%,rgba(255,255,255,0) 62%)!important}
+.wt-squad li.r-tank{--rc:#2f6fca;--rt:#cfe2fb}.wt-squad li.r-support{--rc:#f0b400;--rt:#fff0b0}.wt-squad li.r-healer{--rc:#2e9148;--rt:#cdeed7}.wt-squad li.r-dps{--rc:#dc2f36;--rt:#fbd5d4}.wt-squad li.r-battle_mount{--rc:#5d6470;--rt:#eceef1}
+.wt-squad li>i{color:var(--rc);opacity:.9}
+.wt-squad li.is-caller{box-shadow:inset 0 0 0 2px var(--rc)}
+/* 战报统计卡片里的指挥 ID：主 caller 红、副 caller 黄、炸弹队指挥黑；公会列表卡片上的一行小字 */
+.wt-roles{display:grid;gap:8px;margin-top:12px;padding-top:12px;border-top:1px solid #eceae6}
+.wt-role{display:flex;align-items:flex-start;gap:10px}.wt-role>small{flex:0 0 68px;padding-top:3px;font-size:11px;font-weight:700;color:#75757b}
+.wt-role>span{display:flex;flex-wrap:wrap;gap:6px;min-width:0}.wt-role b{padding:2px 10px;border-radius:999px;font-size:12px;background:#ebe8e4;color:#18181b;overflow-wrap:anywhere}
+.wt-role.main b{background:#dc2f36;color:#fff}.wt-role.deputy b{background:#fff0b0;color:#8a6500}.wt-role.bomb b{background:#18181b;color:#fff}
+.wt-card-roles{display:block;color:#b3202a!important;font-size:10px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:150px}
+.wt-chips em{background:#ebe8e4;color:#55555b}.wt-chips em.r-tank{background:#cfe2fb;color:#1d54a8}.wt-chips em.r-support{background:#fff0b0;color:#8a6500}.wt-chips em.r-healer{background:#cdeed7;color:#1c7a37}.wt-chips em.r-dps{background:#fbd5d4;color:#c2242b}.wt-chips em.r-battle_mount{background:#eceef1;color:#4b525d}
+
+/* 一屏看全一队 20 人：行高压到 26px，表头、职责芯片、说明都收紧（20 行 ≈ 520px + 表头约 48px） */
+.saved-battle-detail .battle-context{gap:2px 10px;font-size:11px;margin:0 0 4px}
+.wt-main{margin:4px 0!important;padding:4px 10px!important;font-size:12px!important;border-radius:8px!important}
+.wt-nav{margin:6px 0 4px!important}.wt-nav button{padding:3px 11px!important;font-size:11px!important}
+.wt-swipe{gap:8px}
+.wt-squad>header{padding:4px 8px!important;gap:2px 8px!important;font-size:11px!important;line-height:1.25}
+.wt-squad>header b{font-size:13px!important}
+.wt-chips{flex:1 1 100%;gap:3px!important}.wt-chips em{padding:0 6px!important;font-size:9px!important;line-height:1.5}
+.wt-squad li{grid-template-columns:16px 24px minmax(0,1fr) 30px 34px 30px!important;gap:4px!important;min-height:26px!important;height:26px;padding:0 8px 0 6px!important;font-size:10px!important;border-left-width:4px!important}
+.wt-squad li>i{font-size:11px!important}
+.wt-squad li>b{font-size:11px!important}.wt-squad li>b .wt-tag{padding:0 5px!important;font-size:8px!important;margin-left:4px!important}
+.wt-weapon img,.wt-noicon{width:22px!important;height:22px!important}
+.wt-swipe-hint{margin:2px 0!important;font-size:10px!important}.wt-how{font-size:10px!important}
+/* 行高随屏幕高度自动缩放：矮屏手机也尽量一屏放下 20 人（21px~28px） */
+.wt-swipe{--rh:clamp(21px,calc((100vh - 330px) / 20),28px)}
+.wt-squad li{height:var(--rh)!important;min-height:0!important}
+.wt-weapon img,.wt-noicon{width:calc(var(--rh) - 4px)!important;height:calc(var(--rh) - 4px)!important}
+/* 卡片式滑动：当前队占 84%，右边露出下一队的一小截（色条+编号+武器图标）；滑动时当前队放大变清晰，旁边的队缩小、变淡、往后退 */
+.wt-swipe{gap:8px;padding:2px 0 4px}
+.wt-swipe>.wt-squad{flex:0 0 84%!important;transition:transform .1s linear,opacity .1s linear;will-change:transform,opacity;background:#fff}
+.wt-swipe::after{content:'';flex:0 0 16%}
+
+/* ⟦guild⟧“MASS记录”封存卡片里的队伍配置（复用上面的左右滑动小队视图） */
+.ms-squads{padding:8px 14px 10px 18px;border-top:1px solid #f2ecea}
+.ms-squads>summary{cursor:pointer;list-style:none;display:flex;align-items:baseline;gap:8px;font-size:13px;font-weight:800;color:#1d1a1a}.ms-squads>summary::-webkit-details-marker{display:none}.ms-squads>summary::after{content:'▾';margin-left:auto;color:#9a918e}.ms-squads:not([open])>summary::after{content:'▸'}
+.ms-squads>summary small{font-weight:400;color:#8a817e;font-size:11px}
+.ms-squad-battle{margin-top:8px}.ms-squad-battle h4{display:flex;align-items:baseline;gap:10px;margin:0;font-size:12px;color:#55555b}.ms-squad-battle h4 b{font:400 18px/1 Impact,"Arial Narrow",sans-serif;color:#b3262c}.ms-squad-battle h4 small{margin-left:auto;color:#8a817e;font-size:11px}
+.ms-squad-body{margin:0 -4px}
+/* Readable role bands, including archived MASS snapshots. */
+.ms-squads .wt-squad li{background:linear-gradient(90deg,var(--rt) 0%,var(--rt) 22%,#fff 100%)!important;border-left:5px solid var(--rc)!important}
+.ms-squads .wt-squad li.r-tank{--rc:#245fae;--rt:#c5ddfb}
+.ms-squads .wt-squad li.r-support{--rc:#886200;--rt:#ffeaa0}
+.ms-squads .wt-squad li.r-healer{--rc:#23743c;--rt:#c3ebcc}
+.ms-squads .wt-squad li.r-dps{--rc:#b82832;--rt:#facbd0}
+.ms-squads .wt-squad li>i{font:800 10px/1 system-ui!important;color:var(--rc)!important;opacity:1}

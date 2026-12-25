@@ -1,0 +1,420 @@
+/* MASS 管理页：复用后台既有的 panel / table / field 样式，这里只补少量差异。 */
+body[data-page="mass"] .reporttabs{margin:18px 0 10px;display:flex;flex-wrap:wrap;gap:8px}
+body[data-page="mass"] .reporttabs button small{opacity:.65;margin-left:4px}
+body[data-page="mass"] td .small{max-width:260px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+body[data-page="mass"] td .small.muted{opacity:.6}
+body[data-page="mass"] .command-results{display:grid;gap:6px;max-height:48vh;overflow:auto}
+body[data-page="mass"] .command-result,#dialog .command-result{display:flex;justify-content:space-between;gap:10px;align-items:center;padding:10px 12px;text-align:left;border:1px solid var(--line);border-radius:10px;background:transparent;cursor:pointer}
+#dialog .command-results{display:grid;gap:6px;max-height:48vh;overflow:auto}
+#dialog .command-result:disabled{opacity:.45;cursor:not-allowed}
+body[data-page="mass"] h3{margin:22px 0 8px;font-size:14px}
+body[data-page="mass"] .panel+.panel{margin-top:16px}
+
+.mass-activity-section{margin:24px 0}.mass-activity-section h2{font-size:18px;margin:0 0 14px}.mass-activity-section h2 small{font-size:12px;color:#666;margin-left:8px}.mass-activity-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:12px}.mass-activity-card{display:flex;flex-direction:column;gap:13px;min-width:0;text-align:left;padding:18px;background:#fff;border:1px solid #d9d9dc;border-radius:12px;color:#242426;cursor:pointer;transition:border-color .16s,background .16s}.mass-activity-card:hover{border-color:#a8a8ad}.mass-activity-card.is-selected{border-color:#c92737;background:#fff6f6}.mass-activity-card>strong{font-size:17px;overflow-wrap:anywhere}.mass-activity-status{display:flex;justify-content:space-between;gap:8px;font-size:11px;color:#8a2632}.mass-activity-status>span{color:#68686c}.mass-activity-time{display:flex;align-items:baseline;flex-wrap:wrap;gap:8px;font-size:15px}.mass-activity-time>b{font-size:24px;font-variant-numeric:tabular-nums}.mass-activity-time>small{font-size:10px;color:#666}.mass-activity-place{font-size:12px;min-height:18px;overflow-wrap:anywhere}.mass-activity-footer{display:flex;justify-content:space-between;padding-top:12px;border-top:1px solid #e5e2e2;font-size:12px}.mass-history-cards,.mass-archive-tools{margin:20px 0}.mass-history-cards>summary,.mass-archive-tools>summary{cursor:pointer;font-size:15px;font-weight:650;padding:12px 0}.mass-history-cards>summary span{font-size:12px;color:#666;margin-left:8px}.mass-history-cards>.mass-activity-cards{margin-top:8px}.mass-board-heading{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin:22px 0 10px}.mass-board-heading h3{margin:0!important}.mass-board-heading>span{font-size:12px;color:#666}.mass-board-scroll{max-width:100%;overflow:auto;padding-bottom:8px;scrollbar-color:#b4b4b8 #eee}.mass-team-board{display:grid;grid-template-columns:repeat(var(--mass-team-count),minmax(230px,1fr));gap:10px;min-width:calc(var(--mass-team-count)*230px + (var(--mass-team-count) - 1)*10px)}.mass-board-team{min-width:0;border:1px solid #d6d6d9;border-radius:10px;overflow:hidden;background:#fff}.mass-board-team>header{position:static!important;display:flex!important;justify-content:space-between!important;align-items:center!important;padding:10px 12px!important;background:#29292e!important;color:#fff!important;min-height:0!important;height:auto!important;border:0!important}.mass-board-team>header strong{font-size:15px}.mass-board-team>header span{font-size:12px;font-variant-numeric:tabular-nums;color:#ddd}.mass-board-row{display:grid;grid-template-columns:18px 22px minmax(65px,1fr) minmax(65px,.95fr);align-items:center;min-height:35px;border-bottom:1px solid #e4e4e7;font-size:11px}.mass-board-row:last-child{border-bottom:0}.mass-row-number{text-align:center;color:#74747b;font-size:10px}.mass-row-role{display:flex;align-items:center;justify-content:center;align-self:stretch;font-size:11px;font-weight:700;color:#fff;background:#777}.mass-row-role.role-tank{background:#3d79ba}.mass-row-role.role-support{background:#e7bf31;color:#473900}.mass-row-role.role-dps{background:#c7454d}.mass-row-role.role-healer{background:#3d9251}.mass-row-role.role-battle_mount{background:#727279}.mass-row-role.role-looter{background:#b8791d}.mass-board-row button{min-width:0!important;max-width:none!important;border:0!important;border-radius:0!important;background:transparent!important;color:#242426!important;padding:3px 5px!important;height:34px;font-size:11px!important;box-shadow:none!important}.mass-row-equipment{display:flex;align-items:center;gap:4px;text-align:left}.mass-row-equipment>span,.mass-row-member{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.mass-equipment-image{flex:0 0 25px;width:25px;height:25px;object-fit:contain}.mass-row-member{text-align:right;font-weight:650}.mass-row-member.is-empty{color:#777!important;font-weight:400}.mass-board-row button:hover:not(:disabled){background:#fff0f0!important;color:#ae2231!important}.mass-board-row button:disabled{cursor:default;opacity:.7}.mass-activity-card:focus-visible,.mass-board-row button:focus-visible{outline:2px solid #c92737;outline-offset:-3px}.mass-board-special{max-width:340px;margin-top:15px}.mass-board-special h3{margin:0 0 8px!important}.mass-board-special>.mass-board-row{background:#fff;border:1px solid #d6d6d9;border-radius:8px;overflow:hidden}@media(max-width:650px){.mass-activity-cards{grid-template-columns:minmax(0,1fr)}.mass-activity-card{padding:15px}.mass-activity-time>b{font-size:22px}.mass-board-scroll{margin:0 -8px}.mass-team-board{grid-template-columns:repeat(var(--mass-team-count),260px);min-width:max-content}.mass-board-heading>span{font-size:11px}.mass-board-row{min-height:38px}.mass-board-row button{height:37px}}
+
+@media(max-width:650px){body[data-page="mass"] main{margin-left:0!important;width:100%!important;max-width:100%!important;padding:16px!important;box-sizing:border-box}body[data-page="mass"] .panel{padding:14px}body[data-page="mass"] .mass-activity-section h2{font-size:17px}}
+
+@media(max-width:650px){body[data-page="mass"]{display:block!important;min-width:0!important}body[data-page="mass"] .sidebar{position:relative!important;width:100%!important;max-width:100%!important;height:auto!important;box-sizing:border-box}body[data-page="mass"] main{display:block!important;margin:0!important;min-width:0!important;grid-area:auto!important;left:auto!important;max-width:100%!important}body[data-page="mass"] main>header{width:auto!important;min-width:0!important}}
+
+/* Compact boards keep their width even when only two or three teams exist. */
+body[data-page="mass"] .mass-team-board{grid-template-columns:repeat(var(--mass-team-count),220px);width:max-content;min-width:0;gap:8px}body[data-page="mass"] .mass-board-team>header{padding:8px 9px!important}body[data-page="mass"] .mass-board-row{grid-template-columns:16px 20px minmax(80px,1fr) minmax(72px,.95fr)}body[data-page="mass"] .mass-board-row button{padding-left:3px!important;padding-right:3px!important}body[data-page="mass"] .mass-row-equipment{gap:3px}body[data-page="mass"] .mass-equipment-image{flex-basis:23px;width:23px;height:23px}body[data-page="mass"] .mass-board-special{max-width:220px}
+
+/* 活动信息表单：四个必填项排成一行的紧凑小输入框（窄屏自动换行） */
+.mass-info-form{display:flex;flex-wrap:wrap;align-items:flex-end;gap:10px 12px;margin:0 0 6px}
+.mass-info-form .field{display:grid;gap:4px;margin:0;font-size:12px;color:#686e78}
+.mass-info-form input,.mass-info-form select{height:34px;padding:0 10px;font-size:13px;box-sizing:border-box;min-width:0}
+.mass-info-form .f-name{width:210px}
+.mass-info-form .f-time{width:196px}
+.mass-info-form .f-place{width:190px}
+.mass-info-form .f-teams{width:84px}
+.mass-info-actions{display:flex;align-items:center;gap:8px;margin-left:auto}
+.mass-info-actions button{height:34px;padding:0 14px;font-size:13px}
+@media(max-width:650px){.mass-info-form .f-name,.mass-info-form .f-place{width:100%}.mass-info-form .f-time{flex:1 1 170px;width:auto}.mass-info-actions{margin-left:0;width:100%}}
+
+/* 拖动成员到空位：被拖的半透明，所有空位亮起虚线，悬停的空位高亮 */
+.mass-row-member:not(.is-empty):not(:disabled){cursor:grab}
+.mass-row-member.is-dragging{opacity:.45}
+body.mass-dragging .mass-row-member.is-empty{outline:1.5px dashed #c92737;outline-offset:-3px;background:#fff6f6!important;color:#c92737!important}
+body.mass-dragging .mass-row-member.is-empty.drop-ready{background:#c92737!important;color:#fff!important;outline-style:solid}
+
+/* 指挥：编辑页的指挥行、被锁定的位置、发布弹窗里的位置选择 */
+.mass-commander{display:flex;align-items:center;gap:10px;margin:8px 0 4px;padding:8px 12px;border:1px solid #e7d9a5;border-radius:10px;background:#fffaf0;font-size:13px}
+.mass-commander-label{font-weight:700;color:#8a6500}
+.mass-commander small{color:#8a6500}
+.mass-commander button{margin-left:auto}
+.mass-commander button + button{margin-left:0}
+.mass-board-row.is-locked{background:#fff8e1}
+.mass-row-member.is-locked{font-weight:800;cursor:not-allowed!important}
+.mass-cmd{display:inline-block;margin-left:5px;padding:0 5px;border-radius:999px;background:#e0a800;color:#3b2f00;font-size:9px;font-style:normal;font-weight:800;line-height:15px;vertical-align:1px}
+.mass-cmd-slot{display:flex;gap:6px}
+.mass-cmd-slot select{flex:1;min-width:0}
+
+/* 选人弹窗：常玩此武器的成员排在最前，带出勤次数 */
+.mass-suggest-head{margin:10px 0 4px;font-size:12px;font-weight:700;color:#8a2632}
+.mass-suggest-head.muted{color:#777;font-weight:400}
+#dialog .command-result > span{font-weight:650}
+#dialog .command-result.is-favourite{background:#fff8f8;border-color:#efc8cc}
+#dialog .command-result.is-favourite small{color:#8a2632}
+
+/* 选成员/选装备：贴着被点的按钮弹出的小浮层（不再整块从右边滑出） */
+.mass-pop{position:fixed;z-index:60;display:flex;flex-direction:column;box-sizing:border-box;padding:14px 14px 12px;background:#fff;border:1px solid #d9dde4;border-radius:14px;box-shadow:0 18px 50px rgba(16,24,40,.28),0 2px 8px rgba(16,24,40,.12);overflow:hidden;animation:massPopIn .12s ease-out}
+.mass-pop h2{margin:0 24px 6px 0;font-size:15px}
+.mass-pop .sub{margin:0 0 8px;font-size:12px;color:#6b7280}
+.mass-pop .field{margin:0 0 8px;font-size:12px}
+.mass-pop .field input{height:34px;font-size:13px}
+.mass-pop .command-results{display:grid;gap:4px;flex:1 1 auto;min-height:0;overflow:auto;padding-right:2px}
+.mass-pop .command-result{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:7px 10px;text-align:left;border:1px solid #e6e9ee;border-radius:8px;background:#fff;font-size:13px;cursor:pointer}
+.mass-pop .command-result:hover:not(:disabled){border-color:#c92737;background:#fff6f6}
+.mass-pop .command-result:disabled{opacity:.45;cursor:not-allowed}
+.mass-pop .command-result.is-favourite{background:#fff8f8;border-color:#efc8cc}
+.mass-pop .command-result.is-favourite small{color:#8a2632}
+.mass-pop .actions{display:flex;justify-content:flex-end;gap:8px;margin:10px 0 0}
+.mass-pop .actions button{height:32px;padding:0 12px;font-size:13px}
+.mass-pop-x{position:absolute;right:8px;top:6px;width:28px;height:28px;border:0;border-radius:8px;background:transparent;color:#9aa1ac;font-size:20px;line-height:1;cursor:pointer}
+.mass-pop-x:hover{background:#f1f3f6;color:#444}
+@keyframes massPopIn{from{opacity:0;transform:translateY(-4px)}to{opacity:1;transform:none}}
+
+/* MASS 页其余弹窗（发布、确认、指挥、封存）：居中的紧凑窗口，不再是整屏高的右侧抽屉 */
+body[data-page="mass"] dialog#dialog{inset:0;margin:auto;width:min(480px,92vw);height:auto;max-height:86vh;border:1px solid #e5e8ed;border-radius:16px;padding:46px 26px 22px;box-shadow:0 24px 80px rgba(16,24,40,.3);animation:massDialogIn .16s ease-out}
+body[data-page="mass"] dialog#dialog:has(#massPublishForm){width:min(580px,94vw)}
+body[data-page="mass"] dialog#dialog h2{margin-bottom:14px}
+@keyframes massDialogIn{from{opacity:0;transform:translateY(8px) scale(.98)}to{opacity:1;transform:none}}
+body[data-page="mass"] dialog#dialog:has(#massPublishForm){width:min(680px,94vw)}
+#massPublishForm .gridform{grid-template-columns:repeat(3,minmax(0,1fr));gap:0 12px}
+#massPublishForm .field{margin-bottom:12px}
+#massPublishForm .field input,#massPublishForm .field select{height:36px;font-size:13px}
+@media(max-width:700px){#massPublishForm .gridform{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* KOOK 在线 / 语音频道标注 */
+.kook-dot{display:inline-block;width:8px;height:8px;margin-right:6px;border-radius:50%;background:#2ea043;box-shadow:0 0 0 2px rgba(46,160,67,.2);vertical-align:1px}
+.kook-tag{display:inline-block;margin-left:4px;padding:0 6px;border-radius:999px;background:#e6f4ea;color:#1c6b2f;font-size:10px;font-style:normal;font-weight:700;line-height:16px;vertical-align:1px}
+.kook-tag.voice{background:#2ea043;color:#fff}
+.mass-pop .command-result.is-voice{background:#f3fbf5;border-color:#bfe3c8}
+.mass-suggest-head.voice{color:#1c6b2f}
+
+/* 选人浮层：名字一行，下面一行写“这把武器 N 次 · 总出勤 M 次”，避免右侧挤成两行 */
+.mass-pop .command-result{flex-direction:column;align-items:flex-start;gap:2px}
+.mass-pop .command-result small{display:block;width:100%;font-size:11.5px;line-height:1.35}
+.mass-pop .command-result small b{color:#8a2632}
+
+/* 日期（日历）+ 星期 + 24 小时制时间 */
+.mass-datefield,.mass-timefield,.mass-datetime{display:flex;align-items:center;gap:6px;min-width:0}
+.mass-datefield input[type=date]{flex:1 1 auto;min-width:0}
+.mass-weekday{flex:0 0 auto;padding:2px 8px;border-radius:999px;background:#eef1f5;color:#3a4352;font-size:12px;font-weight:700;line-height:18px}
+.mass-weekday.is-weekend{background:#fdeceb;color:#c2242b}
+.mass-timefield select{flex:1 1 0;min-width:0}
+.mass-timefield i{font-style:normal;color:#6b7280;font-weight:700}
+.mass-info-form .f-time{width:318px}
+.mass-info-form .f-time .mass-datefield{flex:1.5 1 0}
+.mass-info-form .f-time .mass-timefield{flex:1 1 0}
+#massPublishForm .field small.muted{font-weight:400;color:#8a6500}
+
+/* 删除已有人报名/已封存的 MASS：醒目的确认 */
+.mass-delete-warn{margin:0 0 12px;padding:10px 12px;border:1px solid #f0b8bb;border-radius:10px;background:#fff4f4;color:#7a1f26;font-size:13px;line-height:1.55}
+.mass-delete-warn b{display:block;margin-bottom:2px;color:#b3202a}
+.mass-delete-confirm{display:flex;align-items:center;gap:8px;margin:0 0 6px;font-size:13px;cursor:pointer}
+#massConfirmDelete:disabled{opacity:.45;cursor:not-allowed}
+
+/* 关注公会（admin/watch.js）：公会/战报卡片 + 与 MASS 组队配置同款的队伍表 */
+.watch-search{display:flex;gap:10px;align-items:flex-end;margin:10px 0 14px}.watch-search .field{flex:1;max-width:380px}
+.watch-result{display:flex;align-items:center;gap:12px;padding:8px 0;border-bottom:1px solid #e6e3de;flex-wrap:wrap}.watch-result>span{flex:1}
+.watch-min input,.watch-result input{width:58px;margin:0 4px}
+.watch-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px;margin-top:12px}
+.watch-card{display:flex;flex-direction:column;gap:10px;padding:14px;border:1px solid #e6e3de;border-radius:14px;background:#fff;box-shadow:0 1px 2px #0000000d}.watch-card.is-open{border-color:#dc2f36;box-shadow:0 0 0 2px #fdeceb}
+.watch-card>header{display:flex;justify-content:space-between;align-items:flex-start;gap:8px}.watch-card>header b{font-size:16px}.watch-card>header small{display:block;color:#75757b}
+.watch-card-kd{display:flex;align-items:baseline;gap:6px}.watch-card-kd b{font:400 38px/1 Impact,"Arial Narrow",sans-serif;color:#dc2f36}.watch-card-kd span{color:#75757b;font-size:12px}
+.watch-card-stats{display:grid;grid-template-columns:1fr 1fr;gap:6px 12px;font-size:12px;color:#55555b}.watch-card-stats b{color:#18181b;font-size:14px}
+.watch-card-error{color:#c1222b;font-size:12px}.watch-card>footer{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:auto;padding-top:10px;border-top:1px solid #eceae6;font-size:12px}
+.watch-battles{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:12px}
+.watch-battle{display:grid;gap:4px;text-align:left;padding:12px 14px;border:1px solid #e6e3de!important;border-radius:12px!important;background:#fff!important;color:#18181b!important;cursor:pointer;height:auto!important}
+.watch-battle.is-open{border-color:#dc2f36!important;background:#fdeceb!important}.watch-battle:hover{border-color:#dc2f36!important}
+.watch-battle-time{font-size:12px;color:#75757b}.watch-battle-kd{display:flex;align-items:baseline;gap:5px}.watch-battle-kd b{font:400 30px/1 Impact,"Arial Narrow",sans-serif;color:#dc2f36}.watch-battle-kd small{color:#75757b}
+.watch-battle-kdv{font-weight:700}.watch-battle-meta{display:flex;gap:10px;font-size:12px;color:#55555b}.watch-battle em{font-style:normal;color:#b3202a;font-size:12px;font-weight:700}
+.watch-main-caller{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:10px 0;padding:10px 14px;border:1px solid #f6c9c8;border-radius:12px;background:#fdeceb}.watch-main-caller select{margin-left:auto}.watch-guild-kd{flex:1 1 100%;font-size:12px;color:#55555b}
+.watch-team-board{display:grid!important;grid-template-columns:repeat(auto-fill,336px)!important;gap:12px!important;min-width:0!important;justify-content:start}
+.watch-team.is-bomb{border-color:#dc2f36}.watch-team.is-bomb>header{background:#b3202a!important}
+.watch-kdbar{display:flex;justify-content:space-between;gap:8px;padding:8px 12px;background:#faf9f7;border-bottom:1px solid #e4e4e7;font-size:12px;color:#55555b}.watch-kdbar b{color:#18181b;font-size:14px}.watch-kdbar .kd b{color:#dc2f36;font:400 18px/1 Impact,"Arial Narrow",sans-serif}
+.watch-squad-tools{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;padding:7px 12px;border-bottom:1px solid #e4e4e7;font-size:12px}.watch-bomb{display:flex;align-items:center;gap:4px;font-weight:700}.watch-caller{font-weight:700}.watch-caller select{max-width:130px}
+.watch-unknown{margin:0;padding:8px 12px;font-size:12px;color:#75757b;border-bottom:1px solid #e4e4e7}
+.watch-chips{display:flex;flex-wrap:wrap;gap:4px;padding:6px 12px;border-bottom:1px solid #e4e4e7}.watch-chips em{padding:1px 8px;border-radius:999px;background:#fff;border:1px solid #f6c9c8;color:#b3202a;font-size:11px;font-style:normal}
+.watch-team .mass-board-row,.watch-colhead{display:grid;grid-template-columns:18px 22px minmax(0,1fr) minmax(0,1fr) 36px 40px;align-items:center}.watch-team .mass-board-row>span{min-width:0}.watch-colhead{min-height:22px;padding:0;background:#f4f2ef;border-bottom:1px solid #e4e4e7;font-size:10px;color:#75757b}.watch-colhead span{text-align:center}.watch-colhead span:nth-child(3),.watch-colhead span:nth-child(4){text-align:left;padding-left:4px}.watch-row-fame{text-align:right;padding-right:6px;color:#75757b;font-size:10px;font-variant-numeric:tabular-nums}
+.watch-row-kd{text-align:right;padding-right:4px;color:#18181b;font-weight:700;font-variant-numeric:tabular-nums}.watch-team .mass-cmd.main{background:#18181b}
+/* 关注公会：公会级指挥设置 */
+.watch-roles{display:grid;grid-template-columns:1fr 1fr;gap:6px 8px;padding:10px;border:1px dashed #d9d5ce;border-radius:10px;background:#faf9f7}
+.watch-roles label{display:grid;gap:2px;font-size:11px;color:#55555b}.watch-roles label.wide{grid-column:1 / -1}.watch-roles input{min-width:0;padding:5px 7px;font-size:12px}.watch-roles button{grid-column:1 / -1;justify-self:end}
+.watch-lead{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:7px 12px;background:#fdeceb;border-bottom:1px solid #f6c9c8;font-size:12px;color:#b3202a}.watch-lead b{color:#18181b}.watch-lead.bomb{background:#fff3e0;color:#9a5b00}
+.watch-main-caller.none{background:#f4f2ef;border-color:#e0dcd6}.watch-main-caller b{font-size:14px}.watch-main-caller small{color:#75757b}
+.watch-team .mass-cmd.main{background:#dc2f36}.watch-team .mass-cmd.deputy{background:#8a6500}.watch-team .mass-cmd.bomb{background:#b3202a}
+/* 关注公会：合并公会 / 指挥输入 */
+.watch-roles{display:grid;grid-template-columns:1fr;gap:8px}.watch-roles>label{display:grid;gap:4px}
+.watch-role-input{display:flex;gap:4px;align-items:center}.watch-role-input input{flex:1;min-width:0}.watch-role-input button{padding:2px 8px}
+.watch-roles-actions{display:flex;flex-wrap:wrap;gap:6px;justify-content:flex-end}
+.watch-merge{display:flex;align-items:center;flex-wrap:wrap;gap:6px;font-size:12px;color:#55555b}.watch-merge select{max-width:200px;font-size:12px}
+.watch-merged{display:inline-flex;align-items:center;gap:4px;padding:2px 4px 2px 9px;border-radius:999px;background:#fdeceb;color:#b3202a;font-weight:700}.watch-merged button{border:0!important;background:transparent!important;color:#b3202a!important;padding:0 5px!important;min-height:0!important;cursor:pointer}
+.watch-alliance{margin-left:8px;padding:1px 8px;border-radius:999px;background:#18181b;color:#fff;font-size:11px;font-style:normal}
+/* 关注公会：公会卡片——接近正方形（长宽比约 4:3），指挥与合并默认收起 */
+.watch-search{align-items:center!important;margin:8px 0 12px!important}.watch-search .field{max-width:420px;margin:0}.watch-search .field input{height:34px;box-sizing:border-box}.watch-search>button{height:34px;padding:0 18px;border-radius:8px;font-size:13px;margin-top:20px}
+.watch-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(252px,1fr))!important;gap:14px!important;margin-top:12px!important;align-items:start}
+.watch-cards .watch-card{display:flex;flex-direction:column;gap:0;padding:0;border:1px solid #e6e3de;border-radius:14px;background:#fff;box-shadow:0 1px 3px #0000000f;overflow:hidden}
+.watch-cards .watch-card.is-open{border-color:#dc2f36;box-shadow:0 0 0 2px #fdeceb}
+.wc-head{display:flex;align-items:flex-start;justify-content:space-between;gap:8px;padding:12px 12px 0}
+.watch-card-name{display:grid;gap:2px;min-width:0}.watch-card-name b{font-size:16px;line-height:1.25;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.watch-card-name small{color:#75757b;font-size:11px;line-height:1.2}
+.wc-head button{height:26px;min-width:26px;padding:0 7px;border-radius:7px;line-height:1}
+.wc-body{display:grid;grid-template-columns:84px 1fr;align-items:center;gap:10px;padding:12px}
+.watch-cards .watch-card-kd{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;height:78px;border-radius:12px;background:#fdeceb;line-height:1}
+.watch-cards .watch-card-kd b{font:400 34px/1 Impact,"Arial Narrow",sans-serif;color:#dc2f36}.watch-cards .watch-card-kd span{font-size:11px;color:#b3202a;font-weight:700}
+.watch-cards .watch-card-stats{display:grid;grid-template-columns:1fr 1fr;gap:6px;font-size:11px}
+.watch-card-stats .c{display:grid;justify-items:center;align-content:center;gap:2px;height:36px;border-radius:8px;background:#f4f2ef}.watch-card-stats .c small{font-size:10px;color:#75757b;line-height:1}.watch-card-stats .c b{font:400 16px/1 Impact,"Arial Narrow",sans-serif;color:#18181b}
+.watch-card-stats .watch-card-error,.watch-card-stats .muted{grid-column:1 / -1}
+.wc-foot{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:0 12px 12px}
+.wc-foot .watch-min{display:flex;align-items:center;gap:4px;height:30px;padding:0 8px;border:1px solid #d9d5ce;border-radius:8px;background:#fff;font-size:11px;color:#55555b;white-space:nowrap}.wc-foot .watch-min input{width:34px;height:24px;margin:0;padding:0 2px;border:0!important;background:transparent!important;text-align:center;font-size:14px;font-weight:700}
+.wc-foot button{height:30px;padding:0 14px;border-radius:8px;font-size:12px;line-height:1}
+.watch-card-more{border-top:1px solid #eceae6;background:#faf9f7}.watch-card-more>summary{cursor:pointer;list-style:none;padding:8px 12px;font-size:11px;font-weight:700;color:#55555b;display:flex;align-items:center;gap:8px}
+.watch-card-more>summary::-webkit-details-marker{display:none}.watch-card-more>summary::after{content:'▾';color:#9a9aa0;margin-left:auto}.watch-card-more[open]>summary::after{content:'▴'}
+.watch-more-brief{font-weight:400;color:#75757b;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;min-width:0;flex:1;text-align:right}
+.watch-card-more>.watch-merge,.watch-card-more>.watch-roles{padding:10px 12px;border-top:1px solid #eceae6;background:transparent;border-radius:0;border-left:0;border-right:0;border-bottom:0}
+.watch-card-more .watch-merge{flex-wrap:wrap}
+.watch-card-more .watch-roles{display:grid;grid-template-columns:1fr;gap:8px;align-items:start}.watch-card-more .watch-roles>label{font-size:11px;font-weight:700;color:#55555b;align-content:start}.watch-card-more .watch-roles .watch-role-input input{height:28px;box-sizing:border-box;font-size:12px;font-weight:400}.watch-card-more .watch-roles .watch-role-input button{height:28px;width:28px;padding:0}
+.watch-card-more .watch-roles-actions{grid-column:1 / -1;justify-content:flex-end;gap:6px}.watch-card-more .watch-roles-actions button{height:28px;padding:0 12px;border-radius:7px}
+.watch-card-more .watch-merge{display:flex;align-items:center;gap:8px;font-size:11px;font-weight:700;color:#55555b}.watch-card-more .watch-merge select{height:28px;font-size:12px;font-weight:400}
+/* 语音统计（admin/voice.js） */
+.voice-status{display:grid;grid-template-columns:repeat(3,minmax(0,1fr)) auto;gap:10px;margin:12px 0}
+.voice-metric{display:grid;gap:2px;align-content:start;padding:10px 12px;border:1px solid #e6e3de;border-radius:12px;background:#fff}.voice-metric small{font-size:11px;color:#75757b}.voice-metric b{font:400 26px/1.1 Impact,"Arial Narrow",sans-serif;color:#18181b}.voice-metric b small{font:400 12px sans-serif;color:#75757b;margin-left:2px}.voice-metric em{font-style:normal;font-size:11px;color:#75757b}
+.voice-metric.ok b{color:#1c7a38}.voice-metric.no b{color:#c1222b}.voice-metric.warn b{color:#9a5b00}
+.voice-actions{display:flex;flex-direction:column;gap:6px;justify-content:center}.voice-actions button{height:34px;padding:0 14px;border-radius:8px}
+.voice-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px;margin:14px 0}
+.voice-card{display:flex!important;flex-direction:column;align-items:stretch;gap:6px;text-align:left;padding:14px!important;border:1px solid #e6e3de!important;border-radius:14px!important;background:#fff!important;color:#18181b!important;box-shadow:0 1px 3px #0000000f;cursor:pointer;height:auto!important}
+.voice-card:hover{border-color:#dc2f36!important}.voice-card.is-open{border-color:#dc2f36!important;box-shadow:0 0 0 2px #fdeceb}.voice-card.st-recording{background:#fffaf8!important}
+.voice-card-top{display:flex;justify-content:space-between;align-items:center;font-size:11px}.voice-kind{color:#75757b}
+.voice-state{display:inline-flex;align-items:center;gap:5px;padding:1px 9px;border-radius:999px;font-weight:700;background:#ebe8e4;color:#55555b}.voice-state.recording{background:#fdeceb;color:#b3202a}.voice-state.scheduled{background:#fff3cd;color:#8a6500}.voice-state i{width:7px;height:7px;border-radius:50%;background:#dc2f36;animation:voicepulse 1.2s infinite}
+@keyframes voicepulse{50%{opacity:.25}}
+.voice-card-name{font-size:16px;line-height:1.25}.voice-card-time{font-size:12px;color:#75757b}
+.voice-card-main{display:grid;grid-template-columns:auto 1fr;grid-template-rows:auto auto;gap:2px 10px;align-items:center;margin-top:4px}.voice-big{font:400 40px/1 Impact,"Arial Narrow",sans-serif;color:#dc2f36;grid-row:1 / span 2}.voice-big small{font-size:18px;color:#75757b}.voice-big-label{font-size:11px;color:#75757b;line-height:1.35}
+.voice-spark{grid-column:1 / -1;width:100%;height:34px;margin-top:4px}
+.voice-card-foot{display:flex;flex-wrap:wrap;gap:4px 12px;font-size:11px;color:#75757b;padding-top:8px;border-top:1px solid #eceae6}.voice-card-foot b{color:#18181b}.voice-card-foot .warn{color:#9a5b00;font-weight:700}.voice-card-foot .gap{color:#c1222b;font-weight:700}
+.voice-detail-head{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:flex-start}.voice-detail-head>div:first-child{display:grid;gap:2px}.voice-detail-head b{font-size:18px}.voice-detail-head span,.voice-detail-head small{font-size:12px;color:#75757b}.voice-detail-actions{display:flex;gap:6px;align-items:center}
+.voice-metrics{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:10px;margin:12px 0}
+.voice-chart-box{padding:10px 12px;border:1px solid #e6e3de;border-radius:12px;background:#fff;margin-bottom:12px}.voice-chart-box h4{margin:0 0 4px;font-size:13px}.voice-chart-box h4 small{color:#75757b;font-weight:400;margin-left:6px}.voice-chart{width:100%;height:auto}
+.voice-gaps{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px;margin:12px 0}
+.voice-gap{display:grid!important;gap:1px;justify-items:start;text-align:left;padding:8px 12px!important;border:1px solid #e6e3de!important;border-radius:10px!important;background:#fff!important;color:#18181b!important;cursor:pointer;height:auto!important}
+.voice-gap b{font:400 24px/1.1 Impact,"Arial Narrow",sans-serif}.voice-gap span{font-size:12px;font-weight:700}.voice-gap small{font-size:10px;color:#75757b}
+.voice-gap.ok b{color:#1c7a38}.voice-gap.no b{color:#c1222b}.voice-gap.warn b{color:#9a5b00}.voice-gap.info b{color:#2f6fca}.voice-gap.is-on{border-color:#dc2f36!important;background:#fdeceb!important}
+.voice-list{border:1px solid #e6e3de;border-radius:12px;background:#fff;overflow:hidden}
+.voice-row{display:grid;grid-template-columns:minmax(120px,1fr) minmax(180px,2.2fr) 92px 92px minmax(120px,1.6fr);gap:10px;align-items:center;padding:7px 12px;border-bottom:1px solid #f1efec;font-size:12px}.voice-row:last-child{border-bottom:0}.voice-row.head{background:#faf9f7;font-size:11px;color:#75757b;font-weight:700}
+.voice-who{display:grid;min-width:0}.voice-who b{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.voice-who small{color:#9a9aa0;font-size:10px}
+.voice-bar{position:relative;display:block;height:12px;border-radius:6px;background:#efece8;overflow:hidden}.voice-bar i{position:absolute;top:0;bottom:0;background:#dc2f36;border-radius:3px}
+.voice-num{display:grid;text-align:right}.voice-num small{color:#75757b}.voice-times{color:#55555b;font-variant-numeric:tabular-nums}
+.voice-tags{display:flex;flex-wrap:wrap;gap:3px}.voice-tags em{padding:0 7px;border-radius:999px;font-size:10px;font-style:normal;font-weight:700;background:#ebe8e4;color:#55555b}.voice-tags .ok{background:#dff3e4;color:#1c7a38}.voice-tags .no{background:#fdeceb;color:#b3202a}.voice-tags .warn{background:#fff3cd;color:#8a6500}.voice-tags .info{background:#e3edfb;color:#2f6fca}
+.voice-chips{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}.voice-chip{display:inline-flex;align-items:baseline;gap:6px;padding:3px 10px;border-radius:999px;background:#ebe8e4;font-size:12px;font-weight:700}.voice-chip small{font-weight:400;color:#75757b}.voice-chip.ok{background:#dff3e4;color:#1c7a38}.voice-chip.no{background:#fdeceb;color:#b3202a}.voice-chip.info{background:#e3edfb;color:#2f6fca}
+.voice-hist{display:grid;grid-template-columns:1fr 1fr;gap:16px}.voice-hist h4{margin:0 0 4px;font-size:13px}
+.voice-form{display:grid;gap:10px;min-width:min(560px,86vw)}.voice-form-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}.voice-form fieldset{border:1px solid #e6e3de;border-radius:10px;padding:10px 12px}.voice-form legend{font-weight:700;font-size:12px;padding:0 6px}
+.voice-rule{display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin:6px 0}.voice-rule input[name=rname]{width:130px}.voice-rule input[name=rmin]{width:64px}
+.voice-check{display:flex;align-items:center;gap:6px;font-size:12px}.voice-checks{display:flex;flex-wrap:wrap;gap:6px 16px}
+@media(max-width:900px){.voice-status{grid-template-columns:1fr 1fr}.voice-row{grid-template-columns:1fr 1fr}.voice-row .voice-bar{grid-column:1 / -1}.voice-row.head{display:none}.voice-hist{grid-template-columns:1fr}}
+
+/* Compact template editor and template selection. */
+.mass-template-choices{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0 16px}
+.mass-template-choice{display:grid;gap:5px;text-align:left;height:auto!important;padding:10px 14px!important;border:1px solid #cbd5e1!important;background:#f8fafc!important;color:#243247!important;border-radius:8px;min-width:155px}
+.mass-template-choice span{font-size:11px;color:#475569}.mass-template-choice.is-selected{border-color:#b42336!important;background:#fff1f3!important}.mass-template-choice:focus-visible{outline:2px solid #b42336;outline-offset:2px}
+.mass-template-toolbar{display:flex;align-items:flex-end;gap:12px;flex-wrap:wrap;margin:10px 0}
+.mass-template-toolbar .field{display:grid;gap:5px;margin:0;width:min(260px,100%)}.mass-template-toolbar>span{font-size:12px;color:#475569;margin-bottom:8px}
+body[data-page="mass"] .mass-template-board,#dialog .mass-template-board{grid-template-columns:repeat(var(--mass-team-count),180px);width:max-content;min-width:0;gap:8px}
+body[data-page="mass"] .mass-template-row,#dialog .mass-template-row{grid-template-columns:16px 20px minmax(0,1fr);min-height:30px}
+.mass-template-row .mass-row-equipment{height:29px;min-width:0;padding:2px 4px;font-size:11px}.mass-template-row .mass-equipment-image{width:23px;height:23px;flex-basis:23px}
+.mass-template-board .mass-board-team>header strong{font-size:13px}.mass-template-board .mass-tpl-remove{height:24px;padding:2px 6px;font-size:11px;background:#334155!important;color:white!important;border:1px solid #64748b!important;border-radius:4px}.mass-tpl-remove:disabled{opacity:.4}
+.mass-template-scroll{margin:12px 0;max-width:100%}.mass-template-row .mass-row-equipment:focus-visible{outline:2px solid #b42336;outline-offset:-2px}
+
+/* 同晚两个时间段 */
+.mass-slot-badge{display:inline-block;margin:4px 0 0;padding:2px 9px;border-radius:999px;background:#1f2a3b;color:#fff;font-size:11px;font-weight:600;width:max-content}
+.mass-slot-tabs{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:0 0 14px;padding:10px 12px;background:#eef2f8;border:1px solid #dbe3ee;border-radius:12px}
+.mass-slot-tabs>span{font-size:12px;color:#5b6a80;margin-right:auto}
+.mass-slot-tabs button{display:flex;align-items:baseline;gap:6px;padding:7px 14px;background:#fff;border:1px solid #cfd8e5;border-radius:10px;font-weight:600}
+.mass-slot-tabs button b{font-size:16px;font-variant-numeric:tabular-nums}.mass-slot-tabs button small{color:#7a879a;font-weight:400}
+.mass-slot-tabs button[aria-pressed=true]{background:#1f2a3b;color:#fff;border-color:#1f2a3b}.mass-slot-tabs button[aria-pressed=true] small{color:#aebbd0}
+.mass-second-slot{display:flex;flex-direction:column;gap:8px;padding:10px 12px;border:1px dashed #b8c4d8;border-radius:10px;background:#f7f9fc;grid-column:1/-1}
+.mass-second-slot.is-on{border-style:solid;border-color:#3f6fb5;background:#eef4fc}
+.mass-second-check{display:flex;align-items:center;gap:8px;font-weight:600;color:#1f2a3b}
+
+/* 同晚两场：单张活动卡片、并排的两张报名表 */
+.mass-group-card{cursor:default}
+.mass-slot-lines{display:grid;gap:6px;margin:4px 0 2px}
+.mass-slot-line{display:flex;align-items:center;gap:8px;width:100%;padding:7px 10px;background:#f7f9fc;border:1px solid #dbe3ee;border-left:4px solid var(--sc,#8a97ab);border-radius:9px;text-align:left}
+.mass-slot-line.s1,.mass-slot-badge.s1,.mass-slot-card.s1{--sc:#c9a14a}.mass-slot-line.s2,.mass-slot-badge.s2,.mass-slot-card.s2{--sc:#4f94d4}
+.mass-slot-line i{font-style:normal;font-size:11px;color:#5b6a80}.mass-slot-line b{font-size:17px;font-variant-numeric:tabular-nums;color:#111c2d}
+.mass-slot-line .mass-slot-count{margin-left:auto;font-size:12px;color:#46566d}.mass-slot-line em{font-style:normal;font-size:10px;color:#7a879a}
+.mass-slot-line.is-on{background:#fff;border-color:var(--sc);box-shadow:0 0 0 2px color-mix(in srgb,var(--sc) 35%,transparent)}
+.mass-slot-badge.s1,.mass-slot-badge.s2{background:var(--sc);color:#fff}
+.mass-slot-pair{display:grid;grid-template-columns:minmax(0,1fr);gap:18px;align-items:start;margin-bottom:14px}     
+.mass-slot-card{margin:0;border-top:4px solid var(--sc,#8a97ab)}
+.mass-slot-card-head{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:10px}
+.mass-slot-card-head strong{font-size:14px}.mass-slot-card-head strong b{font-size:20px;font-variant-numeric:tabular-nums}
+.mass-slot-card-count{font-size:12px;color:#5b6a80}.mass-slot-card-actions{margin-left:auto;display:flex;gap:6px;align-items:center}
+.mass-slot-settings{margin:8px 0 10px}.mass-slot-settings>summary{font-size:12px;color:#5b6a80;cursor:pointer}
+.mass-slot-card .mass-board-scroll{margin:0}
+.mass-slot-card .mass-board-heading{margin-top:8px}.mass-slot-card .mass-board-special{margin-top:8px}
+.mass-cmd-slot2{display:flex;gap:6px;flex-wrap:wrap}.mass-cmd-slot2 input{flex:1;min-width:140px}
+@media(max-width:1250px){.mass-slot-pair{grid-template-columns:1fr}}
+
+
+/* 已进队：管理员标记谁已在游戏里进队，整行变绿 */
+.mass-team-board .mass-board-row,.mass-slot-card .mass-team-board .mass-board-row{grid-template-columns:16px 20px minmax(54px,1fr) minmax(58px,.95fr) 24px!important}
+.mass-row-join{width:20px;height:20px;min-height:0;padding:0;margin:0 3px;border-radius:50%;border:1.5px solid #b8c4d8;background:#fff;color:#fff;font-size:12px;line-height:1;display:grid;place-items:center}
+.mass-row-join:hover{border-color:#2f9e6f}.mass-row-join.is-on{background:#2f9e6f;border-color:#2f9e6f}
+.mass-row-join-blank{display:block}
+.mass-board-row.is-joined{background:#e3f5ea!important;box-shadow:inset 3px 0 #2f9e6f}
+.mass-board-row.is-joined .mass-row-member,.mass-board-row.is-joined .mass-row-equipment span{color:#14532d}
+.mass-board-heading b,.mass-board-team header b{color:#1f8a5b}
+.mass-board-special .mass-board-row{grid-template-columns:16px 20px minmax(54px,1fr) minmax(58px,.95fr) 24px!important}
+
+[data-mass-live-status]{font-size:10px;font-weight:400;color:#557467;margin-left:7px;white-space:nowrap}.mass-live-conflict{font-size:12px;line-height:1.6;color:#a53830;padding:8px;background:#fff2ef;border-radius:6px}
+
+/* 灵活位置（几选一）、备选池、出勤徽章 */
+.mass-row-equipment.has-alts .mass-equipment-image{width:16px;height:16px;margin-right:-4px}
+.mass-row-equipment.has-alts .mass-equipment-image+.mass-equipment-image{margin-left:0}
+.mass-alt-count{font-style:normal;font-size:9px;color:#3f6fb5;background:#e4edf9;border-radius:6px;padding:0 4px;margin-left:2px}
+.mass-badge{font-style:normal;font-size:9px;font-weight:700;border-radius:5px;padding:0 4px;margin-left:3px;color:#fff;vertical-align:middle}
+.mass-badge.late{background:#e08a1e}.mass-badge.walk{background:#3f6fb5}.mass-badge.no{background:#d6455d}
+.mass-board-row.is-late{box-shadow:inset 3px 0 #e08a1e}.mass-board-row.is-walkin:not(.is-joined){background:#e8f0fb!important}.mass-board-row.is-noshow{background:#fdecee!important;box-shadow:inset 3px 0 #d6455d}
+.mass-chip{font-style:normal;font-size:11px;font-weight:700;border-radius:999px;padding:1px 8px;margin-left:6px;color:#fff}
+.mass-chip.late{background:#e08a1e}.mass-chip.walk{background:#3f6fb5}.mass-chip.no{background:#d6455d}.mass-chip.stand{background:#7a879a}
+.mass-pool{margin-top:12px;padding:10px 12px;border:1px dashed #b8c4d8;border-radius:12px;background:#f7f9fc}
+.mass-pool-head{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}.mass-pool-head h3{margin:0;font-size:14px}.mass-pool-head h3 small{display:block;font-weight:400;color:#7a879a;font-size:11px;margin-top:2px}
+.mass-pool-add{display:flex;gap:6px;align-items:center;flex-wrap:wrap}.mass-pool-add input{width:150px;padding:5px 8px}.mass-pool-add select{padding:5px 6px}
+.mass-pool-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:8px;margin-top:8px}
+.mass-pool-card{display:grid;gap:4px;padding:8px 10px;border-radius:10px;background:#fff;border:1px solid #d6deea;border-left:4px solid #7a879a}
+.mass-pool-card.tag-walk_in{border-left-color:#3f6fb5}.mass-pool-card.tag-no_show{border-left-color:#d6455d;background:#fff6f7}
+.mass-pool-card b{font-size:14px;overflow-wrap:anywhere}.mass-pool-card small{color:#7a879a;font-size:11px}.mass-pool-card select{font-size:12px;padding:3px 4px}
+.mass-pool-actions{display:flex;gap:6px}
+.mass-member-tools{display:flex;gap:6px;flex-wrap:wrap;align-items:center;margin:4px 0 10px;padding:8px;background:#f3f6fb;border-radius:10px}.mass-member-tools b{margin-right:auto}
+.mass-member-tools button{font-size:12px;padding:4px 8px}
+.command-result.is-pool{border-left:3px solid #3f6fb5}
+.mass-multi-toggle{display:flex;gap:8px;align-items:center;font-size:12px;margin:6px 0;color:#46566d}
+.mass-picked{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:6px}.mass-picked-chip{background:#1f2a3b;color:#fff;border-radius:999px;padding:2px 10px;font-size:12px;cursor:pointer}
+.mass-seal-custom{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin:0 0 10px;font-size:12px;color:#46566d}
+
+/* ===== 装备选择器：紧凑的大类标签 + 右侧滑出的小类面板 ===== */
+.mass-pop.mass-equip-pop{overflow:visible;width:min(340px,calc(100vw - 16px))!important}
+.mass-equip-search{width:100%;margin:2px 0 10px;padding:8px 10px;border-radius:10px}
+.mass-family-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;overflow:auto;padding:1px 2px 6px}
+.mass-family-chip{min-height:0;padding:6px 6px;font-size:12px;line-height:1.25;font-weight:600;color:#334155;background:#f4f7fb;border:1px solid #dbe3ee;border-radius:999px;text-align:center;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;transition:background .15s,border-color .15s,color .15s,transform .15s}
+.mass-family-chip:hover{background:#e8eef7;border-color:#9fb0c8}.mass-family-chip.is-open{background:#1f2a3b;border-color:#1f2a3b;color:#fff;transform:translateX(2px)}
+.mass-equip-side{position:absolute;top:0;bottom:0;left:calc(100% + 8px);width:316px;display:flex;flex-direction:column;box-sizing:border-box;padding:12px 12px 10px;background:#fff;border:1px solid #d9dde4;border-radius:14px;box-shadow:0 18px 50px rgba(16,24,40,.28),0 2px 8px rgba(16,24,40,.12);opacity:0;transform:translateX(18px);pointer-events:none}
+.mass-equip-side.show{animation:massSideIn .22s cubic-bezier(.22,1,.36,1) forwards;pointer-events:auto}
+.mass-equip-side.on-left{left:auto;right:calc(100% + 8px)}.mass-equip-side.on-left.show{animation-name:massSideInLeft}
+.mass-equip-side.inline{position:static;width:auto;margin-top:10px;transform:none;opacity:1;box-shadow:none}
+.mass-equip-side header{display:flex;align-items:baseline;gap:8px;margin:0 0 8px;padding-right:26px}.mass-equip-side header b{font-size:15px;color:#111c2d}.mass-equip-side header small{color:#7a879a;font-size:11px}
+.mass-equip-side header button{position:absolute;right:8px;top:6px;width:26px;height:26px;min-height:0;padding:0;border:0;background:transparent;color:#9aa1ac;font-size:18px}
+.mass-weapon-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;overflow:auto;padding:2px;align-content:start}
+.mass-weapon-grid.is-results{max-height:46vh;margin-top:4px}.mass-equip-side .mass-weapon-grid{flex:1 1 auto;min-height:0}
+.mass-weapon-card{position:relative;display:flex;flex-direction:column;align-items:center;gap:4px;min-height:0;padding:8px 4px 7px;background:#fff;border:1px solid #e1e7f0;border-radius:12px;font-size:11px;line-height:1.25;color:#1f2a3b;text-align:center;transition:border-color .15s,box-shadow .15s,transform .15s}
+.mass-weapon-card:hover{border-color:#8fa8d0;box-shadow:0 4px 12px rgba(31,42,59,.10);transform:translateY(-1px)}
+.mass-weapon-card .mass-equipment-image{width:42px;height:42px}.mass-weapon-card span{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;min-height:2.5em}
+.mass-weapon-card em{display:flex;gap:3px;min-height:6px}.mass-role-dot{display:block;width:6px;height:6px;border-radius:50%;background:#aab4c4}
+.mass-role-dot.role-tank{background:#4f86c6}.mass-role-dot.role-support{background:#e0b030}.mass-role-dot.role-dps{background:#d6455d}.mass-role-dot.role-healer{background:#2f9e6f}.mass-role-dot.role-battle_mount{background:#7a879a}
+.mass-weapon-card.is-picked{border-color:#1f2a3b;box-shadow:0 0 0 2px rgba(31,42,59,.18)}.mass-weapon-card.is-picked::after{content:"✓";position:absolute;right:5px;top:4px;width:16px;height:16px;border-radius:50%;background:#1f2a3b;color:#fff;font-size:10px;line-height:16px}
+.mass-alt-count.pick{background:#e5f6ee;color:#1f8a5b}
+.mass-pool.drop-ready{border-color:#d6455d;background:#fff4f5;box-shadow:inset 0 0 0 2px #f3b7c0}
+@keyframes massSideIn{from{opacity:0;transform:translateX(18px)}to{opacity:1;transform:none}}
+@keyframes massSideInLeft{from{opacity:0;transform:translateX(-18px)}to{opacity:1;transform:none}}
+
+
+/* 点已报名成员ID：KOOK在线情况 + 最近玩的武器；备选池卡片可拖回队伍 */
+.mass-member-info{margin:2px 0 8px;padding:10px 12px;border:1px solid #dbe3ee;border-radius:12px;background:linear-gradient(180deg,#fff,#f6f9fd)}
+.mmi-head{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:6px}.mmi-head b{font-size:15px;color:#111c2d;overflow-wrap:anywhere}
+.mmi-state{font-size:11px;font-weight:700;border-radius:999px;padding:2px 10px;background:#eef2f8;color:#5b6a80;white-space:nowrap}
+.mmi-state[data-state=online]{background:#e5f6ee;color:#1f8a5b}.mmi-state[data-state=voice]{background:#e4edf9;color:#2f5d95}.mmi-state[data-state=off]{background:#f1f2f5;color:#7a879a}.mmi-state[data-state=unknown]{background:#fdf0d5;color:#9a6b23}
+.mmi-list{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+.mmi-weapon{display:inline-flex;align-items:center;gap:4px;padding:3px 8px 3px 4px;border:1px solid #e1e7f0;border-radius:10px;background:#fff;font-size:11px}
+.mmi-weapon .mass-equipment-image{width:24px;height:24px}.mmi-weapon b{font-weight:600;color:#1f2a3b}.mmi-weapon i{font-style:normal;color:#1f8a5b;font-weight:700}.mmi-weapon em{font-style:normal;color:#9aa6b8}
+.mass-pool-card[draggable=true]{cursor:grab}.mass-pool-card.is-dragging{opacity:.45}
+
+/* 拖武器换位 + 组队完成的出勤奖励预览 */
+.mass-row-equipment[draggable="true"]{cursor:grab}
+.mass-dragging-equip .mass-row-equipment[draggable="true"]:not(.is-dragging){outline:2px dashed #c8242c;outline-offset:-2px}
+.mass-row-equipment.drop-ready{background:#fff7de!important;outline:3px solid #c8242c!important}
+.mass-row-equipment.is-dragging{opacity:.45}
+.mass-settle-preview{margin:10px 0;padding:10px 12px;border:2px solid #0e0e11;border-radius:8px;background:#fffaf0}
+.mass-settle-preview .note{margin:0}
+.mass-settle-list{list-style:none;margin:8px 0 0;padding:0;max-height:260px;overflow:auto}
+.mass-settle-list li{display:flex;gap:10px;align-items:center;padding:4px 2px;border-bottom:1px solid rgba(0,0,0,.08);font-size:13px}
+.mass-settle-list li b{min-width:120px}.mass-settle-list li span{flex:1;opacity:.7}.mass-settle-list li em{font-style:normal;font-weight:700}
+
+/* MASS 出勤奖励设置：单独设置的装备 */
+.mass-att-weapons{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:6px 12px;max-height:320px;overflow:auto;padding:4px 0 8px}
+.mass-att-weapon{display:flex;align-items:center;gap:8px;font-size:13px}
+.mass-att-weapon span{flex:1;min-width:0}
+.mass-att-weapon input{width:84px}
+/* 名字太长时只截名字，“自来/未到/迟到/指挥”标签始终露在右边；已进队(绿底)的自来行左边加蓝条，免得看不出来 */
+.mass-row-member:not(.is-empty){display:flex;align-items:center;justify-content:flex-end;gap:3px}
+.mass-member-name{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.mass-row-member .mass-badge,.mass-row-member .mass-cmd{flex:none;margin-left:0}
+.mass-board-row.is-walkin.is-joined{box-shadow:inset 3px 0 #3f6fb5}
+/* 成员自填的 MASS 武器：主玩 ①②③ / 可补位 两栏；和本岗武器一致的高亮。战报里的最近武器收起放下面 */
+.mmi-pref{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:2px 0 6px}
+.mmi-pref>small{grid-column:1/-1}
+.mmi-pcol{display:flex;flex-direction:column;gap:4px;min-width:0}
+.mmi-pcol>small{font-size:11px;font-weight:700;color:#5b6a80}
+.mmi-pw{display:flex;align-items:center;gap:4px;min-width:0;padding:2px 6px 2px 3px;border:1px solid #e1e7f0;border-radius:8px;background:#fff;font-size:11px}
+.mmi-pw i{font-style:normal;font-weight:800;color:#c8242c;flex:none}
+.mmi-pw .mass-equipment-image{width:22px;height:22px;flex:none}
+.mmi-pw b{font-weight:600;color:#1f2a3b;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.mmi-pw em{margin-left:auto;font-style:normal;font-weight:700;color:#1f8a5b;white-space:nowrap;flex:none}
+.mmi-pw.is-here{border-color:#8fd0b0;background:#effaf4}
+.mmi-recent{margin-top:4px}
+.mmi-recent>summary{cursor:pointer;font-size:11px;color:#7a879a;list-style-position:inside}
+/* 炸弹队：金色边框和标题，底部是名单状态和操作；队长标签用金色。 */
+.mass-bomb-team{border:2px solid #c99a2e!important;display:flex;flex-direction:column}
+.mass-bomb-team>header{background:#6b4e12!important}
+.mass-bomb-team>header strong{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;min-width:0}
+.mass-bomb-team>div{flex:1}
+.mass-bomb-bar{display:flex;flex-wrap:wrap;align-items:center;gap:6px;padding:7px 8px;background:#fbf3de;border-top:1px solid #ead9a8;font-size:11px;color:#5b4410}
+.mass-bomb-state{padding:1px 8px;border-radius:999px;border:1px solid #c99a2e;color:#8a6500;font-weight:700;white-space:nowrap}
+.mass-bomb-state.on{background:#c99a2e;color:#fff}
+.mass-bomb-count{white-space:nowrap}
+.mass-bomb-actions{display:flex;gap:4px;margin-left:auto}
+.mass-bomb-actions button{height:24px!important;padding:0 7px!important;font-size:11px!important}
+.mass-bomb-actions .mass-bomb-lock{background:#c99a2e!important;color:#fff!important;border-color:#c99a2e!important}
+.mass-cmd.captain{background:#c99a2e;color:#fff}
+.mass-board-heading h3 .mass-bomb-add{margin-left:8px;height:26px;padding:0 10px;font-size:12px;vertical-align:2px}
+.mass-roster-sources,.mass-bomb-tpl{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:8px 0}
+.mass-roster-sources select,.mass-bomb-tpl select,.mass-bomb-tpl input{flex:1;min-width:160px}
+.mass-roster-add{display:flex;gap:6px;margin:8px 0}.mass-roster-add input{flex:1;min-width:0}
+.mass-roster-head{margin:10px 0 6px;font-size:13px}.mass-roster-head span{color:#666;margin-left:4px}
+.mass-roster-chips{display:flex;flex-wrap:wrap;gap:6px;max-height:220px;overflow:auto;padding:8px;border:1px solid #e4e4e7;border-radius:8px;background:#fafafa}
+.mass-roster-chip{display:inline-flex;align-items:center;gap:4px;padding:2px 4px 2px 10px;border-radius:999px;background:#fff;border:1px solid #d6d6d9;font-size:12px;white-space:nowrap}
+.mass-roster-chip button{min-width:0!important;width:22px;height:22px!important;padding:0!important;border-radius:50%!important;border:0!important;background:transparent!important;color:#888!important;font-size:14px!important}
+.mass-roster-chip button:hover{color:#c92737!important;background:#fff0f0!important}
+.mass-roster-chip.is-captain{border-color:#c99a2e;padding-right:4px}.mass-roster-chip em{font-style:normal;font-size:10px;font-weight:800;background:#c99a2e;color:#fff;border-radius:999px;padding:0 6px}
+.mass-roster-warn{font-size:12px;color:#8a2632;margin:8px 0 0}.mass-roster-warn:empty{display:none}
+.mass-board-special h3 small{font-size:11px;color:#777;font-weight:400;margin-left:6px}
+/* 成员页：常驻炸弹队卡片（与 MASS 炸弹队同一套金色样式） */
+.profilecards .bs-card{display:flex;flex-direction:column;gap:8px;border:2px solid #c99a2e!important;border-radius:12px;padding:12px 14px;min-width:0}
+.bs-card>header{display:flex;align-items:center;gap:8px;min-width:0}
+.bs-card>header h3{margin:0;font-size:17px;flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.bs-card>header small{color:#8a6500;font-weight:700;white-space:nowrap}
+.bs-card .bs-captain{margin:0;font-size:13px}
+.bs-members{display:flex;flex-wrap:wrap;gap:5px;max-height:150px;overflow:auto}
+.bs-chip{display:inline-flex;align-items:center;gap:3px;padding:1px 3px 1px 9px;border-radius:999px;border:1px solid #e0d2ad;background:#fffaf0;font-size:12px;white-space:nowrap}
+.bs-chip.is-captain{border-color:#c99a2e;padding-right:3px}.bs-chip em{font-style:normal;font-size:10px;font-weight:800;background:#c99a2e;color:#fff;border-radius:999px;padding:0 6px}
+.bs-chip.is-left{opacity:.55;text-decoration:line-through}
+.bs-chip button{min-width:0!important;width:20px;height:20px!important;padding:0!important;border:0!important;border-radius:50%!important;background:transparent!important;color:#8a7a55!important;font-size:13px!important;line-height:1}
+.bs-chip button:hover{color:#c92737!important;background:#fff0f0!important}
+.bs-add{display:flex;gap:6px}.bs-add input{flex:1;min-width:0}
+.bs-actions{display:flex;flex-wrap:wrap;gap:6px}
+/* 常驻炸弹队“编辑名单”弹窗 */
+.bs-edit{display:flex;flex-direction:column;gap:8px;min-width:min(520px,80vw)}
+.bs-edit-search{display:flex;gap:6px}.bs-edit-search input{flex:1;min-width:0}
+.bs-edit-hints{display:flex;flex-wrap:wrap;gap:6px;min-height:0}
+.bs-edit-hints button{display:inline-flex;align-items:center;gap:6px;padding:4px 10px;border-radius:999px;font-size:13px}
+.bs-edit-hints small{color:#8a6500;font-size:11px}
+.bs-edit-msg{margin:0;min-height:18px;font-size:12px;color:#257a46}.bs-edit-msg.bad{color:#c92737}
+.bs-edit-chips{max-height:280px;padding:8px;border:1px solid #eee3c6;border-radius:10px;background:#fffdf7}
+.bs-chip.is-new{border-color:#3d9a5c;background:#effaf2}
+.bs-edit-sum{margin-right:auto;font-size:13px;color:#6b5a2e;align-self:center}
+.bs-edit-search textarea{flex:1;min-width:0;resize:vertical;min-height:40px;font:inherit;padding:8px 10px;border:1px solid var(--line,#d9d9de);border-radius:8px}
+/* 自由位图标：限定岗位，成员自己选武器 */
+.mass-free-icon{display:inline-grid;place-items:center;border-radius:8px;border:1.5px dashed #8a8a92;background:#f6f6f8;color:#45454c;font:800 10px/1 "Microsoft YaHei",sans-serif;letter-spacing:0}
+.mass-free-icon.role-tank{border-color:#2f6fd0;color:#2f6fd0;background:#eef4ff}
+.mass-free-icon.role-healer{border-color:#2f9a55;color:#2f9a55;background:#eefaf2}
+.mass-free-icon.role-support{border-color:#c48a12;color:#a87505;background:#fff7e6}
+.mass-free-icon.role-dps{border-color:#c9303b;color:#c9303b;background:#fff0f1}

@@ -1,0 +1,34 @@
+# 复制成 config.toml 再填写。机器人令牌不写在这里，放在单独的文件里（见 token_file）。
+
+[guild]
+name = "ExampleGuild"               # 游戏里的公会名，大小写要一致
+id = "ExampleGuildId00000000"       # 公会 ID：python tools/find_guild.py 公会名
+region = "asia"                     # asia / europe / americas（目前只有 asia 经过长期使用）
+
+[brand]                             # 网站和机器人消息里显示的名字
+guild_zh = "晨星"                   # 不用带“公会”两个字
+guild_en = "Morningstar"
+bot_zh = "小助手"
+bot_en = "Guild Bot"
+coin_zh = "公会币"
+coin_en = "Guild Coin"
+
+[kook]
+token_file = "secrets/kook.token"   # 文件里只放令牌一行
+server_id = ""                      # 必填：你们公会的 KOOK 服务器 ID（纯数字）。机器人不理会其他服务器
+
+[discord]
+token_file = ""                     # 不用 Discord 就留空
+server_id = ""
+private = "dm"                      # dm = 私信优先；channel = 频道里回复
+
+[site]
+admin_port = 8765
+member_port = 8788
+admin_url = ""                      # 上线后填 https://后台域名；本机试用留空
+member_url = ""                     # 上线后填 https://成员站域名
+footer = ""                         # 页脚文字，比如备案号
+footer_link = ""
+
+[network]
+proxy = ""                          # 服务器连不上 Discord 等网站时，填 http://代理地址:端口

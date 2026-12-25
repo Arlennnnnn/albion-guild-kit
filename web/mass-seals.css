@@ -1,0 +1,53 @@
+/* MASS 记录卡片：简约、⟦guild⟧红为主题色。 */
+.ms-list{display:grid;gap:14px}
+.ms-card{--c:#dc2f36;--ct:#fdeceb;position:relative;background:#fff;border:1px solid #efe9e6;border-radius:18px;overflow:hidden;box-shadow:0 6px 18px rgba(60,20,20,.06)}
+.ms-card:before{content:"";position:absolute;left:0;top:0;bottom:0;width:5px;background:var(--c)}
+.ms-card.is-day{--c:#b3262c;--ct:#f9e4e3}
+.ms-card header{padding:16px 18px 10px 22px;background:linear-gradient(90deg,var(--ct),#fff 70%)}
+.ms-kind{display:inline-block;margin-bottom:6px;padding:2px 9px;border-radius:999px;background:var(--c);color:#fff;font-size:11px;font-weight:700;letter-spacing:.04em}
+.ms-card h2{margin:0;font-size:19px;line-height:1.25;color:#1d1a1a}
+.ms-card header p{margin:4px 0 0;font-size:12.5px;color:#7b7371}
+.ms-stats{display:grid;grid-template-columns:repeat(4,1fr);gap:0;padding:6px 10px 12px 18px;border-bottom:1px solid #f2ecea}
+.ms-stat{display:grid;gap:2px;padding:8px 4px;text-align:center}
+.ms-stat + .ms-stat{border-left:1px solid #f2ecea}
+.ms-stat strong{font:800 clamp(20px,6vw,28px)/1.1 "Barlow Condensed",Impact,sans-serif;font-variant-numeric:tabular-nums;color:#1d1a1a}
+.ms-stat.c strong,.ms-stat.d strong{color:var(--c)}
+.ms-stat span{font-size:11px;color:#8a817e}
+.ms-members{padding:12px 18px 6px 22px}
+.ms-members h3{margin:0 0 6px;font-size:12px;font-weight:700;color:#8a817e;letter-spacing:.02em}
+.ms-members ol{list-style:none;margin:0;padding:0}
+.ms-members li{display:grid;grid-template-columns:1fr 54px 54px;align-items:center;gap:6px;padding:7px 0;border-bottom:1px dashed #f0e9e7;font-size:14px}
+.ms-members li:last-child{border-bottom:0}
+.ms-members li b{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-weight:600}
+.ms-members li .k,.ms-members li .d{text-align:right;font-variant-numeric:tabular-nums;font-weight:700}
+.ms-members li .k{color:var(--c)}
+.ms-members li .d{color:#6b6462}
+.ms-toggle{margin:4px 0 6px;padding:6px 0;background:none;border:0;color:var(--c);font-size:13px;font-weight:700;cursor:pointer}
+.ms-card footer{padding:8px 18px 14px 22px;font-size:11.5px;color:#9a918e}
+.ms-empty{padding:28px 18px;text-align:center;color:#7b7371}
+/* 站点全局的 header 样式（黑色下边线等）不应作用到卡片头部 */
+.ms-card header{border:0;box-shadow:none;position:relative;top:auto;left:auto;z-index:auto;margin:0;height:auto;min-height:0;display:block}
+
+/* 排名：前五名 + 本人。第一列是名次，本人一行高亮 */
+.ms-members h3{display:grid;grid-template-columns:30px 1fr 54px 54px;gap:6px;align-items:center}
+.ms-members h3 > span:first-child{grid-column:1 / 3}
+.ms-members h3 .k,.ms-members h3 .d{text-align:right;color:#8a817e}
+.ms-members li{grid-template-columns:30px 1fr 54px 54px}
+.ms-members li i{font:italic 800 15px/1 "Barlow Condensed",Impact,sans-serif;color:#b6aca9;font-variant-numeric:tabular-nums}
+.ms-members li:nth-child(1) i{color:#dc2f36}
+.ms-members li.mine{margin:2px -10px;padding:8px 10px;border:0;border-radius:10px;background:var(--ct)}
+.ms-members li.mine i{color:var(--c)}
+.ms-members li.mine b{font-weight:800}
+.ms-members li em{margin-left:6px;padding:1px 7px;border-radius:999px;background:var(--c);color:#fff;font-size:11px;font-style:normal;font-weight:700;vertical-align:1px}
+.ms-members li.gap{color:#b6aca9;border-bottom:0;padding:0 0 0}
+.ms-members li.none{color:#8a817e;font-size:13px;border-bottom:0}
+.ms-kind + .ms-kind{margin-left:6px}
+.ms-kind.ms-test{background:#fff;color:var(--c);box-shadow:inset 0 0 0 1.5px var(--c)}
+
+
+/* 封存记录：出勤情况 */
+.ms-attendance{margin-top:12px;border-top:1px solid #e3e3e6;padding-top:10px}.ms-attendance>summary{font-weight:700;cursor:pointer}
+.ms-att-act{margin-top:8px}.ms-att-act h4{display:flex;gap:8px;align-items:baseline;margin:0 0 4px;font-size:13px}.ms-att-act h4 span{font-variant-numeric:tabular-nums}.ms-att-act h4 small{color:#7a7a80}
+.ms-att{margin:3px 0;font-size:12px;display:flex;gap:8px;flex-wrap:wrap}.ms-att b{flex:0 0 auto;border-radius:6px;padding:0 8px;color:#fff}
+.ms-att.late b{background:#e08a1e}.ms-att.no b{background:#d6455d}.ms-att.walk b{background:#3f6fb5}.ms-att.stand b{background:#7a879a}.ms-att.extra b{background:#2f9e6f}.ms-att span{overflow-wrap:anywhere}
+.ms-attendance{padding:10px 18px 4px 22px!important;margin-top:4px}

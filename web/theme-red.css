@@ -1,0 +1,1040 @@
+/* ⟦guild_en⟧ red theme: colour and surface only. Layout stays in style.css / visual-system.css. */
+:root{color-scheme:light;--ink:#18181b;--muted:#75757b;--paper:#fff;--line:#e6e3de;--red:#dc2f36;--action:#dc2f36;--cobalt:#18181b;--lime:#e8a91c;--metal-bg:#f3f1ee;
+ --r:#dc2f36;--r-d:#b3202a;--r-t:#fdeceb;--k:#18181b;--page:#f3f1ee;--soft:#faf9f7;--bd:#e6e3de;--bd2:#d9d5ce;--mid:#55555b}
+*{scrollbar-color:#c9c5be var(--page)}html,body{background:var(--page);color:var(--k)}::selection{background:var(--r);color:#fff}:focus-visible{outline-color:var(--r)}input,textarea{caret-color:var(--r)}
+a{color:var(--r-d)}h1,h2,h3{color:var(--k)}.hint,.muted,small,.page-head p{color:var(--muted)}
+.brand,.welcome-brand{color:var(--r)}body>header .brand{color:var(--r)!important;text-shadow:none!important;-webkit-text-fill-color:var(--r)}
+body>header{background:#fff;border-bottom:3px solid var(--k)}
+.header-tools button,.header-tools select{background:#fff!important;color:var(--k)!important;border:1px solid var(--bd2)!important}
+button,input,select,textarea{background:#fff;color:var(--k);border:1px solid var(--bd2)}
+input::placeholder,textarea::placeholder{color:#a3a3a8}
+.red,a.red,button.red{background:var(--r);border-color:var(--r);color:#fff}.dark{background:var(--k);color:#fff;border-color:var(--k)}
+.card,.catalog-card,.signup-sheet{background:#fff;border:1px solid var(--bd);box-shadow:0 1px 2px #0000000d}
+.pill{background:var(--r-t);color:var(--r-d)}
+.tabs button{background:#fff;color:var(--mid);border-color:var(--bd2)}.tabs button[aria-pressed=true]{background:var(--k);color:#fff;border-color:var(--k)}
+.field,.field input,.field select,.field textarea{color:var(--k)}.field input,.field select,.field textarea{background:#fff;border-color:var(--bd2)}
+.positive{color:#1c7a38}.negative{color:#c1222b}.section-heading{border-bottom:2px solid var(--k)}.empty{color:var(--muted)}
+/* welcome: red slab with black diagonal */
+.welcome-v4{background:var(--r);border:0;border-radius:16px;padding:22px 26px;min-height:132px}
+.welcome-brand{color:#fff}
+.welcome-v4:after{left:auto;right:-12%;top:-50%;width:56%;height:200%;background:var(--k);transform:skewX(-18deg)}
+.welcome-person>span{color:#c9c5be}.welcome-person strong{color:#fff}.welcome-person p{color:#c9c5be}.welcome-person p b{color:#fff}
+/* current MASS */
+.dashboard-current .hero{background:var(--k);border:0;border-left:6px solid var(--r);color:#fff}
+.hero>small{color:#c9c5be}.hero h2{color:#fff}.hero p{color:#c9c5be}.hero .pill{background:var(--r);color:#fff}
+.hero .red{background:var(--r);color:#fff;border:1px solid var(--r)}
+.home-shortcuts a,.home-shortcuts a:nth-child(2){background:#fff;color:var(--k);border:1px solid var(--bd);font-weight:600}.home-shortcuts a svg{color:var(--r)}
+.dashboard-achievements a{background:#fff;border-color:var(--bd);color:var(--k);font-weight:600}.dashboard-achievements a:nth-child(2){background:var(--r-t);border-color:#f6c9c8;color:var(--r-d)}
+/* ranking */
+.leaderboard-card{background:#fff;border-color:var(--bd)}.rank-row{border-color:#eceae6}.rank-row>i{color:#9a9aa0}.rank-row:first-of-type>i{color:var(--r)}.rank-row b{color:var(--k)}.rank-row>strong{color:var(--k)}.rank-row small{color:var(--muted)}
+.rank-row.mine{background:var(--r-t)}.leaderboard-self{background:var(--k);border-color:var(--k);color:#fff}.leaderboard-note{color:var(--muted)}.leaderboard-all summary{color:var(--r-d)}.leaderboard-scroll{scrollbar-color:#c9c5be #fff}
+/* weapon card: tier shown by frame + head strip */
+.tier-iron{--metal:#6b7079;--metal-light:#d5d9de;--metal-bg:#ececec;--metal-deep:#5d6168}
+.tier-bronze{--metal:#b9764a;--metal-light:#f1c9a4;--metal-bg:#f6ebe1;--metal-deep:#a5663a}
+.tier-silver{--metal:#8d9aa8;--metal-light:#eef3f8;--metal-bg:#eaeff4;--metal-deep:#8d9aa8}
+.tier-gold{--metal:#d5a021;--metal-light:#ffe08a;--metal-bg:#fbf2d6;--metal-deep:#d5a021}
+.tier-diamond{--metal:#2f9fd8;--metal-light:#b8ecff;--metal-bg:#e1f3fb;--metal-deep:#2f9fd8}
+.weapon-profile.profile-v3{background:#fff;border:2px solid var(--metal-deep)}
+.profile-v3 .weapon-profile-head{background:var(--k);border-bottom:3px solid var(--metal)}.profile-v3 .weapon-profile-head>span{color:#c9c5be}
+.profile-v3-stage{background:radial-gradient(ellipse at 30% 75%,#fff,var(--metal-bg) 75%)}.profile-v3-stage>img{filter:drop-shadow(0 10px 12px #0003)}
+.profile-v3-watermark{color:var(--metal-deep);opacity:.16}.profile-v3-badge{display:none}
+.profile-v3 .weapon-profile-body{background:#fff}.profile-player{color:var(--k)}.profile-v3 .profile-weapon b{color:var(--mid)}
+.profile-weapon button{background:#fff;border-color:var(--bd2);color:var(--k)}
+.profile-metrics,.profile-metrics>div{border-color:var(--bd)}.profile-metrics strong{color:var(--k)}.profile-metrics>div:nth-child(2) strong{color:var(--r)}.profile-metrics span{color:var(--muted)}
+.profile-v3-track{background:var(--bd);height:6px;border-radius:6px;overflow:hidden}.profile-v3-track>span{background:var(--r)}.profile-v3-next{color:var(--mid)}
+.profile-v3-levels>span{background:var(--page);color:#8a8a90}.profile-v3-levels>span.achieved{background:var(--k);color:#fff}.profile-v3 .profile-disclaimer{color:var(--muted)}
+.medal-svg{filter:drop-shadow(0 3px 4px #0003)}
+.real-tier-gallery>div{background:#fff;border-color:var(--bd)}.real-tier-gallery b{color:var(--k)}.real-tier-gallery small{color:var(--muted)}
+.real-achievement{background:#fff;border-color:var(--bd)}.achievement-real-stats,.achievement-next{color:var(--mid)}.achievement-item-top h2{color:var(--k)}.badge-style-link{color:var(--r-d)}.empty-medal{color:#b5b5ba}
+.visual-lab-intro p{color:var(--muted)}.badge-option{background:#fff;border-color:var(--bd)}.badge-option.chosen{border-color:var(--r);background:#fff}.badge-option-head button[aria-pressed=true]{background:var(--r);color:#fff;border-color:var(--r)}.badge-five b{color:var(--k)}
+/* MASS sheets and the rest */
+.signup-sheet{border-color:var(--bd)}.signup-row{background:#fff;border-color:#eceae6}.signup-row:nth-child(even){background:var(--soft)}.signup-row.selected{background:var(--r-t)}
+.signup-person>b,.signup-person input{color:var(--k)}.signup-person>button{background:var(--page)}.signup-weapon b{color:var(--k)}.signup-weapon small{color:var(--muted)}
+.team-switch{background:#fff;border:1px solid var(--bd2)}.team-switch button{color:var(--mid)}.team-switch [aria-pressed=true]{background:var(--k);color:#fff}
+.team-switch button:disabled{opacity:1}.team-switch button[aria-pressed=false] *{color:var(--mid)}.team-switch [aria-pressed=true] *{color:#fff}
+.leaderboard-self{border-radius:10px;padding-left:12px;padding-right:12px}.rank-row.mine{border-radius:10px}
+.assignment{background:var(--r-t);color:var(--r-d)}.assignment small{color:#8a4a4d}
+.special-slots,.admin-quick-actions,.compact-template-actions{background:var(--soft);border-color:var(--bd)}
+.role-tank{--role:#2f6fca;--role-tint:#e3edfb}.role-support,.role-count.role-support{--role:#987000;--role-tint:#fff3bd}.role-dps{--role:#dc2f36;--role-tint:#fdeceb}.role-healer{--role:#2e9148;--role-tint:#e4f4e8}.role-battle_mount{--role:#5d6470;--role-tint:#eceef1}.role-looter{--role:#b07a0a;--role-tint:#fbf0d2}
+.catalog-card-info>small,.weapon-alias{color:var(--muted)}.catalog-card-info>b{color:var(--k)}.catalog-total{color:var(--r-d)}.catalog-card>button{color:var(--r-d)}.config-target{color:var(--mid)}
+.sticky-actions,.template-save-bar{background:#fff;border-color:var(--bd)}
+.battle-metric,.battle-group-card,.saved-battle,.saved-battle-detail,.personal-battle-weapon{background:#fff;border-color:var(--bd);color:var(--k)}.battle-metric,.battle-group-card{background:var(--soft)}
+.battle-context,.battle-freshness,.battle-source-line,.battle-unique,.battle-person-tag{color:var(--muted)}.battle-weapon-row,.saved-battle,.saved-battle-score{border-color:#eceae6}
+.battle-weapon-row b,.saved-battle-score strong,.battle-group-card strong{color:var(--k)}.battle-weapon-head{background:var(--k);color:#fff}.battle-mini-groups>div{background:var(--r-t);color:var(--r-d)}
+.ledger-row,.archive-person,.archive-battle-list article{border-color:#eceae6}.ledger-row small{color:var(--muted)}.role-count{background:#fff;border-color:var(--bd)}.person-chips span{background:var(--page);color:#33333a}
+.archive-overview,.mass-activity-item,.archive-roster{background:#fff}.link-card{color:var(--k)}.link-card small{color:var(--muted)}
+/* nav + chrome */
+body #nav{background:#fff;border:1px solid var(--bd);border-bottom:0;box-shadow:0 -6px 24px #0000001a}#nav a{color:#8a8a90}#nav a.active{color:var(--r)}#nav a.active:not(.main-home) i{background:var(--r-t)}
+#nav .main-home i{background:var(--r);color:#fff;border:5px solid var(--page);box-shadow:0 6px 14px #dc2f3655}
+#siteSyncStatus{background:#fff;color:var(--muted);border-bottom:1px solid var(--bd)}#siteSyncStatus button{background:#fff;border-color:var(--bd2);color:var(--k)}.sync-error,.sync-conflict{background:var(--r-t)!important;color:var(--r-d)!important}
+dialog{background:#fff;color:var(--k);border:1px solid var(--bd);box-shadow:0 24px 80px #00000040}dialog::backdrop{background:#18181bb0}
+@media(hover:hover) and (pointer:fine){button:hover{background:var(--page);border-color:var(--k)}button.red:hover,a.red:hover,.hero .red:hover{background:var(--r-d);color:#fff;border-color:var(--r-d)}.dark:hover{background:#33333a;color:#fff}.tabs button[aria-pressed=true]:hover,.team-switch [aria-pressed=true]:hover{background:var(--k);color:#fff}.badge-option-head button[aria-pressed=true]:hover{background:var(--r)}.home-shortcuts a:hover,.dashboard-achievements a:hover{background:var(--r-t);border-color:var(--r)}}
+@media(max-width:700px){.welcome-v4{padding:16px 18px;min-height:104px}.welcome-v4:after{left:auto;right:-22%;top:-50%;width:64%;transform:skewX(-18deg)}}
+
+/* tier frame v6: colour + material only. Satin-polished metal ring: smooth anisotropic sheen and bevel, no pattern, no noise, no ornaments. */
+.tier-iron{--l1:#3b3e44;--l2:#8a9099;--l3:#c9ced4;--ed:#121417;--tint:#eceef0;--glow:#6b7079}
+.tier-bronze{--l1:#6e3b1c;--l2:#d09062;--l3:#f5d0ae;--ed:#3a1d0c;--tint:#f8efe7;--glow:#b9764a}
+.tier-silver{--l1:#6d7885;--l2:#cfd7df;--l3:#ffffff;--ed:#343d47;--tint:#eef2f6;--glow:#8d9aa8}
+.tier-gold{--l1:#7d5409;--l2:#e2b03c;--l3:#fdeeb0;--ed:#4a3105;--tint:#faf3df;--glow:#d5a021}
+.tier-diamond{--l1:#1f68ab;--l2:#6cc9ee;--l3:#e6fbff;--ed:#0b3b69;--tint:#e8f6fc;--glow:#2f9fd8}
+.weapon-profile.profile-v3{--bw:7px;position:relative;overflow:visible;margin:12px 10px 12px;border:var(--bw) solid transparent;border-radius:12px;background:#fff;
+ box-shadow:0 0 0 1px var(--ed),inset 0 0 0 1px var(--ed),0 24px 42px -24px var(--glow)}
+.weapon-profile.profile-v3:after{display:block;content:"";position:absolute;inset:calc(var(--bw) * -1);border-radius:inherit;padding:var(--bw);pointer-events:none;z-index:4;
+ background-image:
+  linear-gradient(135deg,#ffffff47 0,#ffffff00 20%,#00000000 60%,#00000066 100%),
+  
+  conic-gradient(from 20deg at 50% 50%,var(--l1),var(--l2) 10%,var(--l3) 16%,var(--l2) 24%,var(--l1) 40%,var(--l2) 52%,var(--l3) 59%,var(--l2) 67%,var(--l1) 86%,var(--l2) 94%,var(--l1));
+ 
+ -webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask:linear-gradient(#000 0 0) content-box exclude,linear-gradient(#000 0 0)}
+.profile-v3 .weapon-profile-head,.profile-v3-watermark,.profile-v3-badge{display:none}
+.profile-v3-stage{border-radius:4px 4px 0 0;background:linear-gradient(112deg,#fff0 38%,#ffffffb3 50%,#fff0 62%),radial-gradient(ellipse at 28% 78%,var(--tint),#fff 72%)}
+.profile-v3-levels>span.achieved{background:#141416;box-shadow:inset 0 -2px 0 var(--l2)}
+
+/* bottom nav motion (see nav-motion.js) */
+#nav a{-webkit-tap-highlight-color:transparent;transition:color .2s}
+#nav a i{transition:transform .16s cubic-bezier(.2,.8,.2,1),background-color .24s}
+#nav a span{transition:opacity .16s,color .2s}
+#nav a:active i{transform:scale(.84)}
+#nav a:active span{opacity:.55}
+#nav .main-home i{position:relative}
+#nav .main-home.ping i::after{content:"";position:absolute;inset:-5px;border-radius:inherit;box-shadow:0 0 0 0 #dc2f3680;animation:navPing .6s ease-out;pointer-events:none}
+@keyframes navPing{to{box-shadow:0 0 0 18px #dc2f3600}}
+
+/* battle page: personal + guild as two side-by-side cards; each group is its own card, wrapping in rows */
+.battle-duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:0 0 20px;align-items:stretch}
+.battle-duo>.card{margin:0;padding:16px 14px;border-top:4px solid var(--k);min-width:0}
+.battle-duo>.personal-war-summary{border-top-color:var(--r)}
+.battle-duo .battle-section-heading{display:block;margin:0 0 12px}
+.battle-duo .battle-section-heading>h2{font-size:16px;margin:0}
+.battle-duo .battle-section-heading>b{display:block;margin-top:2px;font-size:12px;color:var(--r-d);overflow-wrap:anywhere}
+.battle-duo .battle-metrics{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.battle-duo .battle-metric{display:block;padding:10px 8px 11px;border-radius:10px;text-align:left}
+.battle-duo .battle-metric>span{display:block;font-size:11px;margin:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.battle-duo .battle-metric>strong{display:block;font-size:21px;margin:6px 0 0;line-height:1.1;white-space:nowrap;letter-spacing:0}
+.battle-duo .battle-unique{margin:12px 0 0}
+.battle-groups{margin:0 0 20px}
+.battle-groups .battle-section-heading{margin-bottom:10px}
+.battle-groups #battleGrouping{width:100%}
+.battle-groups .hint{margin:10px 0 0}
+.battle-groups .battle-group-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px;margin-top:14px}
+.battle-groups .battle-group-card{background:#fff;border:1px solid var(--bd);border-top:4px solid var(--k);border-left:1px solid var(--bd);border-radius:16px;padding:14px 16px 12px;box-shadow:0 1px 2px #0000000d;color:var(--k);min-width:0}
+.battle-groups .battle-group-card:first-child{border-top-color:var(--r)}
+.battle-groups .battle-group-card>h3{font-size:14px;font-weight:700;color:var(--mid);margin:0}
+.battle-groups .battle-group-card>div{margin:10px 0 10px;gap:6px;flex-wrap:nowrap;overflow:hidden}
+.battle-groups .battle-group-card>div>strong:first-child{font-size:clamp(21px,6.4vw,34px);line-height:1;color:var(--k);white-space:nowrap}
+.battle-groups .battle-group-card>div>span{color:#b5b5ba}
+.battle-groups .battle-group-card>div>strong:last-child{font-size:clamp(21px,6.4vw,34px);line-height:1;color:#9a9aa0;white-space:nowrap}
+.battle-groups .battle-group-card>footer{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:11px;color:var(--muted);padding-top:10px;border-top:1px solid var(--bd)}
+.battle-groups .battle-group-card>footer>b{background:var(--r-t);color:var(--r-d);padding:2px 8px;border-radius:999px;font-size:11px;white-space:nowrap}
+
+/* home layout (see home-layout.js): today's MASS left, two compact boards right, own achievements below */
+.home-top{display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,1fr);gap:10px;align-items:stretch;margin:0 0 16px}
+.home-mass{display:flex;flex-direction:column;gap:8px;min-width:0}
+.home-mass .hero{flex:1;margin:0;padding:14px;background:var(--k);border:0;border-left:5px solid var(--r);border-radius:14px;color:#fff;display:flex;flex-direction:column;min-width:0}
+.home-mass .hero>small{font-size:11px;line-height:1.4}
+.home-mass .hero h2{font-size:19px;line-height:1.25;margin:6px 0 8px;overflow-wrap:anywhere}
+.home-mass .hero p{font-size:12px;margin:8px 0 0;line-height:1.5}
+.home-mass .hero .red{margin-top:auto;min-height:40px;padding:8px 10px;font-size:13px}
+.home-mass .hero .pill{align-self:flex-start}
+.home-mass .home-shortcuts{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:0}
+.home-mass .home-shortcuts a{padding:10px;font-size:12px;gap:6px;justify-content:space-between}
+.home-mass .home-shortcuts a svg{width:16px;height:16px}
+.home-ranks{display:grid;grid-template-rows:1fr 1fr;gap:10px;min-width:0}
+.mini-rank{margin:0;padding:10px 12px;border-radius:14px;min-width:0;display:flex;flex-direction:column}
+.mini-rank h3{display:flex;justify-content:space-between;align-items:baseline;gap:6px;margin:0 0 4px;font-size:13px;font-weight:800}
+.mini-rank h3 small{font-size:10px;font-weight:400;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.mini-rank ol{list-style:none;margin:0;padding:0}
+.mini-rank li{display:flex;align-items:center;gap:6px;padding:3px 0;font-size:12px;min-width:0}
+.mini-rank li>i{font-style:normal;width:16px;height:16px;border-radius:50%;display:grid;place-items:center;font-size:10px;font-weight:800;color:var(--mid);background:var(--page);flex:none}
+.mini-rank li>i.top1{background:var(--r);color:#fff}.mini-rank li>i.top2{background:var(--k);color:#fff}.mini-rank li>i.top3{background:#8a8a90;color:#fff}
+.mini-rank li>span{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.mini-rank li>b{font-size:13px;font-variant-numeric:tabular-nums}
+.mini-rank li.mine{color:var(--r-d)}
+.mini-self{margin-top:auto;padding-top:5px;border-top:1px solid var(--bd);display:flex;justify-content:space-between;align-items:baseline;gap:6px;font-size:11px;color:var(--muted)}
+.mini-self>span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.mini-self>b{color:var(--r-d);font-size:13px;white-space:nowrap}.mini-self small{font-size:10px;color:var(--muted);font-weight:400}
+.home-achv{display:grid;grid-template-columns:minmax(0,1fr);gap:12px}
+.home-achv .weapon-profile{margin-top:4px}
+@media(min-width:900px){
+ .home-top{grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:16px}
+ .home-mass .hero{padding:22px}.home-mass .hero h2{font-size:26px}.home-mass .hero p{font-size:14px}
+ .mini-rank{padding:14px 16px}.mini-rank li{font-size:14px;padding:5px 0}.mini-rank li>b{font-size:16px}
+ .home-achv{grid-template-columns:minmax(320px,440px) minmax(0,1fr);align-items:start}
+ .home-achv .dashboard-achievements{grid-template-columns:1fr;align-self:start}
+}
+@media(max-width:700px){
+ .welcome-v4{padding:10px 16px;min-height:72px;margin-bottom:12px}
+ .welcome-brand{font-size:44px}
+ .welcome-person strong{font-size:20px}.welcome-person>span{font-size:10px}
+ main{padding-top:14px}
+}
+
+.home-achv .dashboard-achievements{grid-area:auto}
+.home-achv-card{min-width:0}
+@media(max-width:700px){
+ .home-mass .home-shortcuts a svg{display:none}
+ .home-mass .home-shortcuts a{padding:10px 8px;white-space:nowrap;justify-content:center}
+}
+
+/* one leaderboard card with an attendance / kills switch at its top-right */
+.home-ranks{display:block}
+.mini-rank{height:100%}
+.mini-rank-head{display:flex;justify-content:space-between;align-items:flex-start;gap:6px;margin-bottom:6px}
+.mini-rank-head h3{display:block;margin:0;font-size:13px;line-height:1.3}
+.mini-rank-head h3 small{display:block;font-size:10px;font-weight:400;color:var(--muted);margin-top:1px}
+.mini-tabs{margin:0;flex:none;display:flex;border:1px solid var(--bd2);border-radius:999px;overflow:hidden;background:#fff}
+.mini-tabs button{min-height:26px;padding:3px 9px;font-size:11px;border:0;border-radius:999px;background:transparent;color:var(--mid)}
+.mini-tabs button[aria-pressed=true]{background:var(--k);color:#fff;font-weight:700}
+.mini-rank li{padding:5px 0}
+@media(min-width:900px){.mini-tabs button{min-height:30px;padding:4px 14px;font-size:13px}.mini-rank-head h3{font-size:15px}}
+@media(max-width:700px){
+ .mini-rank-head h3 small{display:none}
+ .mini-rank-head h3{white-space:nowrap}
+ .mini-tabs button{padding:3px 7px}
+}
+
+/* MASS team switch: selected team takes most of the bar, big count, progress, "N队" labels (motion in mass-team-motion.js) */
+.team-switch.many-teams{gap:6px;padding:5px;border-radius:16px;background:#fff;border:1px solid var(--bd2);max-width:none}
+.team-switch.many-teams>button{position:relative;flex:1 1 0;min-width:0;display:grid;grid-template-columns:minmax(0,1fr);grid-template-areas:"l" "c" "p";align-items:center;justify-items:start;row-gap:2px;padding:9px 9px 10px;border:0;border-radius:12px;background:transparent;color:var(--mid);text-align:left}
+.team-switch.many-teams>button[aria-pressed=true]{flex-grow:3.6;background:#141416;color:#fff;grid-template-columns:auto minmax(0,1fr);grid-template-areas:"l c" "p p";column-gap:10px;row-gap:7px;padding:11px 14px 12px}
+.team-switch.many-teams>button[aria-pressed] *{color:inherit}
+.team-switch.many-teams .team-letter{grid-area:l;font:800 13px/1.2 "Segoe UI","Microsoft YaHei",sans-serif;letter-spacing:0;white-space:nowrap}
+.team-switch.many-teams>button[aria-pressed=true] .team-letter{font-size:22px;align-self:center}
+.team-switch.many-teams>button>b{grid-area:c;font:400 19px/1.1 Impact,"Bahnschrift",sans-serif;white-space:nowrap;justify-self:start;transform-origin:left center}
+.team-switch.many-teams>button>b>small{font:600 11px "Segoe UI",sans-serif;opacity:.7}
+.team-switch.many-teams>button[aria-pressed=true]>b{justify-self:end;font-size:34px;transform-origin:right center}
+.team-switch.many-teams>button[aria-pressed=true]>b>small{font-size:15px;opacity:.75;margin-left:2px}
+.team-switch.many-teams .team-prog{grid-area:p;display:block;width:100%;height:4px;border-radius:4px;background:var(--bd);overflow:hidden}
+.team-switch.many-teams>button[aria-pressed=true] .team-prog{height:5px;background:#ffffff2e}
+.team-switch.many-teams .team-prog>i{display:block;height:100%;border-radius:4px;background:var(--mid)}
+.team-switch.many-teams>button[aria-pressed=true] .team-prog>i{background:var(--r)}
+.team-switch.many-teams>button:disabled{opacity:1}
+.team-switch.many-teams>button:active{transform:scale(.97)}
+
+/* MASS sign-up: "报名" button, picked row, pop-up confirm bar (see mass-signup-ui.js) */
+.choose-slot{min-width:68px;min-height:38px;padding:7px 16px;font-size:14px;font-weight:700;line-height:1.2;border:1.5px solid var(--r);border-radius:10px;color:var(--r-d);background:#fff;transition:transform .12s,background-color .15s,color .15s;-webkit-tap-highlight-color:transparent}
+.choose-slot:active:not(:disabled){transform:scale(.84);background:var(--r);color:#fff}
+.choose-slot[aria-pressed=true]{background:var(--r);color:#fff;border-color:var(--r)}
+.choose-slot:disabled{opacity:.45;border-color:var(--bd2);color:var(--muted)}
+.signup-row.picked{background:var(--r-t)!important;box-shadow:inset 4px 0 0 var(--r),inset 0 0 0 1px #f3b8ba}
+.sticky-actions.signup-confirm{position:fixed;left:0;right:0;margin:0 auto;width:min(720px,calc(100% - 24px));bottom:calc(env(safe-area-inset-bottom,0px) + 96px);z-index:30;display:flex;align-items:center;gap:10px;padding:12px 12px 12px 16px;border-radius:18px;background:#fff;border:1px solid var(--bd);box-shadow:0 16px 44px #00000038}
+.sticky-actions.signup-confirm[data-open="0"]{display:none}
+.signup-confirm .signup-confirm-info{flex:1 1 auto;min-width:0}
+.signup-confirm .signup-confirm-info b{display:block;font-size:15px;line-height:1.3;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.signup-confirm .signup-confirm-info small{display:block;font-size:12px;color:var(--muted)}
+.sticky-actions.signup-confirm #confirmSignup{flex:0 0 auto;min-width:116px;min-height:46px;padding:0 18px;font-size:15px;font-weight:800;border-radius:12px}
+.sticky-actions.signup-confirm #confirmSignup:active{transform:scale(.95)}
+.sticky-actions.signup-confirm #cancelPick{flex:0 0 auto;min-height:46px;padding:0 14px;font-size:13px;border-radius:12px}
+.sticky-actions.signup-confirm #cancelSignup{display:none}
+.assignment-cancel{margin-left:auto;flex:none;min-height:34px;padding:4px 12px;font-size:12px;border-radius:8px}
+
+/* cancel sign-up: your own ID is tappable, bar switches to "取消报名 / 保留" */
+.signup-person .my-id.my-id-tap{display:inline-flex;align-items:center;gap:6px;min-height:36px;padding:5px 12px;border:1.5px solid var(--k);border-radius:10px;background:#fff;color:var(--k);cursor:pointer;-webkit-tap-highlight-color:transparent;transition:transform .12s,background-color .15s,color .15s}
+.signup-person .my-id.my-id-tap::after{content:"✕";font-size:11px;font-weight:800;opacity:.6}
+.signup-person .my-id.my-id-tap:active{transform:scale(.86);background:var(--k);color:#fff}
+.signup-row.cancelling{background:#efeeec!important;box-shadow:inset 4px 0 0 var(--k),inset 0 0 0 1px var(--bd2)}
+.signup-row.cancelling .my-id-tap{background:var(--k);color:#fff}
+.sticky-actions.signup-confirm[data-mode="cancel"] #confirmSignup{display:none}
+.sticky-actions.signup-confirm #confirmCancelReg{flex:0 0 auto;min-width:116px;min-height:46px;padding:0 16px;font-size:15px;font-weight:800;border-radius:12px;background:var(--k);border-color:var(--k);color:#fff}
+.sticky-actions.signup-confirm #confirmCancelReg:active{transform:scale(.95)}
+.sticky-actions.signup-confirm #keepReg{flex:0 0 auto;min-height:46px;padding:0 14px;font-size:13px;border-radius:12px}
+
+/* sliding, draggable segmented switch (seg-switch.js) */
+.seg-switch{--n:2;--i:0;position:relative;display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));gap:0;padding:3px;border:1px solid var(--bd2);border-radius:999px;background:#fff;overflow:hidden;touch-action:pan-y;user-select:none;-webkit-user-select:none}
+.seg-switch>button{position:relative;z-index:1;border:0!important;background:transparent!important;color:var(--mid);border-radius:999px!important;font-weight:700;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.seg-switch>button[aria-pressed=true]{color:#fff!important}
+.seg-switch>.seg-thumb{position:absolute;z-index:0;top:3px;bottom:3px;left:calc(3px + var(--i)*((100% - 6px)/var(--n)));width:calc((100% - 6px)/var(--n));border-radius:999px;background:var(--k);box-shadow:0 2px 8px #00000030;cursor:grab}
+.seg-switch.dragging>.seg-thumb{cursor:grabbing}
+.seg-wide{display:grid;width:100%;margin:12px 0 0}
+.seg-wide>button{min-height:46px;font-size:16px}
+
+/* accounts page (accounts-ui.js) */
+.acct-top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px;margin:14px 0;align-items:stretch}
+.acct-top>.card{margin:0;padding:14px 12px;min-width:0}
+.acct-balance>small{display:block;color:var(--muted);font-size:12px}
+.acct-big{display:block;font:400 clamp(30px,10.5vw,46px)/1.05 Impact,"Bahnschrift",sans-serif;margin:6px 0 6px;white-space:nowrap;overflow:hidden;color:var(--k)}
+.acct-big.negative{color:var(--r-d)}
+.acct-tags{min-height:22px;margin-bottom:6px}
+.acct-stats{margin:10px 0 0;display:grid;gap:8px}
+.acct-stats>div{display:flex;justify-content:space-between;align-items:baseline;gap:6px;border-top:1px solid var(--bd);padding-top:7px}
+.acct-stats dt{font-size:11px;color:var(--muted);margin:0}
+.acct-stats dd{margin:0;font-size:13px;font-weight:800;white-space:nowrap}
+.acct-details h3{display:flex;justify-content:space-between;align-items:baseline;margin:0 0 4px;font-size:14px}
+.acct-details h3 small{font-size:11px;color:var(--muted);font-weight:400}
+.acct-details ul{list-style:none;margin:0;padding:0}
+.acct-details li{padding:7px 0;border-top:1px solid var(--bd)}
+.acct-details li:first-child{border-top:0}
+.acct-rec-top b{font-size:12px;line-height:1.35;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.acct-rec-bot{display:flex;justify-content:space-between;align-items:baseline;gap:6px;margin-top:2px}
+.acct-rec-bot small{font-size:10px;color:var(--muted)}
+.acct-rec-bot strong{font-size:13px;white-space:nowrap}
+.acct-more>summary{margin-top:4px;font-size:12px;color:var(--r-d);font-weight:700;cursor:pointer}
+.acct-rank{margin:0 0 14px;padding:14px 16px}
+.acct-rank-head{display:flex;justify-content:space-between;align-items:baseline;gap:8px;margin-bottom:6px}
+.acct-rank-head h3{margin:0;font-size:16px}
+.acct-rank-head small{font-size:11px;color:var(--muted)}
+.acct-rank ol{list-style:none;margin:0;padding:0}
+.acct-rank li{display:flex;align-items:center;gap:10px;padding:8px 0;border-top:1px solid var(--bd);font-size:14px;min-width:0}
+.acct-rank li:first-child{border-top:0}
+.acct-rank li>i{font-style:normal;flex:none;width:22px;height:22px;border-radius:50%;display:grid;place-items:center;font-size:11px;font-weight:800;color:var(--mid);background:var(--page)}
+.acct-rank li>i.top1{background:var(--r);color:#fff}.acct-rank li>i.top2{background:var(--k);color:#fff}.acct-rank li>i.top3{background:#8a8a90;color:#fff}
+.acct-name{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.acct-rank li>b{font-size:15px;font-variant-numeric:tabular-nums;white-space:nowrap}
+.acct-rank li.mine{color:var(--r-d)}
+.acct-self{margin-top:10px;padding:11px 14px;border-radius:12px;background:var(--k);color:#fff;display:flex;justify-content:space-between;align-items:center;gap:8px}
+.acct-self>b{font-size:17px;white-space:nowrap}.acct-self small{font-size:11px;font-weight:400;opacity:.75}
+.acct-tag{font-style:normal;display:inline-block;font-size:10px;font-weight:800;line-height:1.5;border-radius:999px;padding:0 7px;margin-left:6px;vertical-align:1px;white-space:nowrap}
+.acct-tag.exempt{background:#e4f4e8;color:#1c7a38}
+.acct-tag.left{background:var(--page);color:var(--mid)}
+.acct-tag.neg{background:var(--r-t);color:var(--r-d)}
+.acct-members{margin:0 0 14px;padding:12px 16px}
+.acct-members>summary{display:flex;justify-content:space-between;align-items:center;gap:8px;cursor:pointer;font-weight:800;font-size:15px}
+.acct-members>summary small{font-weight:400;color:var(--muted)}
+.acct-ex-count{font-size:12px;font-weight:800;color:#1c7a38;background:#e4f4e8;border-radius:999px;padding:2px 10px}
+.acct-members #search{width:100%;margin:12px 0 4px}
+.acct-member{display:flex;align-items:center;gap:8px;padding:9px 0;border-top:1px solid var(--bd);font-size:14px;min-width:0}
+.acct-member>strong{font-size:14px;white-space:nowrap}
+.exempt-toggle{flex:none;min-height:28px;padding:2px 10px;font-size:11px;font-weight:700;border-radius:999px}
+.exempt-toggle[aria-pressed=true]{background:#e4f4e8;border-color:#7fbf8f;color:#1c7a38}
+.acct-note{margin-top:4px}
+.acct-only-ex{display:flex;align-items:center;gap:8px;margin:6px 0 2px;font-size:13px;color:var(--mid)}
+.acct-only-ex input{width:18px;height:18px;min-height:0;accent-color:var(--r)}
+.acct-member-list.only-exempt .acct-member:not(.is-exempt){display:none}
+.page-head+.seg-wide{margin-top:-8px}
+.profile-v3 .profile-v3-stage{justify-content:center;padding-inline:0}
+
+.acct-monthly-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:20px}.acct-monthly-item{padding:16px;border-radius:10px;background:#f6f5f3;display:flex;flex-direction:column;gap:8px;min-width:0}.acct-monthly-item small{font-size:12px;color:#666}.acct-monthly-item strong{font-size:28px;line-height:1.3;color:#c62c36;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}.acct-monthly-item span{font-size:11px;color:#777}.acct-monthly>.hint{font-size:11px;margin-top:16px}
+
+.mr-lineup-role.role-support{background:#f2c94c;color:#503c05}
+
+/* desktop: one narrower centred column (was 1208px, too wide on large screens) */
+:root{--col:960px}
+@media(min-width:701px){body>header{padding-left:max(24px,calc((100vw - var(--col) + 48px)/2));padding-right:max(24px,calc((100vw - var(--col) + 48px)/2))}}
+main{max-width:var(--col)}
+#siteSyncStatus{max-width:calc(var(--col) - 48px)}
+
+/* desktop: the sign-up page reads best as one 760px column (team bar, sheets and info cards line up) */
+body[data-route="mass"] #view>*{max-width:760px;margin-left:auto;margin-right:auto}
+
+/* desktop: narrow single-purpose pages as a centred reading column */
+body[data-route="profile"] #view>*,body[data-route="badges"] #view>*,body[data-route="visuals"] #view>*{max-width:640px;margin-left:auto;margin-right:auto}
+body[data-route="history"] #view>*,body[data-route="battles"] #view>*{max-width:none}
+.mr-filter{display:flex;align-items:center;gap:10px;white-space:nowrap}
+.mr-filter input{flex:1;min-width:0}
+.mr-filter button{flex:none;white-space:nowrap;min-width:64px}
+
+/* MASS 报名：岗位配色加强。坦克蓝、辅助黄、治疗绿、输出红；色条加粗到 6px，整行从岗位色淡底渐变到白，岗位文字用同色系深色。战争坐骑与 Looter 保持灰/金。 */
+.signup-row.role-tank{--rb:#2f6fca;--rt:#cfe2fb;--rk:#1d54a8}
+.signup-row.role-support{--rb:#f0b400;--rt:#fff0b0;--rk:#8a6500}
+.signup-row.role-healer{--rb:#2e9148;--rt:#cdeed7;--rk:#1c7a37}
+.signup-row.role-dps{--rb:#dc2f36;--rt:#fbd5d4;--rk:#c2242b}
+.signup-row.role-tank,.signup-row.role-support,.signup-row.role-healer,.signup-row.role-dps{border-left:6px solid var(--rb);background:linear-gradient(90deg,var(--rt) 0%,var(--rt) 45%,#fff 100%)}
+.signup-row.role-tank .signup-weapon small,.signup-row.role-support .signup-weapon small,.signup-row.role-healer .signup-weapon small,.signup-row.role-dps .signup-weapon small{color:var(--rk);font-weight:800}
+.signup-row.role-tank:nth-child(even),.signup-row.role-support:nth-child(even),.signup-row.role-healer:nth-child(even),.signup-row.role-dps:nth-child(even){background:linear-gradient(90deg,var(--rt) 0%,var(--rt) 45%,#fff 100%)}
+
+/* 武器选择弹窗的搜索框（可选武器很多时出现） */
+.weapon-filter{width:100%;box-sizing:border-box;min-height:44px;margin:4px 0 10px;padding:0 14px;border:1.5px solid var(--line);border-radius:12px;font-size:16px;background:#fff;color:var(--ink)}
+.weapon-filter:focus{outline:none;border-color:var(--red)}
+
+/* Compact account overview: keep both columns, fit exact amounts on one line. */
+.acct-top{gap:10px;margin:12px 0;align-items:stretch}
+.acct-top>.card{padding:12px 10px;border-radius:14px}
+.acct-balance>small{font-size:11px}
+.acct-big{font-size:clamp(22px,7vw,32px);line-height:1.1;margin:6px 0 10px;font-variant-numeric:tabular-nums}
+.acct-tags:empty{display:none}
+.acct-stats{margin:8px 0 0;gap:6px}
+.acct-stats>div{padding-top:6px;gap:4px;flex-wrap:wrap}
+.acct-stats dt{font-size:10px}
+.acct-stats dd{font-size:11px;line-height:1.3}
+.acct-details h3{font-size:12px;line-height:1.4;margin:0 0 5px;gap:5px}
+.acct-details h3 small{font-size:10px}
+.acct-details li{padding:5px 0}
+.acct-rec-top b{display:block;font-size:10px;line-height:1.35;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.acct-rec-bot{gap:3px;flex-wrap:wrap;row-gap:1px}
+.acct-rec-bot small{font-size:9px;line-height:1.4;white-space:nowrap}
+.acct-rec-bot strong{font-size:11px;line-height:1.4;white-space:nowrap}
+.acct-more>summary{font-size:10px;margin-top:5px}
+.acct-monthly-grid{grid-template-columns:minmax(0,1fr);gap:8px;margin-top:8px}
+.acct-monthly-item{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:3px 5px;padding:0 0 7px;background:transparent;border-radius:0;border-bottom:1px solid var(--bd)}
+.acct-monthly-item small{font-size:10px;line-height:1.4}
+.acct-monthly-item span{font-size:9px;line-height:1.4;text-align:right}
+.acct-monthly-item strong{grid-row:2;grid-column:1/-1;font-size:clamp(15px,4.6vw,21px);line-height:1.15;font-weight:700;white-space:nowrap;overflow-wrap:normal;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+.acct-monthly>.hint{font-size:9px;line-height:1.5;margin:6px 0 0}
+.acct-top .cloud-ledger-pagination{gap:5px;margin:8px 0 0;font-size:10px;flex-wrap:wrap}
+.acct-top .cloud-ledger-pagination button{font-size:10px;padding:4px 6px;min-height:28px}
+@media(min-width:600px){.acct-top>.card{padding:14px 16px}.acct-rec-top b{font-size:12px}.acct-rec-bot strong{font-size:12px}.acct-rec-bot small{font-size:10px}.acct-monthly-item strong{font-size:22px}}
+.box-tag{display:inline-flex;align-items:center;gap:6px;margin:4px 0 4px 10px;padding:4px 12px 4px 9px;border-radius:999px;vertical-align:middle;white-space:nowrap;letter-spacing:0;font-weight:600;line-height:1;background:linear-gradient(135deg,#f6dc9a,#dba844);color:#3b2400;border:1px solid #b9862a;box-shadow:0 2px 6px rgba(185,134,42,.35)}.box-tag svg{width:18px;height:18px;flex:none}.box-tag em{font-style:normal;font-size:13px;opacity:.85}.box-tag b{font-size:20px;font-weight:800;letter-spacing:.5px}
+.profile-v3 .tier-date-line{margin:8px 0 0;text-align:center;font-size:13px;font-weight:600;color:var(--muted,#6b6b72);font-variant-numeric:tabular-nums}.profile-v3 .tier-date-line b{color:var(--k,#141416);font-weight:800}
+
+/* 账目：手机版保持原样（包装层不影响布局，名次块只在电脑版显示） */
+.acct-bt{display:contents}.acct-myrank{display:none}
+/* ===== PC 新版布局（方案 A：黑红指挥台侧栏）。只在宽屏 + 打开开关（?pc=new）时生效，手机端不受影响 ===== */
+html:not([data-pc]) #pcSb,html:not([data-pc]) #pcSlab,html:not([data-pc]) #pcSweep,html:not([data-pc]) #pcRet{display:none!important}
+@media (min-width:1024px){
+html[data-pc]{--pc-sb:196px;--pc-red:#c8242c;--pc-red2:#e5323b}
+html[data-pc] body{background:#0b0b0d;padding-left:var(--pc-sb);padding-bottom:0!important}
+html[data-pc] body>.demo-banner{background:#000;color:#6f6f77;border-bottom:1px solid #1c1c20}
+html[data-pc] body>header{background:#0b0b0d!important;border-bottom:1px solid #2a2a2e!important;box-shadow:none!important;min-height:54px;height:54px;padding:0 28px!important;justify-content:flex-end}
+html[data-pc] body>header .brand{display:none!important}
+html[data-pc] body>header .header-tools select,html[data-pc] body>header .header-tools button{background:#16161a;border:1px solid #34343a;color:#d8d8dc;border-radius:6px;font-size:12px;height:32px;max-width:none}
+html[data-pc] #view{background:var(--page);min-height:calc(100vh - 90px);border-radius:18px 0 0 0;margin-top:0;padding-bottom:40px}
+html[data-pc] #pcSb{position:fixed;left:0;top:0;bottom:0;width:var(--pc-sb);background:#000;border-right:1px solid #2a2a2e;z-index:20;display:block}
+html[data-pc] #pcSb .pc-logo{position:relative;isolation:isolate;display:inline-block;margin:20px 0 0 14px;padding:5px 18px 5px 14px;font:900 52px/1 Impact,"Arial Narrow",sans-serif;font-style:italic;letter-spacing:.03em;color:#fff;text-shadow:2px 2px 0 #0003}
+html[data-pc] #pcSb .pc-logo::before{content:"";position:absolute;inset:0;background:var(--pc-red);transform:skewX(-12deg);z-index:-1;box-shadow:5px 5px 0 #5b0e13}
+html[data-pc] #pcSb .pc-sub{display:none}
+html[data-pc] #pcSb .pc-me{position:absolute;left:24px;right:14px;bottom:20px;font-size:12px;line-height:1.7;color:#8a8a92;word-break:break-all}
+html[data-pc] #pcSb .pc-me b{display:block;color:#fff;font-weight:500;font-size:14px}
+html[data-pc] #pcSb .pc-me .box-tag{margin:6px 0 0;display:inline-flex;transform:none}
+html[data-pc] #pcSlab{position:fixed;left:0;width:calc(var(--pc-sb) + 14px);height:60px;background:var(--pc-red);clip-path:polygon(0 0,calc(100% - 14px) 0,100% 50%,calc(100% - 14px) 100%,0 100%);z-index:25;transition:top .32s cubic-bezier(.2,.9,.25,1),opacity .2s;pointer-events:none}
+html[data-pc] #pcRet{position:fixed;left:6px;width:calc(var(--pc-sb) - 8px);height:60px;z-index:27;pointer-events:none}
+html[data-pc] #pcRet i{position:absolute;width:10px;height:10px;border:2px solid #fff}
+html[data-pc] #pcRet i:nth-child(1){left:0;top:0;border-right:0;border-bottom:0}
+html[data-pc] #pcRet i:nth-child(2){right:12px;top:0;border-left:0;border-bottom:0}
+html[data-pc] #pcRet i:nth-child(3){left:0;bottom:0;border-right:0;border-top:0}
+html[data-pc] #pcRet i:nth-child(4){right:12px;bottom:0;border-left:0;border-top:0}
+html[data-pc] #pcRet.go{animation:pcZin .45s cubic-bezier(.2,.9,.25,1)}
+@keyframes pcZin{0%{transform:scale(1.5);opacity:0}60%{opacity:1}100%{transform:scale(1);opacity:1}}
+html[data-pc] #pcSweep{position:fixed;left:0;width:64px;height:60px;background:rgba(255,255,255,.35);z-index:26;pointer-events:none;opacity:0;transform:skewX(-20deg) translateX(-90px)}
+html[data-pc] #pcSweep.go{animation:pcSweep .6s ease-out}
+@keyframes pcSweep{0%{transform:skewX(-20deg) translateX(-90px);opacity:.9}100%{transform:skewX(-20deg) translateX(200px);opacity:0}}
+html[data-pc] body #nav{position:fixed!important;left:0!important;top:128px!important;bottom:auto!important;right:auto!important;width:var(--pc-sb)!important;height:auto!important;display:flex!important;flex-direction:column!important;gap:0!important;padding:0!important;margin:0!important;border:0!important;border-radius:0!important;box-shadow:none!important;background:transparent!important;transform:none!important;max-width:none!important;z-index:30}
+html[data-pc] body #nav[hidden]{display:none!important}
+html[data-pc] body #nav a{order:0;flex-direction:row!important;justify-content:flex-start!important;align-items:center;gap:14px!important;height:60px;min-height:60px!important;padding:0 24px!important;margin:0!important;text-align:left;color:#8a8a92!important;font-weight:500;transition:color .2s,padding-left .25s}
+html[data-pc] body #nav a.main-home{order:-1}
+html[data-pc] body #nav a:hover{color:#fff!important}
+html[data-pc] body #nav a.active{color:#fff!important;font-weight:700;padding-left:30px!important;background:transparent!important}
+html[data-pc] body #nav a i,html[data-pc] body #nav a.active i,html[data-pc] body #nav a:not(.main-home).active i,html[data-pc] body #nav .main-home i{width:24px!important;height:24px!important;margin:0!important;border:0!important;border-radius:0!important;background:transparent!important;box-shadow:none!important;color:inherit!important;transform:none!important;font-size:19px}
+html[data-pc] body #nav a>span{font-size:16px!important;color:inherit}
+html[data-pc] body #nav a i svg{width:26px!important;height:26px!important}
+html[data-pc] body #nav a i{width:28px!important;height:28px!important}
+html[data-pc] body #nav .main-home.ping i::after{display:none}
+}
+
+/* 手机底部栏：6 格平铺（首页 + 补装），首页不再凸起 */
+@media (max-width:1023px){
+html:not([data-pc]) body #nav{grid-template-columns:repeat(6,minmax(0,1fr));padding-left:4px;padding-right:4px;gap:0}
+html:not([data-pc]) body #nav a.main-home{order:-1;font-weight:inherit;color:#8a8a90}
+html:not([data-pc]) body #nav a.main-home.active{color:var(--r)}
+html:not([data-pc]) body #nav .main-home i{width:36px;height:28px;margin:auto;border:0;border-radius:8px!important;background:transparent!important;color:inherit;box-shadow:none}
+html:not([data-pc]) body #nav a.main-home.active i{background:var(--r-t)!important}
+html:not([data-pc]) body #nav .main-home i svg{width:22px;height:22px}
+html:not([data-pc]) body #nav a span{font-size:11px;white-space:nowrap}
+}
+/* ===== PC 新版：页面卡片网格（只在 html[data-pc] 且宽屏） ===== */
+@media (min-width:1024px){
+html[data-pc] body>.site-sync-status{background:transparent!important;border:0!important;color:#6f6f77!important;font-size:11px;box-shadow:none!important}
+html[data-pc] #view{--col:none;display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:16px;max-width:1360px;width:100%;margin:0 auto;padding:22px 28px 56px;box-sizing:border-box;background:transparent;border-radius:0;align-content:start;min-height:0}
+html[data-pc] #view>*{grid-column:1/-1;min-width:0;max-width:none!important;margin:0!important}
+html[data-pc] #view>.page-head{padding:0 2px}
+html[data-pc] #view>.page-head h1,html[data-pc] #view>.page-head h2{color:#fff}
+html[data-pc] #view>.page-head p,html[data-pc] #view>.hint,html[data-pc] #view>p.hint,html[data-pc] #view>.battle-freshness{color:#8a8a92}
+
+/* 首页（方案A）：一屏铺满。欢迎条 / 左：MASS 英雄卡 + 战报 / 中：排行榜 / 右：主武器 */
+html[data-pc] body>.site-sync-status{position:fixed;top:34px;left:calc(var(--pc-sb) + 28px);margin:0;padding:0;z-index:6}
+html[data-pc] #view:has(.welcome-v4){max-width:none;height:calc(100vh - 80px);min-height:640px;padding:16px 28px 22px;grid-template-rows:84px minmax(0,1fr) minmax(0,1fr);gap:14px}
+html[data-pc] #view:has(.welcome-v4)>*{min-height:0}
+html[data-pc] #view:has(.welcome-v4) .home-top{display:contents}
+html[data-pc] #view:has(.welcome-v4) .welcome-v4{grid-column:1/-1;grid-row:1;height:100%;min-height:0;border-radius:10px}
+html[data-pc] #view:has(.welcome-v4) .home-mass{grid-column:1/7;grid-row:2;display:flex;flex-direction:column;gap:10px;min-height:0}
+html[data-pc] #view:has(.welcome-v4) .home-daily-strip{grid-column:1/7;grid-row:3}
+html[data-pc] #view:has(.welcome-v4) .home-ranks{grid-column:7/10;grid-row:2/4;min-height:0}
+html[data-pc] #view:has(.welcome-v4) .home-achv{grid-column:10/13;grid-row:2/4;min-height:0}
+
+/* 欢迎条 */
+html[data-pc] .welcome-v4{display:flex;align-items:stretch;overflow:hidden}
+html[data-pc] .welcome-v4 .welcome-brand{font-size:clamp(40px,5.4vh,60px);line-height:1;display:flex;align-items:center;padding:0 36px;white-space:nowrap}
+html[data-pc] .welcome-v4 .welcome-person{margin-left:auto;display:flex;flex-direction:column;justify-content:center;align-items:flex-end;padding:0 32px;gap:2px}
+html[data-pc] .welcome-v4 .welcome-person span{font-size:12px;letter-spacing:.2em}
+html[data-pc] .welcome-v4 .welcome-person strong{font-size:clamp(24px,3.2vh,34px);line-height:1.1}
+
+/* MASS 英雄卡 */
+html[data-pc] .home-mass .mx-card{flex:1;min-height:0;display:flex;flex-direction:column;gap:12px;padding:18px 20px;background:#c8242c!important;border:0;border-radius:10px}
+html[data-pc] .home-mass .mx-head{flex:0 0 auto;flex-direction:row!important;align-items:center!important;justify-content:space-between}
+html[data-pc] .home-mass .mx-date small{display:block!important;color:#ffd9db;letter-spacing:.34em}
+html[data-pc] .home-mass .mx-date h2{font-size:clamp(40px,6.2vh,64px)!important;line-height:1;color:#fff}
+html[data-pc] .home-mass .mx-tag{background:#0b0b0d;color:#fff;border-color:#0b0b0d;font-size:12px;padding:5px 12px}
+html[data-pc] .home-mass .mx-place{margin:0;color:#fff;font-size:14px}
+html[data-pc] .home-mass .mx-slots{flex:1;min-height:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+html[data-pc] .home-mass .mx-slots.n1{grid-template-columns:1fr}
+html[data-pc] .home-mass .mx-slot{min-height:0;border-radius:8px;background:#0b0b0d;border:0}
+html[data-pc] .home-mass .mx-slot.s2{background:#fff}
+html[data-pc] .home-mass .mx-time{background:transparent;color:#fff;padding:12px 14px 4px;flex-direction:column;align-items:flex-start;gap:2px}
+html[data-pc] .home-mass .mx-slot.s2 .mx-time{color:#0b0b0d}
+html[data-pc] .home-mass .mx-time b{font-size:clamp(30px,4.6vh,46px)!important;line-height:1}
+html[data-pc] .home-mass .mx-time i{font-size:12px;color:#ffd9db}
+html[data-pc] .home-mass .mx-slot.s2 .mx-time i{color:#c8242c}
+html[data-pc] .home-mass .mx-body{padding:4px 14px 12px;display:flex;flex-direction:column;gap:4px}
+html[data-pc] .home-mass .mx-cta{flex:0 0 auto;display:block;text-align:center;padding:11px;border-radius:8px;background:#0b0b0d;color:#fff;font-weight:700}
+html[data-pc] .home-shortcuts{flex:0 0 auto;display:grid;grid-template-columns:1fr 1fr;gap:10px}
+html[data-pc] .home-shortcuts a{display:flex;justify-content:space-between;align-items:center;padding:11px 16px;border-radius:8px;background:#16161a;border:1px solid #2a2a2e;color:#fff;font-weight:700}
+
+/* 战报卡：左大数字 / 中出勤 / 右我的表现 */
+html[data-pc] .today-battle-card{display:grid!important;grid-template-columns:1.5fr 1fr 1fr;grid-template-rows:auto minmax(0,1fr);column-gap:22px;row-gap:6px;padding:16px 20px;border-radius:10px;height:100%}
+html[data-pc] .today-battle-heading{grid-column:1/-1;grid-row:1}
+html[data-pc] .today-battle-main{display:contents}
+html[data-pc] .today-guild{grid-column:1;grid-row:2;display:flex;flex-direction:column;justify-content:center;gap:6px}
+html[data-pc] .today-score strong{font-size:clamp(40px,6vh,64px)!important;line-height:1}
+html[data-pc] .today-attendance{grid-column:2;grid-row:2;display:flex;flex-direction:column;justify-content:center;align-items:center;border-left:1px solid #e6e3de;border-right:0!important}
+html[data-pc] .today-attendance strong{font-size:clamp(34px,5vh,52px);line-height:1}
+html[data-pc] .today-personal{grid-column:3;grid-row:2;display:flex;flex-direction:column;justify-content:center;gap:6px;border-left:1px solid #e6e3de;padding-left:18px!important;background:transparent!important}
+html[data-pc] .today-personal p{display:flex!important;justify-content:space-between;align-items:baseline;margin:0!important}
+html[data-pc] .today-personal strong{font-size:clamp(20px,2.8vh,28px)}
+
+/* 排行榜（固定紧凑行高）+ 下方 ⟦coin⟧ 最近明细 / 虹吸库存 */
+html[data-pc] .home-ranks{display:flex!important;flex-direction:column;gap:14px}
+html[data-pc] .home-ranks .mini-rank{flex:0 0 auto;height:auto;display:flex;flex-direction:column;padding:12px 16px;border-radius:10px}
+html[data-pc] .home-ranks .mini-rank-head{flex:0 0 auto;margin-bottom:0}
+html[data-pc] .home-ranks .mini-rank ol{flex:0 0 auto;display:flex;flex-direction:column;margin:4px 0 0;padding:0;list-style:none}
+html[data-pc] .home-ranks .mini-rank li{flex:0 0 auto;height:clamp(24px,3.1vh,30px);display:flex;align-items:center;gap:10px;border-bottom:1px solid #eeeae5;font-size:clamp(12px,1.6vh,14px)}
+html[data-pc] .home-ranks .mini-rank li:last-child{border-bottom:0}
+html[data-pc] .home-ranks .mini-rank li b{margin-left:auto;font-size:clamp(14px,1.9vh,17px)}
+html[data-pc] .home-ranks .mini-self{flex:0 0 auto;margin-top:2px;padding-top:4px}
+html[data-pc] .pc-wallet{flex:1 1 0;min-height:0;display:flex;flex-direction:column;gap:6px;padding:14px 16px;border-radius:10px;background:#16161a;border:1px solid #2a2a2e;color:#fff;text-decoration:none;overflow:hidden}
+html[data-pc] .pc-wallet:hover{border-color:#e5323b}
+html[data-pc] .pc-wallet small{color:#8a8a92;font-size:12px;letter-spacing:.08em}
+html[data-pc] .pc-wallet small em{font-style:normal;margin-left:6px;padding:1px 6px;border-radius:3px;background:#2a2a2e;color:#d8d8dc}
+html[data-pc] .pc-wallet-top{flex:0 0 auto;display:flex;justify-content:space-between;align-items:baseline;gap:10px}
+html[data-pc] .pc-wallet-top strong{font:900 clamp(26px,3.6vh,36px)/1 "Barlow Condensed",system-ui,sans-serif;font-style:italic;color:#e5323b}
+html[data-pc] .pc-wallet-list{flex:1 1 0;min-height:0;display:flex;flex-direction:column;flex-wrap:wrap;overflow:hidden;border-top:1px solid #2a2a2e;padding-top:4px}
+html[data-pc] .pc-wallet-line{flex:0 0 auto;width:100%;box-sizing:border-box;height:clamp(24px,3.2vh,30px);display:flex;align-items:center;gap:8px;font-size:12px;color:#d0d0d6}
+html[data-pc] .pc-wallet-line span{flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+html[data-pc] .pc-wallet-line b{font-weight:700;font-variant-numeric:tabular-nums}
+html[data-pc] .pc-wallet-line b.pos{color:#3fae7a}
+html[data-pc] .pc-wallet-line b.neg{color:#e5323b}
+html[data-pc] .pc-wallet-line i{font-style:normal;color:#6f6f77;min-width:34px;text-align:right}
+html[data-pc] .pc-wallet-line.is-void{opacity:.5;text-decoration:line-through}
+html[data-pc] .pc-wallet-foot{flex:0 0 auto;display:flex;justify-content:space-between;align-items:baseline;gap:10px;border-top:1px solid #2a2a2e;padding-top:6px}
+html[data-pc] .pc-wallet-foot strong{font:900 clamp(20px,2.8vh,28px)/1 "Barlow Condensed",system-ui,sans-serif;font-style:italic;color:#fff}
+
+/* 右列：主武器(紧凑) + 段位阶梯 + 徽章墙(大) + 武器成就墙 */
+html[data-pc] .home-achv.pc-right{display:flex!important;flex-direction:column;align-items:stretch!important;justify-items:stretch!important;gap:12px;min-height:0;grid-template-columns:none!important}
+html[data-pc] .pc-right>section{width:100%!important;max-width:none!important;box-sizing:border-box;text-align:left}
+html[data-pc] .pc-right>section{background:#fff;border-radius:10px;min-width:0;min-height:0}
+html[data-pc] .pc-hw{flex:0 0 auto;display:flex;gap:12px;align-items:center;padding:12px 14px}
+html[data-pc] .pc-hw-icon{flex:0 0 auto;width:68px;height:68px;display:grid;place-items:center}
+html[data-pc] .pc-hw-icon img{width:100%;height:100%;object-fit:contain}
+html[data-pc] .pc-hw-main{flex:1;min-width:0}
+html[data-pc] .pc-hw-name{display:flex;align-items:center;gap:8px;min-width:0}
+html[data-pc] .pc-hw-name strong{font-size:16px;white-space:nowrap}
+html[data-pc] .pc-hw-name span{flex:1;min-width:0;color:#55555b;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+html[data-pc] .pc-hw-name button{flex:0 0 auto;padding:3px 10px;font-size:12px;border-radius:6px;min-height:0}
+html[data-pc] .pc-hw-stats{display:grid;grid-template-columns:repeat(3,1fr);margin-top:6px}
+html[data-pc] .pc-hw-stats b{display:block;font-size:20px;line-height:1.1}
+html[data-pc] .pc-hw-stats b.k{color:var(--r)}
+html[data-pc] .pc-hw-stats small{color:var(--muted);font-size:11px}
+html[data-pc] .pc-ladder{flex:0 0 auto;padding:10px 14px 12px}
+html[data-pc] .pc-track{height:5px;background:#e6e3de}
+html[data-pc] .pc-track span{display:block;height:5px;background:var(--r)}
+html[data-pc] .pc-ladder p{margin:6px 0 8px;font-size:12px;color:var(--mid)}
+html[data-pc] .pc-levels{display:grid;grid-template-columns:repeat(5,1fr);gap:4px}
+html[data-pc] .pc-levels button{padding:5px 2px;min-height:0;border-radius:6px;border:1px solid #e6e3de;background:#f0eeea;color:#9a968f;font-size:12px;font-weight:700;line-height:1.2;cursor:default}
+html[data-pc] .pc-levels button small{display:block;font-size:10px;font-weight:500;opacity:.8}
+html[data-pc] .pc-levels button.achieved{cursor:pointer;color:#fff;border-color:transparent}
+html[data-pc] .pc-levels button.tier-iron.achieved{background:#4a80ba}
+html[data-pc] .pc-levels button.tier-bronze.achieved{background:#bf4a48}
+html[data-pc] .pc-levels button.tier-silver.achieved{background:#dc8641}
+html[data-pc] .pc-levels button.tier-gold.achieved{background:#e2bc3e;color:#3b2f00}
+html[data-pc] .pc-levels button.tier-diamond.achieved{background:#cfd8e2;color:#2b2a28}
+html[data-pc] .pc-levels button.is-frame{box-shadow:0 0 0 2px #fff,0 0 0 4px var(--r)}
+html[data-pc] .pc-honors,html[data-pc] .pc-wall{display:flex;flex-direction:column;padding:12px 14px 10px;overflow:hidden}
+html[data-pc] .pc-honors{flex:3 1 0}
+html[data-pc] .pc-wall{flex:2 1 0}
+html[data-pc] .pc-right header{flex:0 0 auto;display:flex!important;align-items:baseline;justify-content:flex-start!important;gap:8px;margin:0 0 8px!important;padding:0!important;min-height:0!important;height:auto!important;border:0!important;background:transparent!important;box-shadow:none!important;text-align:left!important}
+html[data-pc] .pc-right header h3{margin:0;font-size:14px}
+html[data-pc] .pc-right header span{color:var(--muted);font-size:12px}
+html[data-pc] .pc-right header a{margin-left:auto;font-size:18px;line-height:1;text-decoration:none;color:var(--r)}
+html[data-pc] .pc-badges{flex:1 1 0;min-height:0;overflow-y:auto;scrollbar-width:none;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-rows:min-content;gap:10px 6px;align-content:start}
+html[data-pc] .pc-badges::-webkit-scrollbar,html[data-pc] .pc-weapons::-webkit-scrollbar{display:none}
+html[data-pc] .pc-badge{position:relative;display:flex;flex-direction:column;align-items:center;gap:3px;padding:0;background:none;border:0;min-height:0;cursor:pointer}
+html[data-pc] .pc-badge .honor-circle{width:clamp(44px,6.4vh,62px);height:clamp(44px,6.4vh,62px)}
+html[data-pc] .pc-badge small{font-size:11px;color:var(--mid);line-height:1.2;text-align:center;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+html[data-pc] .pc-new{position:absolute;top:0;right:12%;width:9px;height:9px;border-radius:50%;background:var(--r);border:2px solid #fff;z-index:2}
+html[data-pc] .pc-weapons{flex:1 1 0;min-height:0;overflow-y:auto;scrollbar-width:none;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-rows:min-content;gap:8px 6px;align-content:start}
+html[data-pc] .pc-w{display:flex;flex-direction:column;align-items:center;gap:2px;text-decoration:none;color:var(--mid)}
+html[data-pc] .pc-w img{width:100%;aspect-ratio:1;object-fit:contain;border-radius:6px}
+html[data-pc] .pc-w small{font-size:11px;font-weight:700}
+
+/* 首页风格B：海报粗线 —— 米白底 + 2px 黑边 + 硬投影；红(MASS) / 黑(欢迎、⟦coin⟧) / 白(其余)撞色 */
+html[data-pc] body:has(#view .welcome-v4){background:#f4f1ec}
+html[data-pc] body:has(#view .welcome-v4)>header{background:#f4f1ec!important;border-bottom:2px solid #0e0e11!important}
+html[data-pc] body:has(#view .welcome-v4)>header .header-tools select,html[data-pc] body:has(#view .welcome-v4)>header .header-tools button{background:#fff;color:#0e0e11;border:2px solid #0e0e11;border-radius:4px;font-weight:700}
+html[data-pc] body:has(#view .welcome-v4)>.demo-banner{background:#0e0e11;color:#8a8a92}
+html[data-pc] body:has(#view .welcome-v4)>.site-sync-status{color:#55555b!important}
+html[data-pc] #view:has(.welcome-v4) .welcome-v4,
+html[data-pc] #view:has(.welcome-v4) .home-mass .mx-card,
+html[data-pc] #view:has(.welcome-v4) .home-shortcuts a,
+html[data-pc] #view:has(.welcome-v4) .home-ranks .mini-rank,
+html[data-pc] #view:has(.welcome-v4) .pc-wallet,
+html[data-pc] #view:has(.welcome-v4) .today-battle-card,
+html[data-pc] #view:has(.welcome-v4) .pc-right>section{border:2px solid #0e0e11!important;box-shadow:4px 4px 0 #0e0e11!important;border-radius:4px!important}
+html[data-pc] #view:has(.welcome-v4) .pc-wallet{background:#0e0e11;box-shadow:4px 4px 0 #c8242c!important}
+html[data-pc] #view:has(.welcome-v4) .home-shortcuts a{background:#fff;color:#0e0e11}
+html[data-pc] #view:has(.welcome-v4) .home-shortcuts a:hover{background:#c8242c;color:#fff}
+html[data-pc] #view:has(.welcome-v4) .home-shortcuts a svg{color:#c8242c}
+html[data-pc] #view:has(.welcome-v4) .home-mass .mx-card{background:#c8242c!important}
+html[data-pc] #view:has(.welcome-v4) .home-mass .mx-slot,html[data-pc] #view:has(.welcome-v4) .home-mass .mx-tag,html[data-pc] #view:has(.welcome-v4) .home-mass .mx-cta{border-radius:3px}
+html[data-pc] #view:has(.welcome-v4) .home-mass .mx-slot.s1{background:#0e0e11}
+html[data-pc] #view:has(.welcome-v4) .home-mass .mx-cta{background:#0e0e11;border:2px solid #fff}
+html[data-pc] #view:has(.welcome-v4) .pc-levels button,html[data-pc] #view:has(.welcome-v4) .pc-hw-name button{border-radius:3px}
+html[data-pc] #view:has(.welcome-v4) .pc-right header h3{border-bottom:3px solid #c8242c;padding-bottom:1px}
+html[data-pc] #view:has(.welcome-v4) .home-mass .mx-slot{flex-direction:row!important;align-items:center;justify-content:space-between}
+html[data-pc] #view:has(.welcome-v4) .home-mass .mx-time{padding:6px 12px!important}
+html[data-pc] #view:has(.welcome-v4) .home-mass .mx-time b{font-size:clamp(26px,3.8vh,40px)!important}
+html[data-pc] #view:has(.welcome-v4) .home-mass .mx-body{padding:6px 12px!important;align-items:flex-end;text-align:right}
+
+/* 战报卡v2：四格数字 + 当日战斗列表 + 击杀榜 + 我的表现 */
+html[data-pc] .today-battle-card.tb2{display:flex!important;flex-direction:column;align-items:stretch!important;justify-content:flex-start!important;gap:8px;padding:12px 16px;grid-template-columns:none;text-align:left}
+html[data-pc] .tb2>*{width:100%;box-sizing:border-box}
+html[data-pc] .tb2 .today-battle-heading{flex:0 0 auto;grid-column:auto;display:flex!important;justify-content:space-between;align-items:flex-start;text-align:left}
+html[data-pc] .tb2 .today-battle-heading h2,html[data-pc] .tb2 .today-battle-heading p{text-align:left;margin-left:0}
+html[data-pc] .tb-tiles{flex:0 0 auto;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+html[data-pc] .tb-tiles div{display:flex;flex-direction:column;gap:0;padding:5px 12px;border:2px solid #0e0e11;border-radius:3px;background:#fff;color:#0e0e11}
+html[data-pc] .tb-tiles strong{font:900 clamp(22px,3.4vh,34px)/1 "Barlow Condensed",system-ui,sans-serif;font-style:italic}
+html[data-pc] .tb-tiles span{font-size:12px;opacity:.75}
+html[data-pc] .tb-tiles div:nth-child(1){background:#c8242c;color:#fff;border-color:#c8242c}
+html[data-pc] .tb-tiles div:nth-child(2){background:#0e0e11;color:#fff}
+html[data-pc] .tb-body{flex:1 1 0;min-height:0;display:grid;grid-template-columns:1.3fr 1fr;gap:18px}
+html[data-pc] .tb-list{display:flex;flex-direction:column;min-height:0;min-width:0}
+html[data-pc] .tb-list h3{flex:0 0 auto;margin:0 0 4px;font-size:13px;width:fit-content;border-bottom:3px solid #c8242c;padding-bottom:1px}
+html[data-pc] .tb-rows{flex:1 1 0;min-height:0;display:flex;flex-direction:column;flex-wrap:wrap;overflow:hidden}
+html[data-pc] .tb-row{flex:0 0 auto;width:100%;box-sizing:border-box;height:clamp(24px,3.3vh,30px);display:flex;align-items:center;gap:8px;border-bottom:1px solid #e6e3de;font-size:12px}
+html[data-pc] .tb-row i{font-style:normal;color:var(--muted);min-width:38px;font-variant-numeric:tabular-nums}
+html[data-pc] .tb-row span{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+html[data-pc] .tb-row b{font-variant-numeric:tabular-nums}
+html[data-pc] .tb-row b small{margin:0 1px;color:var(--muted)}
+html[data-pc] .tb-row u{text-decoration:none;color:var(--muted);min-width:34px;text-align:right}
+html[data-pc] .tb-row s{text-decoration:none;color:var(--r);font-weight:700;min-width:52px;text-align:right}
+html[data-pc] .tb-row.mine{background:#fdeceb}
+html[data-pc] .tb-me{flex:0 0 auto;display:flex;align-items:baseline;gap:22px;border-top:2px solid #0e0e11;padding-top:8px}
+html[data-pc] .tb-me span{color:var(--muted);font-size:12px}
+html[data-pc] .tb-me strong{margin-left:6px;font-size:20px;color:#0e0e11}
+
+/* MASS 英雄卡v2：时间 / 已报名人数 / 我的武器放大 */
+html[data-pc] .pc-mass{gap:10px!important;padding:14px 18px!important;align-items:stretch!important;justify-content:flex-start!important;text-align:left}
+html[data-pc] .pc-mass>*{width:100%;box-sizing:border-box}
+html[data-pc] .pcm-date{min-width:0}
+html[data-pc] .pcm-date small{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+html[data-pc] .pcm-top{flex:0 0 auto;display:flex;justify-content:space-between;align-items:flex-start;gap:12px;min-height:0!important;height:auto!important;padding:0!important;border:0!important;background:transparent!important;box-shadow:none!important;margin:0!important}
+html[data-pc] .pcm-date small{display:block;color:#ffd9db;letter-spacing:.34em;font-size:11px;font-weight:800}
+html[data-pc] .pcm-date h2{margin:2px 0 0;color:#fff;font:900 clamp(26px,3.9vh,40px)/1 "Barlow Condensed",system-ui,sans-serif;font-style:italic;white-space:nowrap}
+html[data-pc] .pcm-right{display:flex;flex-direction:row-reverse;align-items:center;gap:12px;text-align:right;white-space:nowrap}
+html[data-pc] .pcm-tag{display:inline-block;background:#0e0e11;color:#fff;padding:4px 12px;border-radius:3px;font-weight:800;font-size:12px}
+html[data-pc] .pcm-cd{margin-top:0;display:flex;justify-content:flex-end;align-items:baseline;gap:6px}
+html[data-pc] .pcm-cd small{color:#ffd9db;font-size:11px}
+html[data-pc] .pcm-cd b{font:900 clamp(16px,2.4vh,22px)/1.1 "Barlow Condensed",system-ui,sans-serif;font-style:italic;color:#fff}
+html[data-pc] .pcm-panel{flex:1 1 0;min-height:0;background:#0e0e11;border-radius:3px;padding:8px 16px;display:flex;flex-direction:column;gap:6px;overflow:hidden}
+html[data-pc] .pcm-main{flex:1 1 0;min-height:0;display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:clamp(12px,1.6vw,32px);align-items:center}
+html[data-pc] .pcm-time small,html[data-pc] .pcm-count small,html[data-pc] .pcm-mine small{display:block;font-size:12px;color:#ffb3b8;font-weight:700}
+html[data-pc] .pcm-time b{display:block;color:#fff;font:900 clamp(44px,7.4vh,96px)/.95 "Barlow Condensed",system-ui,sans-serif;font-style:italic}
+html[data-pc] .pcm-count{text-align:right;padding-left:clamp(12px,1.6vw,32px);border-left:2px solid #2e2e35}
+html[data-pc] .pcm-count b{display:block;white-space:nowrap;color:#fff;font:900 clamp(36px,6.4vh,84px)/.95 "Barlow Condensed",system-ui,sans-serif;font-style:italic}
+html[data-pc] .pcm-count b u{text-decoration:none;font-size:.46em;color:#8d8d96;margin-left:4px}
+html[data-pc] .pcm-count small{color:#fff;font-size:13px;font-weight:800;letter-spacing:.08em;margin:0 0 4px}
+html[data-pc] .pcm-mine .w{display:flex;align-items:center;gap:10px;min-width:0}
+html[data-pc] .pcm-mine img{flex:0 0 auto;width:clamp(36px,6vh,58px);height:clamp(36px,6vh,58px);object-fit:contain}
+html[data-pc] .pcm-mine b{color:#fff;font-size:clamp(16px,2.6vh,24px);line-height:1.15;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+html[data-pc] .pcm-mine b.none{color:#6f6f77}
+html[data-pc] .pcm-mine small{color:#ff4d55}
+html[data-pc] .pcm-teams{flex:0 0 auto;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px 14px}
+html[data-pc] .pcm-teams div{min-width:0}
+html[data-pc] .pcm-teams span{display:flex;justify-content:space-between;color:#c4c4cc;font-size:11px}
+html[data-pc] .pcm-teams i{font-style:normal}
+html[data-pc] .pcm-bar{display:block;height:5px;background:#2a2a30}
+html[data-pc] .pcm-bar u{display:block;height:5px;background:#ff4d55;text-decoration:none}
+html[data-pc] .pcm-slots{flex:1 1 0;min-height:0;display:grid;grid-template-columns:1fr 1fr;gap:10px}
+html[data-pc] .pcm-slot{min-width:0;min-height:0;display:flex;flex-direction:column;justify-content:space-between;gap:2px;padding:8px 14px;border-radius:3px;background:#0e0e11;color:#fff;overflow:hidden}
+html[data-pc] .pcm-slot.is-open{background:#fff;color:#0e0e11}
+html[data-pc] .pcm-slot .hd{display:flex;justify-content:space-between;align-items:baseline;gap:8px}
+html[data-pc] .pcm-slot .hd small{font-size:12px;font-weight:800;color:#ffb3b8}
+html[data-pc] .pcm-slot.is-open .hd small{color:#c8242c}
+html[data-pc] .pcm-slot .st{font-size:12px;font-weight:800;color:#ff4d55}
+html[data-pc] .pcm-slot.is-open .st{color:#75757b}
+html[data-pc] .pcm-slot .t{font:900 clamp(40px,7.2vh,84px)/.95 "Barlow Condensed",system-ui,sans-serif;font-style:italic}
+html[data-pc] .pcm-slot .ft{display:flex;justify-content:space-between;align-items:center;gap:8px}
+html[data-pc] .pcm-slot .n{font-size:12px;opacity:.85}
+html[data-pc] .pcm-slot .n strong{font:900 clamp(22px,3.4vh,32px)/1 "Barlow Condensed",system-ui,sans-serif;font-style:italic;margin-right:2px}
+html[data-pc] .pcm-slot .w{display:flex;align-items:center;gap:6px;font-weight:800;font-size:clamp(13px,2vh,17px);min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+html[data-pc] .pcm-slot .w img{width:clamp(24px,3.6vh,34px);height:clamp(24px,3.6vh,34px);object-fit:contain}
+
+/* MASS 英雄卡：矮屏(<=800px 高)收紧——去掉队伍进度条和小标签，两场版改成左时间右信息 */
+@media (max-height:800px){
+html[data-pc] .pcm-teams{display:none}
+html[data-pc] .pcm-time small{display:none}
+html[data-pc] .pcm-count{display:flex;align-items:baseline;justify-content:flex-end;gap:8px}
+html[data-pc] .pcm-count small{order:2;margin:0}
+html[data-pc] .pcm-count b{order:1;font-size:clamp(30px,5vh,44px)}
+html[data-pc] .pcm-mine{display:flex;flex-direction:column;gap:2px}
+html[data-pc] .pcm-mine img{width:30px;height:30px}
+html[data-pc] .pcm-mine small{font-size:11px;line-height:1.1}
+html[data-pc] .pcm-panel{padding:4px 14px}
+html[data-pc] .pc-mass{gap:6px!important;padding:10px 14px!important}
+html[data-pc] .pc-mass .mx-cta{padding:5px}
+html[data-pc] .pcm-slot{display:grid;grid-template-columns:auto 1fr;grid-template-rows:auto auto;align-items:center;column-gap:10px;padding:4px 12px}
+html[data-pc] .pcm-slot .t{grid-row:1/3;grid-column:1}
+html[data-pc] .pcm-slot .hd{grid-column:2;grid-row:1}
+html[data-pc] .pcm-slot .ft{grid-column:2;grid-row:2;flex-direction:column;align-items:flex-start;gap:0}
+}
+/* 账目页（方案B）：顶部四个大数字 + 下面三栏（排行榜 / 公会成员 / 个人明细在最右） */
+html[data-pc] body:has(#view .acct-top){background:#f4f1ec}
+html[data-pc] body:has(#view .acct-top)>header{background:#f4f1ec!important;border-bottom:2px solid #0e0e11!important}
+html[data-pc] body:has(#view .acct-top)>header .header-tools select,html[data-pc] body:has(#view .acct-top)>header .header-tools button{background:#fff;color:#0e0e11;border:2px solid #0e0e11;border-radius:4px;font-weight:700}
+html[data-pc] body:has(#view .acct-top)>.demo-banner{background:#0e0e11;color:#8a8a92}
+html[data-pc] body:has(#view .acct-top)>.site-sync-status{color:#55555b!important}
+html[data-pc] #view:has(.acct-top){max-width:none;height:calc(100vh - 80px);min-height:640px;padding:12px 20px 18px;overflow:hidden;grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:auto auto auto minmax(0,1fr) auto;gap:12px}
+html[data-pc] #view:has(.acct-top)>*{min-height:0}
+html[data-pc] #view:has(.acct-top)>.page-head{grid-column:1/3;grid-row:1;align-self:center}
+html[data-pc] #view:has(.acct-top)>.page-head h1{color:#0e0e11}
+html[data-pc] #view:has(.acct-top)>.seg-switch{grid-column:3;grid-row:1;margin:0;align-self:center}
+html[data-pc] #view:has(.acct-top)>.acct-top{display:contents}
+html[data-pc] #view:has(.acct-top)>.acct-note{grid-column:1/-1;grid-row:5;margin:0;color:#55555b}
+/* 顶部：四个大数字 */
+html[data-pc] #view:has(.acct-top) .acct-balance{grid-column:1/-1;grid-row:2;display:grid!important;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:12px;padding:0!important;background:transparent!important;border:0!important;box-shadow:none!important}
+html[data-pc] #view:has(.acct-top) .acct-bt{display:block;padding:12px 18px;background:#c8242c;color:#fff;border:2px solid #0e0e11;box-shadow:4px 4px 0 #0e0e11;border-radius:4px}
+html[data-pc] #view:has(.acct-top) .acct-bt>small{display:block;color:#ffd9db;font-size:12px;margin:0}
+html[data-pc] #view:has(.acct-top) .acct-bt .acct-big{display:block;font:900 clamp(34px,5.4vh,56px)/1 "Barlow Condensed",system-ui,sans-serif;font-style:italic;color:#fff!important;margin:2px 0 0}
+html[data-pc] #view:has(.acct-top) .acct-bt .acct-tags{margin:4px 0 0}
+html[data-pc] #view:has(.acct-top) .acct-stats{display:contents!important}
+html[data-pc] #view:has(.acct-top) .acct-stats>div{display:flex;flex-direction:column;justify-content:center;gap:2px;padding:12px 18px;background:#0e0e11;color:#fff;border:2px solid #0e0e11;box-shadow:4px 4px 0 #0e0e11;border-radius:4px;margin:0!important}
+html[data-pc] #view:has(.acct-top) .acct-stats dt{font-size:12px;color:#9a9aa3;margin:0}
+html[data-pc] #view:has(.acct-top) .acct-stats dd{margin:0;font:900 clamp(26px,4.2vh,44px)/1 "Barlow Condensed",system-ui,sans-serif;font-style:italic}
+html[data-pc] #view:has(.acct-top) .acct-stats dd.positive{color:#52d08c}
+html[data-pc] #view:has(.acct-top) .acct-stats dd.negative{color:#ff4d55}
+html[data-pc] #view:has(.acct-top) .acct-myrank{display:flex!important;flex-direction:column;justify-content:center;gap:2px;padding:12px 18px;background:#fff;color:#0e0e11;border:2px solid #0e0e11;box-shadow:4px 4px 0 #0e0e11;border-radius:4px}
+html[data-pc] #view:has(.acct-top) .acct-myrank small{font-size:12px;color:#75757b}
+html[data-pc] #view:has(.acct-top) .acct-myrank strong{font:900 clamp(26px,4.2vh,44px)/1 "Barlow Condensed",system-ui,sans-serif;font-style:italic;color:#c8242c}
+html[data-pc] #view:has(.acct-top) .acct-myrank strong small{font:700 12px system-ui;color:#75757b}
+/* 下面三栏 */
+html[data-pc] #view:has(.acct-top)>.acct-rank,html[data-pc] #view:has(.acct-top)>.acct-members,html[data-pc] #view:has(.acct-top) .acct-details{background:#fff;border:2px solid #0e0e11!important;box-shadow:4px 4px 0 #0e0e11!important;border-radius:4px!important}
+html[data-pc] #view:has(.acct-top)>.acct-rank{grid-column:1;grid-row:3/5;display:flex;flex-direction:column;overflow:hidden;padding:12px 14px}
+html[data-pc] #view:has(.acct-top)>.acct-members{grid-column:2;grid-row:3/5;display:flex;flex-direction:column;overflow:hidden;padding:12px 14px}
+html[data-pc] #view:has(.acct-top) .acct-details:not(.acct-monthly):not(.acct-siphon-history){grid-column:3;grid-row:3/5;display:flex;flex-direction:column;overflow:hidden;padding:12px 14px}
+html[data-pc] #view:has(.acct-top) .acct-monthly{grid-column:3;grid-row:3;padding:12px 14px;align-self:start}
+html[data-pc] #view:has(.acct-top)>.acct-siphon-history{grid-column:3;grid-row:4;display:flex;flex-direction:column;overflow:hidden;padding:12px 14px}
+html[data-pc] #view:has(.acct-top) .acct-rank ol{flex:1;min-height:0;overflow:auto;margin:0;padding:0}
+html[data-pc] #view:has(.acct-top) .acct-members>summary,html[data-pc] #view:has(.acct-top) .acct-siphon-history>summary{pointer-events:none;cursor:default;list-style:none}
+html[data-pc] #view:has(.acct-top) .acct-members>summary::-webkit-details-marker,html[data-pc] #view:has(.acct-top) .acct-siphon-history>summary::-webkit-details-marker{display:none}
+html[data-pc] #view:has(.acct-top) .acct-more>summary{display:none}
+html[data-pc] #view:has(.acct-top) .acct-member-list{flex:1;min-height:0;overflow:auto}
+html[data-pc] #view:has(.acct-top) .acct-details ul{margin:0;padding:0}
+html[data-pc] #view:has(.acct-top) .acct-details:not(.acct-monthly):not(.acct-siphon-history){overflow-y:auto!important}
+html[data-pc] #view:has(.acct-top) .acct-siphon-history>ul{flex:1;min-height:0;overflow:auto}
+html[data-pc] #view:has(.acct-top) h3{margin:0 0 6px;font-size:15px}
+
+/* 我的页（重排）：左=紧凑主武器卡 + 公会徽章（按内容高度，不留大块空白）；右=成就徽章整列 */
+html[data-pc] body:has(#view>.profile-v3){background:#f4f1ec}
+html[data-pc] body:has(#view>.profile-v3)>header{background:#f4f1ec!important;border-bottom:2px solid #0e0e11!important}
+html[data-pc] body:has(#view>.profile-v3)>header .header-tools select,html[data-pc] body:has(#view>.profile-v3)>header .header-tools button{background:#fff;color:#0e0e11;border:2px solid #0e0e11;border-radius:4px;font-weight:700}
+html[data-pc] body:has(#view>.profile-v3)>.demo-banner{background:#0e0e11;color:#8a8a92}
+html[data-pc] body:has(#view>.profile-v3)>.site-sync-status{color:#55555b!important}
+html[data-pc] #view:has(>.profile-v3){max-width:none;height:calc(100vh - 80px);min-height:640px;padding:12px 20px 18px;overflow:hidden;grid-template-columns:minmax(380px,1fr) minmax(0,1.5fr);grid-template-rows:auto auto auto minmax(0,1fr);gap:12px}
+html[data-pc] #view:has(>.profile-v3)>*{min-height:0}
+html[data-pc] #view:has(>.profile-v3)>.page-head{grid-column:1;grid-row:1;align-self:center}
+html[data-pc] #view:has(>.profile-v3)>.page-head h1{color:#0e0e11}
+html[data-pc] #view:has(>.profile-v3)>section.card{grid-column:1;grid-row:2;display:flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:12px;padding:22px 26px;min-height:clamp(120px,16vh,170px);background:#0e0e11!important;color:#fff;box-shadow:4px 4px 0 #c8242c!important}
+html[data-pc] #view:has(>.profile-v3)>section.card h2{margin:0;color:#fff;display:flex;flex-wrap:wrap;align-items:center;gap:6px 16px;font:900 clamp(40px,6.6vh,68px)/1.05 "Barlow Condensed",system-ui,sans-serif;font-style:italic;letter-spacing:.01em}
+html[data-pc] #view:has(>.profile-v3)>section.card h2 .box-tag{margin:0;padding:8px 18px 8px 14px;gap:10px;font-style:normal;box-shadow:0 2px 0 #7a5410}
+html[data-pc] #view:has(>.profile-v3)>section.card h2 .box-tag svg{width:32px;height:32px}
+html[data-pc] #view:has(>.profile-v3)>section.card h2 .box-tag em{font-size:18px}
+html[data-pc] #view:has(>.profile-v3)>section.card h2 .box-tag b{font-size:38px}
+html[data-pc] #view:has(>.profile-v3)>section.card p,html[data-pc] #view:has(>.profile-v3)>section.card small{color:#c9c9d0}
+html[data-pc] #view:has(>.profile-v3)>section.card .box-tag,html[data-pc] #view:has(>.profile-v3)>section.card .box-tag *{color:#3b2400!important}
+html[data-pc] #view:has(>.profile-v3)>#logout,html[data-pc] #view:has(>.profile-v3)>#resetDemo{display:none!important}
+/* 粗黑边卡片 */
+html[data-pc] #view:has(>.profile-v3)>section.card,html[data-pc] #view:has(>.profile-v3)>.profile-v3,html[data-pc] #view:has(>.profile-v3)>.profile-accordion{background:#fff;border:2px solid #0e0e11!important;box-shadow:4px 4px 0 #0e0e11!important;border-radius:4px!important}
+/* 左上：紧凑主武器卡（图标在左，信息在右） */
+html[data-pc] #view:has(>.profile-v3)>.profile-v3{grid-column:1;grid-row:3;display:grid;grid-template-columns:132px minmax(0,1fr);overflow:hidden;height:auto;width:auto!important;max-width:none!important}
+html[data-pc] #view:has(>.profile-v3) .weapon-profile-head{display:none}
+html[data-pc] #view:has(>.profile-v3) .profile-v3-stage{grid-column:1;height:auto!important;min-height:0;align-self:stretch;display:grid;place-items:center;padding:10px}
+html[data-pc] #view:has(>.profile-v3) .profile-v3-stage>img{width:100%!important;height:auto!important;max-width:112px;aspect-ratio:1;object-fit:contain}
+html[data-pc] #view:has(>.profile-v3) .profile-v3-watermark,html[data-pc] #view:has(>.profile-v3) .profile-frame-corner{display:none}
+html[data-pc] #view:has(>.profile-v3) .weapon-profile-body{grid-column:2;padding:10px 14px 12px}
+html[data-pc] #view:has(>.profile-v3) .profile-player{display:none}
+html[data-pc] #view:has(>.profile-v3) .profile-v3-levels>span{min-height:44px!important}
+html[data-pc] #view:has(>.profile-v3) .profile-disclaimer{display:none}
+/* 两个折叠块展开成卡片 */
+html[data-pc] #view:has(>.profile-v3)>.profile-accordion{display:flex;flex-direction:column;overflow:hidden;padding:0}
+html[data-pc] .profile-accordion>summary{flex:0 0 auto;pointer-events:none;cursor:default;list-style:none;padding:12px 16px}
+html[data-pc] .profile-accordion>summary::-webkit-details-marker{display:none}
+html[data-pc] .profile-accordion>summary .profile-accordion-end i{display:none}
+html[data-pc] .profile-accordion-body{flex:1 1 auto;min-height:0;overflow:auto;padding:2px 16px 14px}
+/* 左下：公会徽章（卡片高度跟内容走，放不下时卡内滚动） */
+html[data-pc] #view:has(>.profile-v3)>.profile-accordion:nth-of-type(2){grid-column:1;grid-row:4;align-self:start;max-height:100%}
+html[data-pc] .honor-grid{display:grid!important;grid-template-columns:repeat(auto-fill,minmax(96px,1fr))!important;gap:12px 6px!important;margin:0}
+html[data-pc] .honor-card{background:transparent!important;border:0!important;box-shadow:none!important;padding:4px 2px!important}
+html[data-pc] .honor-card .honor-circle{width:clamp(52px,7.6vh,72px)!important;height:clamp(52px,7.6vh,72px)!important}
+/* 右：成就徽章整列（成就等级 + 武器成就两列） */
+html[data-pc] #view:has(>.profile-v3)>.profile-accordion:nth-of-type(1){grid-column:2;grid-row:1/5;align-self:start;max-height:100%}
+html[data-pc] .profile-accordion-body .tier-overview{padding:10px 12px!important;margin-bottom:10px!important}
+html[data-pc] .profile-accordion-body .tier-overview .hint{margin:4px 0 0;font-size:11px}
+html[data-pc] .profile-accordion-body .tier-overview .badge-style-link{font-size:12px}
+html[data-pc] .real-achievement-grid{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:10px!important;margin:0!important}
+html[data-pc] .real-achievement{padding:10px 12px!important;gap:6px}
+html[data-pc] .real-achievement .achievement-item-top{margin:0!important}
+html[data-pc] .real-achievement .achievement-item-top>img{width:44px!important;height:44px!important}
+html[data-pc] .real-achievement .achievement-real-stats{margin:4px 0!important}
+html[data-pc] .real-achievement .achievement-real-stats b,html[data-pc] .real-achievement .achievement-real-stats strong{font-size:18px}
+html[data-pc] .real-achievement .hint{display:none}
+html[data-pc] .real-achievement .achievement-next{margin:0!important;font-size:12px}
+html[data-pc] .real-achievement button{padding:3px 12px;min-height:0;font-size:12px}
+
+/* 战报页：一屏三栏仪表盘（方案A：左概览 / 中战斗列表 / 右武器与关注公会） */
+html[data-pc] body:has(#view .battle-duo){background:#f4f1ec}
+html[data-pc] body:has(#view .battle-duo)>header{background:#f4f1ec!important;border-bottom:2px solid #0e0e11!important}
+html[data-pc] body:has(#view .battle-duo)>header .header-tools select,html[data-pc] body:has(#view .battle-duo)>header .header-tools button{background:#fff;color:#0e0e11;border:2px solid #0e0e11;border-radius:4px;font-weight:700}
+html[data-pc] body:has(#view .battle-duo)>.demo-banner{background:#0e0e11;color:#8a8a92}
+html[data-pc] body:has(#view .battle-duo)>.site-sync-status{color:#55555b!important}
+html[data-pc] #view:has(.battle-duo){max-width:none;height:calc(100vh - 80px);min-height:640px;padding:12px 20px 18px;overflow:hidden;grid-template-columns:minmax(300px,1fr) minmax(0,1.55fr) minmax(300px,1fr);grid-template-rows:auto auto auto auto minmax(0,1fr);gap:10px}
+html[data-pc] #view:has(.battle-duo)>*{min-height:0}
+html[data-pc] #view:has(.battle-duo)>.page-head{grid-column:1;grid-row:1;align-self:center}
+html[data-pc] #view:has(.battle-duo)>.page-head h1{color:#0e0e11}
+html[data-pc] #view:has(.battle-duo)>.page-head p{color:#55555b}
+html[data-pc] #view:has(.battle-duo)>.battle-controls{grid-column:2/4;grid-row:1}
+html[data-pc] #view:has(.battle-duo)>.battle-freshness{grid-column:1/-1;grid-row:2;margin:-6px 0 0;color:#55555b}
+html[data-pc] #view:has(.battle-duo)>.battle-duo{display:contents}
+html[data-pc] #view:has(.battle-duo) .personal-war-summary{grid-column:1;grid-row:3}
+html[data-pc] #view:has(.battle-duo) .guild-war-summary{grid-column:1;grid-row:4}
+html[data-pc] #view:has(.battle-duo)>.battle-groups{grid-column:1;grid-row:5;overflow:auto}
+html[data-pc] #view:has(.battle-duo)>:nth-child(6){grid-column:3;grid-row:3/5;overflow:auto}
+html[data-pc] #view:has(.battle-duo)>.wt{grid-column:3;grid-row:5;overflow:auto}
+html[data-pc] #view:has(.battle-duo)>:nth-child(8){grid-column:2;grid-row:3/6;display:flex;flex-direction:column;overflow:hidden}
+html[data-pc] #view:has(.battle-duo)>:nth-child(8) #realBattleRows{flex:1 1 0;min-height:0;overflow-y:auto}
+/* 海报粗线卡片 */
+html[data-pc] #view:has(.battle-duo) .personal-war-summary,
+html[data-pc] #view:has(.battle-duo) .guild-war-summary,
+html[data-pc] #view:has(.battle-duo)>.battle-groups,
+html[data-pc] #view:has(.battle-duo)>.battle-controls,
+html[data-pc] #view:has(.battle-duo)>:nth-child(6),
+html[data-pc] #view:has(.battle-duo)>.wt,
+html[data-pc] #view:has(.battle-duo)>:nth-child(8){background:#fff;border:2px solid #0e0e11!important;box-shadow:4px 4px 0 #0e0e11!important;border-radius:4px!important}
+
+/* MASS 报名页：一屏放下所有队伍（方案A 四列并排，不滚动） */
+html[data-pc] #view:has(.pc-teams){--prow:clamp(24px,calc((100vh - 292px)/20),42px);display:flex!important;flex-direction:column;gap:8px;max-width:none;height:auto;min-height:calc(100vh - 80px);padding:10px 12px 12px}
+html[data-pc] #view:has(.pc-teams)>*{margin:0!important;max-width:none!important}
+/* 顶部信息横幅 */
+html[data-pc] #view:has(.pc-teams) .pc-top>.mx-info::before,html[data-pc] #view:has(.pc-teams) .pc-top>.mx-info::after{display:none!important}
+html[data-pc] #view:has(.pc-teams) .pc-top>.mx-info{display:flex!important;flex-direction:row!important;align-items:center;gap:18px;padding:6px 14px!important;min-height:0;flex:0 0 auto}
+html[data-pc] #view:has(.pc-teams) .pc-top>.mx-info .mx-head{flex:0 0 auto;gap:12px;align-items:center!important;flex-direction:row!important}
+html[data-pc] #view:has(.pc-teams) .pc-top>.mx-info .mx-date{display:flex;align-items:baseline;gap:10px}
+html[data-pc] #view:has(.pc-teams) .pc-top>.mx-info .mx-date small{display:none}
+html[data-pc] #view:has(.pc-teams) .pc-top>.mx-info .mx-date h2{font-size:clamp(34px,5vh,50px)!important;line-height:1}
+html[data-pc] #view:has(.pc-teams) .pc-top>.mx-info .mx-place{margin:0!important;flex:0 0 auto}
+html[data-pc] #view:has(.pc-teams) .pc-top>.mx-info .mx-slots{flex:0 1 auto;display:flex!important;gap:8px;margin:0!important;min-width:0}
+html[data-pc] #view:has(.pc-teams) .pc-top>.mx-info .mx-slot{flex:0 0 clamp(220px,18vw,330px);display:flex!important;flex-direction:row!important;align-items:center;gap:12px;min-height:0;padding:2px 10px}
+html[data-pc] #view:has(.pc-teams) .pc-top>.mx-info .mx-time{display:flex;align-items:baseline;gap:8px;padding:0!important;background:transparent!important}
+html[data-pc] #view:has(.pc-teams) .pc-top>.mx-info .mx-time b{font-size:clamp(32px,4.8vh,48px)!important;line-height:1}
+html[data-pc] #view:has(.pc-teams) .pc-top>.mx-info .mx-body{display:flex;align-items:center;gap:12px;padding:0!important}
+html[data-pc] #view:has(.pc-teams) .pc-top>.mx-info .mx-body p{margin:0}
+html[data-pc] #view:has(.pc-teams)>.cloud-activity-cards{flex:0 0 auto}
+/* 四列队伍 */
+html[data-pc] .pc-teams{flex:1 1 auto;min-height:0;display:grid;grid-template-columns:repeat(var(--tn,4),minmax(0,1fr));gap:8px;align-items:stretch}
+html[data-pc] .pc-team{padding:6px 8px;border-radius:4px;display:flex;flex-direction:column;min-width:0;min-height:0}
+html[data-pc] .pc-team-head{display:flex;align-items:center;gap:8px;margin:0 0 4px!important;padding:0!important;min-height:0!important;height:auto!important;border:0!important;background:transparent!important;box-shadow:none!important}
+html[data-pc] .pc-team-head b{font:900 18px/1 "Barlow Condensed",system-ui,sans-serif;font-style:italic;color:var(--r)}
+html[data-pc] .pc-team-head small{color:var(--muted);font-weight:700;font-size:11px}
+html[data-pc] .pc-team-bar{flex:1;height:3px;background:#e6e3de}
+html[data-pc] .pc-team-bar i{display:block;height:3px;background:var(--r)}
+/* 每个位置一行（紧凑） */
+html[data-pc] .pc-team .signup-sheet,html[data-pc] .pc-special .signup-sheet{display:flex;flex-direction:column;gap:0;margin:0;padding:0;flex:1 1 0;min-height:0}
+html[data-pc] .pc-team .signup-row{display:grid!important;grid-template-columns:18px minmax(0,1fr) minmax(150px,auto);align-items:center;gap:5px;height:auto;flex:1 1 0;min-height:22px!important;margin:0!important;padding:0 4px 0 0!important;border-radius:0!important;border-bottom:1px solid #eeeae5!important;box-shadow:none!important;overflow:hidden}
+html[data-pc] .pc-team .row-index{font-size:10px;text-align:center;opacity:.7}
+html[data-pc] .pc-team .signup-weapon{display:flex!important;align-items:center;gap:5px;min-width:0;padding:0!important}
+html[data-pc] .pc-team .signup-weapon>img{width:calc(var(--prow) - 6px)!important;height:calc(var(--prow) - 6px)!important;max-width:30px;max-height:30px;flex:0 0 auto;object-fit:contain}
+html[data-pc] .pc-team .signup-weapon>div{min-width:0;display:block}
+html[data-pc] .pc-team .signup-weapon b{display:block;font-size:12px;line-height:1.1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+html[data-pc] .pc-team .signup-weapon small{display:none!important}
+html[data-pc] .pc-team .signup-weapon.has-alts .weapon-strip{display:flex;gap:2px;margin:0;padding:0;min-height:0}
+html[data-pc] .pc-team .signup-weapon.has-alts .weapon-chip{width:calc(var(--prow) - 6px)!important;min-width:calc(var(--prow) - 6px)!important;height:calc(var(--prow) - 6px)!important;max-width:30px;max-height:30px;border-radius:5px}
+html[data-pc] .pc-team .signup-weapon.has-alts>div:not(.weapon-strip),html[data-pc] .pc-team .signup-weapon.has-alts .wt{display:none!important}
+html[data-pc] .pc-team .signup-person{display:flex;align-items:center;justify-content:flex-end;gap:3px;min-width:0;padding:0!important}
+html[data-pc] .pc-team .slot-id{height:calc(var(--prow) - 8px);padding:0 6px;font-size:11px;min-width:70px;max-width:110px;flex:1 1 auto;border-radius:4px}
+html[data-pc] .pc-team .slot-id .slot-name{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+html[data-pc] .pc-team .slot-id{display:flex!important;flex-direction:row!important;align-items:center;gap:4px;line-height:1;overflow:hidden}
+html[data-pc] .pc-team .slot-id em{flex:0 0 auto;width:14px!important;height:14px!important;line-height:14px!important;font-size:10px!important;margin:0!important}
+html[data-pc] .pc-team .slot-id .slot-name{flex:1;min-width:0;line-height:1.1}
+html[data-pc] .pc-team .choose-slot{height:calc(var(--prow) - 8px);min-height:0;padding:0 8px;min-width:48px;font-size:11px;line-height:1;border-radius:4px}
+/* 特殊位（Looter）：底部一条 */
+html[data-pc] .pc-special{flex:0 0 auto;display:flex;flex-direction:row;align-items:center;gap:14px;padding:4px 10px!important}
+html[data-pc] .pc-special .pc-team-head{margin:0!important}
+html[data-pc] .pc-special .signup-sheet{flex:1;flex-direction:row;gap:10px}
+html[data-pc] .pc-special .signup-row{flex:0 1 300px;border-bottom:0!important}
+
+/* MASS记录：两列卡片 */
+html[data-pc] .ms-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;align-items:start}
+
+/* 徽章详情：电脑上是居中的小窗口，不再是占满底部的大面板 */
+html[data-pc] body:has(.honor-detail) #dialog{position:fixed;inset:0;margin:auto;width:400px;max-width:calc(100vw - 48px);height:fit-content;max-height:80vh;border-radius:14px;padding:22px 24px 20px;animation:pcPop .18s ease-out}
+@keyframes pcPop{from{transform:scale(.94);opacity:0}to{transform:none;opacity:1}}
+html[data-pc] .honor-detail-art{margin:0 auto 6px;max-width:110px}
+html[data-pc] .honor-detail-art .honor-circle{width:110px;max-width:110px}
+html[data-pc] .honor-detail h2{font-size:20px;margin:4px 0 12px}
+html[data-pc] .honor-detail>p{font-size:13px;line-height:1.6;margin:0 0 6px}
+html[data-pc] .honor-detail h3{font-size:13px;margin-bottom:4px}
+html[data-pc] .honor-detail dl{margin:12px 0;padding:6px 0}
+html[data-pc] .honor-detail dl>div{margin:6px 0}
+/* 选场次/取消的浮条：电脑上收成底部居中的小条 */
+html[data-pc] .cloud-sheet{left:50%!important;right:auto!important;transform:translateX(-50%)!important;width:min(560px,calc(100vw - 140px))!important;bottom:18px!important;border:2px solid #0e0e11!important;border-radius:4px!important;box-shadow:4px 4px 0 #0e0e11!important}
+/* 顶部：信息横幅（大字）+ 独立岗位并排 */
+html[data-pc] #view:has(.pc-teams)>.pc-top{flex:0 0 auto;display:flex;gap:8px;align-items:stretch}
+html[data-pc] #view:has(.pc-teams) .pc-top>.mx-info{flex:0 1 auto;min-width:0;padding:8px 18px!important;gap:22px!important}
+html[data-pc] #view:has(.pc-teams) .pc-top>.mx-info .mx-place{font-size:clamp(15px,2.2vh,20px)!important;font-weight:800;color:#fff}
+html[data-pc] #view:has(.pc-teams) .pc-top>.mx-info .mx-tag{font-size:13px!important;padding:5px 12px!important}
+html[data-pc] #view:has(.pc-teams) .pc-top>.mx-info .mx-time i{font-size:14px!important;font-weight:800}
+html[data-pc] #view:has(.pc-teams) .pc-top>.mx-info .mx-count{font-size:14px}
+html[data-pc] #view:has(.pc-teams) .pc-top>.mx-info .mx-count b{font-size:clamp(20px,3vh,28px)}
+html[data-pc] #view:has(.pc-teams) .pc-top>.mx-info .mx-state{font-size:14px!important;font-weight:800}
+/* MASS 报名顶部横幅(场次卡)重排：日期/地点在左，场次卡等宽并排，文字不换行不竖排 */
+html[data-pc] #view:has(.pc-teams) .pc-top>.mx-info{display:grid!important;grid-template-columns:auto minmax(0,1fr);grid-template-rows:auto auto;column-gap:22px;row-gap:2px;align-items:center;padding:8px 16px!important}
+html[data-pc] #view:has(.pc-teams) .pc-top>.mx-info .mx-head{grid-column:1;grid-row:1;display:flex!important;flex-direction:row!important;align-items:center!important;gap:10px}
+html[data-pc] #view:has(.pc-teams) .pc-top>.mx-info .mx-place{grid-column:1;grid-row:2;margin:0;white-space:nowrap}
+html[data-pc] #view:has(.pc-teams) .pc-top>.mx-info .mx-slots{grid-column:2;grid-row:1/3;display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;width:100%}
+html[data-pc] #view:has(.pc-teams) .pc-top>.mx-info .mx-slots.n1{grid-template-columns:minmax(0,1fr)}
+html[data-pc] #view:has(.pc-teams) .pc-top>.mx-info .mx-slot{flex:none!important;display:flex!important;flex-direction:row!important;align-items:center;justify-content:space-between;gap:14px;padding:8px 16px!important;min-width:0}
+html[data-pc] #view:has(.pc-teams) .pc-top>.mx-info .mx-time{display:flex!important;flex-direction:column!important;align-items:flex-start!important;gap:2px!important;flex:0 0 auto}
+html[data-pc] #view:has(.pc-teams) .pc-top>.mx-info .mx-time i{font-style:normal;font-size:12px!important;letter-spacing:.08em;white-space:nowrap;line-height:1}
+html[data-pc] #view:has(.pc-teams) .pc-top>.mx-info .mx-time b{white-space:nowrap;line-height:1;letter-spacing:.01em}
+html[data-pc] #view:has(.pc-teams) .pc-top>.mx-info .mx-body{display:flex!important;flex-direction:column!important;align-items:flex-end!important;text-align:right;gap:4px!important;min-width:0;flex:1 1 auto}
+html[data-pc] #view:has(.pc-teams) .pc-top>.mx-info .mx-count{white-space:nowrap;line-height:1;font-size:14px}
+html[data-pc] #view:has(.pc-teams) .pc-top>.mx-info .mx-count b{font-size:clamp(20px,3vh,28px);line-height:1}
+html[data-pc] #view:has(.pc-teams) .pc-top>.mx-info .mx-state{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%;line-height:1.2;font-size:13px!important}
+@media (max-width:1279px){
+html[data-pc] #view:has(.pc-teams) .pc-top>.mx-info .mx-slot{padding:6px 10px!important;gap:8px}
+html[data-pc] #view:has(.pc-teams) .pc-top>.mx-info .mx-time b{font-size:clamp(24px,3.4vh,32px)!important}
+html[data-pc] #view:has(.pc-teams) .pc-top>.mx-info .mx-state{white-space:normal;font-size:12px!important;line-height:1.15}
+html[data-pc] #view:has(.pc-teams) .pc-top>.mx-info .mx-count{font-size:12px}
+}
+html[data-pc] #view:has(.pc-teams) .pc-top>.pc-special{flex:0 0 320px;display:flex;flex-direction:column;align-items:stretch;justify-content:center;gap:2px;padding:6px 10px!important;border-radius:4px}
+html[data-pc] #view:has(.pc-teams) .pc-top>.pc-special .pc-team-head{margin:0 0 2px!important}
+html[data-pc] #view:has(.pc-teams) .pc-top>.pc-special .signup-sheet{flex-direction:column;gap:0}
+html[data-pc] #view:has(.pc-teams) .pc-top>.pc-special .signup-row{flex:0 0 auto;height:var(--prow);border-bottom:0!important}
+html[data-pc] .pc-team .no-icon,html[data-pc] .pc-special .no-icon{flex:0 0 auto;width:calc(var(--prow) - 6px);height:calc(var(--prow) - 6px);max-width:30px;max-height:30px;border-radius:5px;background:#e6e3de;color:#8d8a86;display:grid;place-items:center;font-weight:800;font-size:12px}
+html[data-pc] #view:has(.pc-teams) .pc-top>.pc-special .signup-row{grid-template-columns:18px minmax(0,1fr) auto!important}
+html[data-pc] #view:has(.pc-teams) .pc-top>.pc-special .signup-weapon b{overflow:visible!important;text-overflow:clip!important;font-size:13px}
+html[data-pc] #view:has(.pc-teams) .pc-top>.pc-special .signup-person{min-width:0}
+/* 战报页内部压缩 */
+html[data-pc] #view:has(.battle-duo) .personal-war-summary,html[data-pc] #view:has(.battle-duo) .guild-war-summary{padding:10px 12px!important;align-self:start}
+html[data-pc] #view:has(.battle-duo) .battle-section-heading{margin:0 0 6px!important;padding:0!important;min-height:0!important;display:flex;align-items:baseline;gap:8px}
+html[data-pc] #view:has(.battle-duo) .battle-section-heading h2{margin:0;font-size:15px}
+html[data-pc] #view:has(.battle-duo) .battle-metrics{display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:6px!important;margin:0!important}
+html[data-pc] #view:has(.battle-duo) .battle-metric{padding:6px 8px!important;min-height:0!important;border-radius:4px}
+html[data-pc] #view:has(.battle-duo) .battle-metric span{font-size:11px;line-height:1.2}
+html[data-pc] #view:has(.battle-duo) .battle-metric strong{font-size:clamp(18px,2.6vh,26px);line-height:1.1}
+html[data-pc] #view:has(.battle-duo) .battle-unique{margin:6px 0 0!important;font-size:12px}
+html[data-pc] #view:has(.battle-duo)>.battle-groups{padding:10px 12px!important}
+html[data-pc] #view:has(.battle-duo) .battle-groups select{height:32px!important;min-height:0!important;margin:0 0 4px!important}
+html[data-pc] #view:has(.battle-duo) .battle-groups .hint{margin:0 0 6px!important;font-size:11px}
+html[data-pc] #view:has(.battle-duo) .battle-group-grid{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+html[data-pc] #view:has(.battle-duo) .battle-group-card{padding:8px 10px!important}
+html[data-pc] #view:has(.battle-duo) .battle-group-card h3{margin:0 0 2px;font-size:13px}
+html[data-pc] #view:has(.battle-duo)>:nth-child(6){padding:10px 12px!important}
+html[data-pc] #view:has(.battle-duo)>:nth-child(6) h2,html[data-pc] #view:has(.battle-duo)>.wt h2,html[data-pc] #view:has(.battle-duo)>:nth-child(8)>h2{margin:0 0 6px;font-size:15px}
+html[data-pc] #view:has(.battle-duo) .battle-weapon-row{padding:6px 8px!important;min-height:0!important}
+html[data-pc] #view:has(.battle-duo) .battle-weapon-row img{width:26px!important;height:26px!important}
+html[data-pc] #view:has(.battle-duo)>:nth-child(6) .hint{display:none}
+html[data-pc] #view:has(.battle-duo)>.wt{padding:10px 12px!important}
+html[data-pc] #view:has(.battle-duo)>:nth-child(8){padding:10px 12px!important}
+html[data-pc] #view:has(.battle-duo) #battleMergeControls{margin:0 0 6px!important}
+html[data-pc] #view:has(.battle-duo) .bd-merge-toolbar{display:flex!important;flex-wrap:wrap;align-items:center;gap:6px!important}
+html[data-pc] #view:has(.battle-duo) .bd-merge-toolbar button{height:28px!important;min-height:0!important;padding:0 10px!important;font-size:12px}
+html[data-pc] #view:has(.battle-duo) #battleMergeControls .hint{display:none}
+html[data-pc] #view:has(.battle-duo) .battle-list-toolbar{display:flex!important;gap:6px;margin:0 0 4px!important}
+html[data-pc] #view:has(.battle-duo) .battle-list-toolbar input{height:30px!important;min-height:0!important;flex:1;min-width:0}
+html[data-pc] #view:has(.battle-duo) .battle-list-toolbar select,html[data-pc] #view:has(.battle-duo) .battle-list-toolbar button{height:30px!important;min-height:0!important}
+html[data-pc] #view:has(.battle-duo) .battle-mine-check{margin:0 0 4px!important;font-size:12px}
+html[data-pc] #view:has(.battle-duo) .saved-battle summary{padding:6px 8px!important;min-height:0!important;gap:8px!important}
+html[data-pc] #view:has(.battle-duo) .saved-battle-score b{font-size:20px}
+/* 战报页列表与关注公会细调 */
+html[data-pc] #view:has(.battle-duo) .saved-battle summary{padding:4px 8px!important;align-items:center!important}
+html[data-pc] #view:has(.battle-duo) .saved-battle summary>div:not(.saved-battle-score) small{display:block;line-height:1.15;margin:0!important}
+html[data-pc] #view:has(.battle-duo) .saved-battle-score b small{display:inline!important;font-size:.6em}
+html[data-pc] #view:has(.battle-duo) .saved-battle summary a b{line-height:1.2;font-size:13px}
+html[data-pc] #view:has(.battle-duo) .battle-person-tag{margin:2px 0 0!important;padding:0 6px!important;font-size:10px;line-height:1.5}
+html[data-pc] #view:has(.battle-duo) .saved-battle-score span{font-size:11px}
+html[data-pc] #view:has(.battle-duo) .wt-guild-head{display:grid!important;grid-template-columns:minmax(0,1fr) auto;gap:8px;padding:8px 0!important}
+html[data-pc] #view:has(.battle-duo) .wt-name b{white-space:normal;overflow:visible;font-size:14px}
+html[data-pc] #view:has(.battle-duo) .wt-stat{display:flex!important;flex-direction:column;align-items:flex-end;gap:0}
+html[data-pc] #view:has(.battle-duo) .wt-kd{font-size:22px;line-height:1.1}
+html[data-pc] #view:has(.battle-duo) .wt-att{white-space:nowrap}
+/* 关注公会战报：一次显示 3 个队伍，点上面的队号滚到对应队（队号放在最左边） */
+html[data-pc] .wt-swipe{gap:10px;padding:2px 0 6px}
+html[data-pc] .wt-swipe>.wt-squad{flex:0 0 calc((100% - 20px)/3)!important;transform:none!important;opacity:1!important}
+html[data-pc] .wt-swipe::after{content:'';flex:0 0 calc((100% - 20px)*2/3 + 20px)}
+html[data-pc] .wt-swipe-hint{display:none!important}
+html[data-pc] .wt-nav{display:flex;flex-wrap:wrap;gap:6px}
+html[data-pc] .wt-nav button{padding:4px 14px!important;font-size:12px!important}
+}
+/* 电脑版 MASS 顶部 Looter 小卡(2026-12-10)：和“开组时间”卡同款深色，与顶部信息卡同高；左边“Looter 0/2”，右边两列，各队一格(队名 + 报名/已报名的人)，超过 4 个在卡内滚动 */
+html[data-pc] #view:has(.pc-teams) .pc-top>.pc-looter-card{flex:0 1 clamp(380px,27vw,520px);min-width:0;contain:size;align-self:stretch;margin:14px 0;display:flex;flex-direction:row;align-items:stretch;gap:12px;min-height:0;padding:10px 12px;border-radius:20px;background:#0b0b0d;box-shadow:0 10px 26px rgba(11,11,13,.28);color:#fff;overflow:hidden}
+html[data-pc] .pc-looter-card>header{flex:0 0 auto;display:flex;flex-direction:column;justify-content:center;gap:4px;padding:0 4px}
+html[data-pc] .pc-looter-card>header b{font-size:12px;letter-spacing:.08em;color:#ff4d57;font-weight:800}
+html[data-pc] .pc-looter-card>header small{font-size:clamp(18px,2.6vh,24px);font-weight:800;color:#fff;white-space:nowrap}
+html[data-pc] .pc-looter-list{flex:1 1 auto;min-width:0;min-height:0;overflow-y:auto;display:grid;grid-template-columns:repeat(auto-fill,minmax(168px,1fr));grid-auto-rows:minmax(34px,auto);align-content:center;gap:6px;scrollbar-width:thin;scrollbar-color:#3a3a42 transparent}
+html[data-pc] .pc-looter-item{display:flex;align-items:center;gap:6px;min-width:0;padding:3px 4px 3px 10px;border:1px solid #2b2b31;border-radius:12px;background:#17171b}
+html[data-pc] .pc-looter-team{flex:0 0 auto;max-width:8em;font-size:13px;font-weight:800;color:#fff;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+html[data-pc] .pc-looter-item .signup-row{flex:1 0 auto;min-width:0;min-height:0!important;margin:0!important;display:flex!important;align-items:center;justify-content:flex-end;gap:6px;height:auto!important;padding:0!important;border:0!important;background:transparent!important;box-shadow:none!important}
+html[data-pc] .pc-looter-item .signup-row::before,html[data-pc] .pc-looter-item .signup-row::after{display:none!important}
+html[data-pc] .pc-looter-item .row-index,html[data-pc] .pc-looter-item .signup-weapon small,html[data-pc] .pc-looter-item .signup-weapon b{display:none!important}
+html[data-pc] .pc-looter-item .signup-weapon{flex:0 0 auto;display:flex;align-items:center}
+html[data-pc] .pc-looter-item .signup-weapon img{width:22px;height:22px}
+html[data-pc] .pc-looter-item .signup-person{flex:0 1 auto;display:flex;align-items:center;justify-content:flex-end;gap:4px;min-width:0;max-width:9em}
+html[data-pc] .pc-looter-item .choose-slot{height:26px!important;min-height:0!important;line-height:1!important;background:transparent!important;color:#ff6b73!important;border-color:#dc2f36!important;padding:0 10px!important;font-size:12px!important}
+html[data-pc] .pc-looter-item .choose-slot:hover{background:#dc2f36!important;color:#fff!important}
+html[data-pc] .pc-looter-item .slot-id{max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+/* 奖励类别按钮(2026-12-10)：英文名(Golden Vortex 等)较长，字号收到 13px 一行放下；窄屏仍换行时所有行等高，不出现一格高一格矮 */
+.aw-kinds{grid-auto-rows:1fr}
+.aw-kinds .aw-kind{justify-content:center}
+.aw-kinds .aw-kind b{font-size:13px;line-height:1.25;text-align:center}
+
+
+/* 手机报名页：左边 1/2/3 队，右边单列炸弹队。并排时按钮一律竖排（队名/人数/进度），选中只换深底，不再放大 */
+.team-split{display:flex;gap:6px;align-items:flex-end}
+.team-split .team-switch.many-teams{margin:0;gap:4px;padding:4px}
+.team-split>.team-switch{flex:1 1 auto;min-width:0}
+.team-split .team-switch.many-teams>button,.team-split .team-switch.many-teams>button[aria-pressed=true]{flex:1 1 0;min-width:0;grid-template-columns:minmax(0,1fr);grid-template-areas:"l" "c" "p";column-gap:0;row-gap:3px;padding:8px 7px 9px}
+.team-split .team-switch.many-teams>button[aria-pressed=true] .team-letter{font-size:13px;align-self:auto}
+.team-split .team-switch.many-teams>button>b,.team-split .team-switch.many-teams>button[aria-pressed=true]>b{justify-self:start;font-size:20px;transform-origin:left center}
+.team-split .team-switch.many-teams>button[aria-pressed=true]>b>small{font-size:11px;margin-left:0}
+.team-split .team-switch.many-teams>button[aria-pressed=true] .team-prog{height:4px}
+.team-bombs{flex:0 1 auto;max-width:46%;min-width:0;display:flex;flex-direction:column;gap:3px}
+.team-bombs>small{font:800 11px/1 "Segoe UI","Microsoft YaHei",sans-serif;color:#8a6500;padding-left:4px}
+.team-bombs>.team-switch{overflow-x:auto;scrollbar-width:none}
+.team-bombs>.team-switch::-webkit-scrollbar{display:none}
+.team-bombs>.team-switch.many-teams>button,.team-bombs>.team-switch.many-teams>button[aria-pressed=true]{flex:0 0 auto;width:66px}
+.team-bombs .team-letter{max-width:100%;overflow:hidden;text-overflow:ellipsis}
+
+/* 手机：炸弹队超过 20 人时的小队状态栏（和主团 1/2/3 队同样式） */
+.team-switch.many-teams.bomb-parts{margin:8px 0}
+
+/* 电脑 MASS：切换小队不占用报名行，主团、炸弹队的第一排对齐。 */
+html[data-pc] .pc-teams:has(.pc-bomb) .pc-team-head{flex:0 0 26px;min-width:0}
+html[data-pc] .pc-teams .pc-bomb{container-type:inline-size;padding:5px 7px}
+html[data-pc] .pc-bomb .pc-team-head{gap:5px}
+html[data-pc] .pc-bomb .pc-team-head>b{flex:0 1 auto;min-width:0;white-space:nowrap;text-overflow:ellipsis;overflow:hidden}
+html[data-pc] .pc-bomb-parts{display:flex;flex:0 0 auto;align-items:center;gap:4px;margin-left:auto;max-width:76%;overflow-x:auto;scrollbar-width:none}
+html[data-pc] .pc-bomb-parts::-webkit-scrollbar{display:none}
+html[data-pc] .pc-bomb-parts button{flex:none;display:inline-flex;align-items:center;justify-content:center;gap:5px;min-width:0;height:26px;min-height:0;margin:0;padding:0 9px;border:1px solid #dfca94;border-radius:6px;background:#fffaf0;color:#6b4e12;font:800 12px/1 system-ui,sans-serif;white-space:nowrap;cursor:pointer;box-shadow:none}
+html[data-pc] .pc-bomb-parts button small{font:700 11px/1 system-ui,sans-serif;font-variant-numeric:tabular-nums;color:inherit;opacity:.85}
+html[data-pc] .pc-bomb-parts button:hover{border-color:#976f19}
+html[data-pc] .pc-bomb-parts button[aria-pressed="true"]{background:#171719;color:white;border-color:#171719}
+html[data-pc] .pc-bomb-parts button:focus-visible{outline:2px solid #d69b20;outline-offset:-3px}
+/* 桌面已用网格分栏，去掉手机端百分比上限，避免列内再缩小一次。 */
+html[data-pc] .pc-bomb .signup-weapon{max-width:none}
+html[data-pc] .pc-bomb .signup-person{max-width:none;margin-left:0}
+html[data-pc] .pc-bomb .signup-row{grid-template-columns:18px minmax(0,1fr) minmax(0,56%)}
+html[data-pc] .pc-bomb .signup-row:not(:has(.slot-id)){grid-template-columns:18px minmax(0,1fr) auto}
+html[data-pc] .pc-bomb .slot-id{min-width:0;flex-basis:0}
+html[data-pc] .pc-bomb .signup-person .choose-slot{white-space:nowrap;flex-shrink:0}
+@container (max-width:335px){
+ .pc-bomb-prefix{display:none}
+ html[data-pc] .pc-bomb-parts button{padding-inline:5px;gap:3px}
+}
+@container (max-width:275px){
+ html[data-pc] .pc-bomb .pc-team-head>b{font-size:15px}
+ html[data-pc] .pc-bomb .signup-row{gap:3px}
+ html[data-pc] .pc-bomb .slot-id{padding-inline:3px}
+ html[data-pc] .pc-bomb .cloud-captain{display:none}
+}
+
+html[data-pc] .pc-team .signup-person{max-width:none}
+html[data-pc] .pc-team .slot-id{flex:0 1 auto;max-width:190px}
+html[data-pc] .pc-bomb .slot-id{flex:1 1 0;max-width:110px}
+html[data-pc] #view:has(.pc-teams) .pc-top>.mx-info .mx-slot.s2 .mx-time b{color:#ff3b45!important}
