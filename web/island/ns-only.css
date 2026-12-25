@@ -1,0 +1,142 @@
+/* 从 cloud-member.css 自动抽出的铭牌样式，仅供原型预览 */
+@font-face{font-family:JGFredoka;src:url(../cards/fredoka.ttf) format("truetype");font-weight:300 700;font-display:swap}
+@font-face{font-family:JGSign;src:url(../cards/sign.ttf) format("truetype");font-display:swap}
+@keyframes nsHolo{to{background-position:-200% 0}}
+@keyframes nsSlide{to{background-position:-200% 0}}
+@keyframes nsSpin{to{--nsang:360deg}}
+@keyframes nsGlitch{0%,88%,100%{transform:none}89%{transform:translateX(1px);text-shadow:-3px 0 #ff004c,2px 0 #00e5ff}91%{transform:translateX(-1px) skewX(-8deg);text-shadow:2px 0 #ff004c,-3px 0 #00e5ff}93%{transform:translateX(1px)}}
+@keyframes nsBob{0%,100%{translate:0 0}50%{translate:0 -1px}}
+@keyframes zzSweep{0%,35%{background-position:140% 0}75%,100%{background-position:-40% 0}}
+@keyframes zzShine{0%,55%{background-position:160% 0}85%,100%{background-position:-60% 0}}
+@keyframes zAGlow{0%,100%{filter:drop-shadow(0 0 .2em rgba(242,193,78,.45)) drop-shadow(0 .12em .2em rgba(30,0,50,.55))}50%{filter:drop-shadow(0 0 .45em rgba(255,214,110,.85)) drop-shadow(0 .12em .2em rgba(30,0,50,.55))}}
+@keyframes zAFrame{0%,100%{background-position:0 50%}50%{background-position:100% 50%}}
+@keyframes nsD20Sweep{0%,35%{background-position:140% 0}75%,100%{background-position:-40% 0}}
+@keyframes nsD20Line{0%{transform:scaleX(0);opacity:1}35%{transform:scaleX(1);opacity:1}85%{transform:scaleX(1);opacity:1}100%{transform:scaleX(1);opacity:0}}
+@keyframes nsD20Edge{0%,100%{background-position:0 0,0% 50%}50%{background-position:0 0,100% 50%}}
+@keyframes nsD20Badge{0%,40%{background-position:160% 0,0 0,0 0}80%,100%{background-position:-60% 0,0 0,0 0}}
+.slot-id{display:inline-flex;align-items:center;gap:5px;padding:3px 9px;border-radius:999px;background:color-mix(in srgb,var(--sc) 18%,#fff);border:1px solid var(--sc);color:#18181b;font-size:12px;font-weight:650;max-width:100%;overflow-wrap:anywhere}
+.slot-id em{font-style:normal;display:grid;place-items:center;width:15px;height:15px;border-radius:50%;background:var(--sc);color:#fff;font-size:10px;font-weight:700}
+.slot-id small{font-size:9px;background:#18181b;color:#fff;border-radius:4px;padding:0 4px}
+.slot-id.my-id{box-shadow:0 0 0 2px #18181b33;cursor:pointer}
+.cloud-person .slot-id{flex:0 1 auto;min-width:0;gap:3px;padding:3px 6px;font-size:11px;white-space:nowrap;overflow-wrap:normal;overflow:hidden}
+.cloud-person .slot-id em{width:13px;height:13px;flex-shrink:0;font-size:9px}
+.cloud-person .slot-name{min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.cp-styles .slot-id{--sc:#9b928a;font-size:13px;max-width:180px}
+/* 名字样式：报名位是浅底胶囊，紫和红镭射用文字渐变，限量款整颗换成黑底红边并带编号 */
+.slot-name.ns-E,.slot-name.ns-X,.slot-name.ns-L{-webkit-background-clip:text;background-clip:text;color:transparent;font-weight:800}
+.slot-name.ns-E{background-image:linear-gradient(100deg,#6d28d9,#a21caf 50%,#2563eb)}
+.slot-name.ns-X{background-image:linear-gradient(100deg,#c1121f,#ff4a6e 25%,#7a0010 50%,#ff2d55 75%,#c1121f);background-size:200% 100%;animation:nsHolo 3.2s linear infinite}
+.slot-name.ns-L{background-image:linear-gradient(100deg,#ff4a52,#fff 22%,#ff9aa0 42%,#c9d2ff 62%,#ff4a52);background-size:200% 100%;animation:nsHolo 2.6s linear infinite}
+.slot-id:has(.ns-L){background:#140d0f;border-color:#ff4a52;color:#f6f2ec;box-shadow:0 0 0 1px rgba(255,74,82,.35),0 0 10px rgba(255,74,82,.35)}
+.slot-id:has(.ns-X){border-color:#e11d48}
+.slot-id:has(.ns-E){border-color:#8b5cf6}
+.ns-badge{flex:none;font:700 9px/1.5 system-ui,sans-serif;font-style:normal;padding:0 4px;border-radius:4px;background:#ff4a52;color:#fff}
+/* 故障 */
+.slot-id:has(.ns-glitch){background:#111!important;border-color:#e5e5e5!important;color:#fff}
+.slot-id:has(.ns-glitch) em{background:#e5e5e5!important;color:#111!important}
+.slot-name.ns-glitch{color:#fff!important;font-weight:800;text-shadow:-1px 0 #ff004c,1px 0 #00e5ff;animation:nsGlitch 3s steps(1) infinite}
+/* 炎魂 */
+.slot-id:has(.ns-blaze){position:relative;isolation:isolate;background:#050505!important;border:1.5px solid #ff2a2a!important;color:#fff;box-shadow:0 0 0 1px rgba(255,42,42,.25),0 0 6px rgba(255,30,30,.7),inset 0 0 5px rgba(255,30,30,.4)!important}
+.slot-id:has(.ns-blaze) em{background:#e10600!important;color:#fff!important;box-shadow:0 0 6px rgba(255,30,30,.8)}
+.slot-name.ns-blaze{font-family:JGKaushan,"Segoe Script",cursive!important;font-weight:400!important;font-size:1.08em;line-height:1.25;padding:0 .3em 0 .08em;color:#fff!important;text-shadow:.5px .5px 0 #8a0000,0 0 3px rgba(255,40,40,.9),0 0 7px rgba(255,0,0,.45)}
+/* 泡泡 */
+.slot-id:has(.ns-bubble){position:relative;overflow:visible!important;border:1.5px solid transparent!important;background:linear-gradient(#0d0d10,#0d0d10) padding-box,linear-gradient(90deg,#ffe27a,#ff9ec7,#c5a8ff,#7fd6ff,#9ff0c8) border-box!important;color:#fff}
+.slot-id:has(.ns-bubble) em{background:radial-gradient(circle at 32% 28%,#fff 0 14%,transparent 16%),linear-gradient(160deg,#fff3a6,#ffc84a)!important;color:#5a3d00!important;font-weight:800}
+.slot-name.ns-bubble{display:inline-flex!important;white-space:nowrap;overflow:hidden;padding:2px 2px 2px 1px}
+.slot-name.ns-bubble i.bl{position:relative;font-style:normal;display:inline-block;font-family:JGFredoka,system-ui,sans-serif;font-weight:700;font-size:1.18em;line-height:1;margin:0 -.2px;color:#fff;-webkit-text-stroke:2.2px #fff;animation:nsBob 2.4s ease-in-out infinite}
+.slot-name.ns-bubble i.bl::after{content:attr(data-c);position:absolute;left:0;top:0;-webkit-text-stroke:0;color:transparent;background-image:radial-gradient(circle at 30% 24%,rgba(255,255,255,.95) 0 9%,transparent 11%),linear-gradient(170deg,var(--ba),var(--bb));-webkit-background-clip:text;background-clip:text}
+.slot-name.ns-bubble i.bl:nth-child(odd){transform:rotate(-4deg)}
+.slot-name.ns-bubble i.bl:nth-child(even){transform:rotate(3deg) translateY(.5px)}
+/* 捐赠档 */
+.slot-name.ns-d1,.slot-name.ns-d5,.slot-name.ns-d10{-webkit-background-clip:text;background-clip:text;color:transparent!important;font-weight:800;background-size:200% 100%}
+.slot-id:has(.ns-d1){background:linear-gradient(135deg,#f7f9fb,#d8dee6 45%,#f7f9fb 55%,#cfd6df)!important;border-color:#8f9aab!important}
+.slot-id:has(.ns-d1) em{background:#5b6676!important}
+.slot-name.ns-d1{background-image:linear-gradient(100deg,#283445,#5b6b80 30%,#9fb0c4 45%,#5b6b80 60%,#283445);animation:nsSlide 4.4s linear infinite}
+.slot-id:has(.ns-d5){background:linear-gradient(180deg,#2b1e06,#120c02)!important;border-color:#e7b54d!important;box-shadow:0 0 0 1px rgba(231,181,77,.25),0 0 9px rgba(231,181,77,.4)!important}
+.slot-id:has(.ns-d5) em{background:linear-gradient(135deg,#ffe9a3,#b8841f)!important;color:#2a1d05!important}
+.slot-name.ns-d5{background-image:linear-gradient(100deg,#b8841f,#fff3c4 22%,#e9b949 40%,#fff 50%,#e9b949 60%,#b8841f);animation:nsSlide 2.8s linear infinite}
+.slot-id:has(.ns-d10){position:relative;border:1.5px solid transparent!important;background:linear-gradient(#0b0806,#0b0806) padding-box,conic-gradient(from var(--nsang),#ff2d55,#ffd36b,#fff8e1,#ffd36b,#ff2d55,#7a0010,#ff2d55) border-box!important;animation:nsSpin 3s linear infinite;box-shadow:0 0 10px rgba(255,180,80,.45),0 0 18px rgba(255,45,85,.25)!important}
+.slot-id:has(.ns-d10) em{background:linear-gradient(135deg,#ffd36b,#ff2d55)!important;color:#140400!important}
+.slot-name.ns-d10{background-image:linear-gradient(100deg,#ff2d55,#ffd36b 18%,#fff 30%,#ffd36b 42%,#ff6a3d 58%,#fff 70%,#ffd36b 82%,#ff2d55);animation:nsSlide 2.2s linear infinite}
+/* 至尊名牌定稿 A · 御玺 Art Deco（B 黑曜标签留在 _blindbox_design/至尊名牌三版.html 备用） */
+/* ========== 三版共用：签名金字 ========== */
+.slot-name.ns-d10{font-family:JGSign,cursive!important;font-weight:400!important;font-size:1.28em!important;line-height:1.2!important;letter-spacing:.01em;
+ display:block!important;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;padding:0 .32em 0 .12em!important;color:transparent!important;
+ background:linear-gradient(100deg,#b8842a,#fff3c4 22%,#e9b949 42%,#fffaf0 50%,#e9b949 58%,#b8842a 80%,#f2d27a)!important;background-size:260% 100%!important;-webkit-background-clip:text!important;background-clip:text!important;animation:zzSweep 4s ease-in-out infinite}
+.slot-id:has(.ns-d10){display:inline-flex!important;align-items:center!important;max-width:100%;min-width:0;position:relative;isolation:isolate;color:#fff;white-space:nowrap}
+.cloud-person .slot-id:has(.ns-d10){overflow:visible!important}
+/* ========== A · 御玺 Art Deco：尖角八边牌 + 两端阶梯金纹 + 菱形号码 ========== */
+.slot-id:has(.ns-d10){gap:.35em!important;padding:.2em 1em .2em .75em!important;border:0!important;border-radius:0!important;background:none!important;box-shadow:none!important;
+ filter:drop-shadow(0 0 .25em rgba(242,193,78,.55)) drop-shadow(0 .12em .2em rgba(30,0,50,.55));animation:zAGlow 3.4s ease-in-out infinite}
+.slot-id:has(.ns-d10)::before{content:"";position:absolute;inset:0;z-index:-2;clip-path:polygon(.6em 0,calc(100% - .6em) 0,100% 50%,calc(100% - .6em) 100%,.6em 100%,0 50%);
+ background:linear-gradient(115deg,#8a5a0e,#fff3c4 18%,#c9962e 34%,#6b4508 50%,#f2d27a 66%,#fff8dc 74%,#a87a1e);background-size:300% 100%;animation:zAFrame 5s ease-in-out infinite}
+.slot-id:has(.ns-d10)::after{content:"";position:absolute;inset:.13em;z-index:-1;clip-path:polygon(.52em 0,calc(100% - .52em) 0,100% 50%,calc(100% - .52em) 100%,.52em 100%,0 50%);
+ background:
+  repeating-linear-gradient(90deg,rgba(242,193,78,.85) 0 1px,transparent 1px 3px) left .55em center/.5em 62% no-repeat,
+  repeating-linear-gradient(90deg,rgba(242,193,78,.85) 0 1px,transparent 1px 3px) right .55em center/.5em 62% no-repeat,
+  linear-gradient(rgba(242,193,78,.55),rgba(242,193,78,.55)) center 18%/calc(100% - 2.6em) 1px no-repeat,
+  linear-gradient(rgba(242,193,78,.55),rgba(242,193,78,.55)) center 82%/calc(100% - 2.6em) 1px no-repeat,
+  radial-gradient(120% 160% at 50% 0,#5a2392,#2a0b4a 58%,#150426)}
+.slot-id:has(.ns-d10) em{position:relative;z-index:1;width:1.45em!important;height:1.45em!important;margin-left:.15em;border-radius:0!important;clip-path:polygon(50% 0,100% 50%,50% 100%,0 50%);
+ background:linear-gradient(135deg,#fff8dc,#f2c14e 40%,#8a5a0e 60%,#f2d27a)!important;color:#2a0b4a!important;font:800 .72em/1 Georgia,serif!important;display:grid!important;place-items:center;font-size:.8em!important}
+.slot-id:has(.ns-d10) .slot-name::after{content:"";position:absolute;inset:0;z-index:2;pointer-events:none;clip-path:polygon(.6em 0,calc(100% - .6em) 0,100% 50%,calc(100% - .6em) 100%,.6em 100%,0 50%);
+ background:linear-gradient(105deg,transparent 40%,rgba(255,250,225,.6) 50%,transparent 60%) no-repeat;background-size:250% 100%;animation:zzShine 4.6s ease-in-out infinite;mix-blend-mode:screen}
+.slot-id:has(.ns-d10):not(:has(em)) .slot-name::before{content:"◆";display:inline-block;margin-right:.28em;font:700 .6em/1 serif;vertical-align:.25em;-webkit-text-fill-color:#f2c14e}
+/* 帝王款（d20，捐款 2B）：B 黑曜标签版式，一次解锁 6 种配色（默认酒红金 d20，另有 d20k/g/n/i/p），在个性 ID 里切换 */
+/* ===== B · 黑曜标签（配色走变量） ===== */
+.slot-name[class*="ns-d20"]{font-family:JGSign,cursive!important;font-weight:400!important;font-size:1.28em!important;line-height:1.2!important;letter-spacing:.01em;
+ display:block!important;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;padding:0 .32em 0 .12em!important;color:transparent!important;position:relative;
+ background:linear-gradient(100deg,var(--m3),var(--m1) 22%,var(--m2) 42%,#fffaf0 50%,var(--m2) 58%,var(--m3) 80%,var(--m2))!important;background-size:260% 100%!important;-webkit-background-clip:text!important;background-clip:text!important;animation:nsD20Sweep 4s ease-in-out infinite}
+.slot-id:has([class*="ns-d20"]){display:inline-flex!important;align-items:center!important;max-width:100%;min-width:0;position:relative;isolation:isolate;white-space:nowrap;
+ gap:.5em!important;padding:0 .85em 0 0!important;border-radius:.2em!important;border:1px solid var(--m2)!important;overflow:visible!important;
+ background:linear-gradient(180deg,var(--b1),var(--b2))!important;
+ box-shadow:inset 0 0 0 2px var(--b2),inset 0 0 0 2.6px color-mix(in srgb,var(--m2) 45%,transparent),0 .2em .6em rgba(0,0,0,.35),0 0 .7em var(--glow)!important;min-height:1.9em}
+.slot-id:has([class*="ns-d20"]) em{align-self:stretch;width:auto!important;height:auto!important;min-width:1.55em;padding:0 .32em;border-radius:.12em 0 0 .12em!important;display:flex!important;flex-direction:column;align-items:center;justify-content:center;
+ background:repeating-linear-gradient(90deg,rgba(255,255,255,.12) 0 1px,transparent 1px 2px),linear-gradient(160deg,var(--m1),var(--m2) 35%,var(--m3) 70%,var(--m2))!important;color:var(--ink)!important;font:italic 800 .78em/1 Georgia,serif!important;
+ box-shadow:inset -1px 0 0 var(--m4),1px 0 0 color-mix(in srgb,var(--m2) 70%,transparent)}
+.slot-id:has([class*="ns-d20"]) em::before{content:"";display:block;width:1em;height:.72em;margin-bottom:.05em;background:var(--ink);
+ -webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 30'%3E%3Cpath d='M3 26 1 7l10 8L20 1l9 14 10-8-2 19Z'/%3E%3Crect x='3' y='24' width='34' height='5' rx='1'/%3E%3C/svg%3E") center/contain no-repeat;
+ mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 30'%3E%3Cpath d='M3 26 1 7l10 8L20 1l9 14 10-8-2 19Z'/%3E%3Crect x='3' y='24' width='34' height='5' rx='1'/%3E%3C/svg%3E") center/contain no-repeat}
+.slot-id:has([class*="ns-d20"])::before,.slot-id:has([class*="ns-d20"])::after{content:"";position:absolute;right:.22em;width:.5em;height:.5em;border:solid var(--m2);pointer-events:none}
+.slot-id:has([class*="ns-d20"])::before{top:.22em;border-width:1.5px 1.5px 0 0}
+.slot-id:has([class*="ns-d20"])::after{bottom:.22em;border-width:0 1.5px 1.5px 0}
+.slot-id:has([class*="ns-d20"]) .slot-name::after{content:"";position:absolute;left:.15em;right:.35em;bottom:.12em;height:1.5px;border-radius:2px;background:linear-gradient(90deg,transparent,var(--m2) 15%,var(--m1) 50%,var(--m2) 85%,transparent);transform-origin:left;animation:nsD20Line 5s cubic-bezier(.5,.05,.3,1) infinite}
+.slot-id:has([class*="ns-d20"]):not(:has(em)){padding-left:.55em!important}
+.slot-id:has([class*="ns-d20"]):not(:has(em)) .slot-name::before{content:"";display:inline-block;width:1em;height:.72em;margin-right:.3em;vertical-align:-.02em;background:linear-gradient(var(--m1),var(--m3));
+ -webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 30'%3E%3Cpath d='M3 26 1 7l10 8L20 1l9 14 10-8-2 19Z'/%3E%3Crect x='3' y='24' width='34' height='5' rx='1'/%3E%3C/svg%3E") center/contain no-repeat;
+ mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 30'%3E%3Cpath d='M3 26 1 7l10 8L20 1l9 14 10-8-2 19Z'/%3E%3Crect x='3' y='24' width='34' height='5' rx='1'/%3E%3C/svg%3E") center/contain no-repeat}
+.slot-id:has(.ns-d20){--b1:#4a0a1c;--b2:#1e020a;--m1:#fff3c4;--m2:#e9b949;--m3:#a87a1e;--m4:#6b4508;--ink:#2a0410;--glow:rgba(220,40,80,.32)}
+.slot-id:has(.ns-d20k){--b1:#1a1a1c;--b2:#050506;--m1:#fff3c4;--m2:#e9b949;--m3:#a87a1e;--m4:#6b4508;--ink:#0b0b0c;--glow:rgba(242,193,78,.28)}
+.slot-id:has(.ns-d20g){--b1:#073a2c;--b2:#021610;--m1:#fff3c4;--m2:#e9b949;--m3:#a87a1e;--m4:#6b4508;--ink:#032018;--glow:rgba(40,200,140,.28)}
+.slot-id:has(.ns-d20n){--b1:#0b1c44;--b2:#030a1c;--m1:#ffffff;--m2:#cfd8e6;--m3:#8592a8;--m4:#4b5568;--ink:#071430;--glow:rgba(110,160,255,.35)}
+.slot-id:has(.ns-d20i){--b1:#fbf7ee;--b2:#ece3cf;--m1:#fff3c4;--m2:#d9a63a;--m3:#9c6f17;--m4:#5e420a;--ink:#2a1c04;--glow:rgba(200,160,70,.35)}
+.slot-id:has(.ns-d20p){--b1:#22083a;--b2:#10031d;--m1:#fff3c4;--m2:#e9b949;--m3:#a87a1e;--m4:#6b4508;--ink:#1c0630;--glow:rgba(150,80,255,.35)}
+.slot-name.ns-d20i{background:linear-gradient(100deg,#7a520e,#c08a24 25%,#5e420a 45%,#d9a63a 52%,#7a520e 62%,#b8842a)!important;background-size:260% 100%!important;-webkit-background-clip:text!important;background-clip:text!important}
+.cloud-person .slot-id:has([class*="ns-d20"]){overflow:visible!important}
+
+.slot-id:has([class*="ns-d20"]){border:1.6px solid transparent!important;
+ background:linear-gradient(180deg,var(--b1),var(--b2)) padding-box,
+  linear-gradient(115deg,var(--m4),var(--m3) 10%,var(--m1) 22%,var(--m2) 32%,var(--m4) 46%,var(--m2) 58%,#fff 66%,var(--m1) 72%,var(--m3) 86%,var(--m4)) border-box!important;
+ background-size:auto,300% 100%!important;animation:nsD20Edge 4.5s ease-in-out infinite;
+ box-shadow:inset 0 0 0 1.5px var(--b2),inset 0 0 0 2.4px color-mix(in srgb,var(--m1) 70%,transparent),inset 0 1px 6px color-mix(in srgb,var(--m1) 18%,transparent),0 .18em .5em rgba(0,0,0,.4),0 0 .8em var(--glow)!important}
+.slot-id:has([class*="ns-d20"]) em{position:relative;overflow:hidden;
+ background:linear-gradient(105deg,transparent 35%,rgba(255,255,255,.85) 48%,rgba(255,255,255,.2) 55%,transparent 62%) 0 0/260% 100% no-repeat,
+  repeating-linear-gradient(90deg,rgba(255,255,255,.16) 0 1px,transparent 1px 2px),
+  linear-gradient(170deg,#fff 0%,var(--m1) 12%,var(--m2) 30%,var(--m4) 50%,var(--m2) 64%,var(--m1) 80%,var(--m3) 100%)!important;
+ animation:nsD20Badge 4.5s ease-in-out infinite;
+ box-shadow:inset 0 1px 0 rgba(255,255,255,.9),inset 0 -1px 0 var(--m4),inset -1px 0 0 var(--m4),inset 1px 0 0 color-mix(in srgb,var(--m1) 80%,transparent),1px 0 0 color-mix(in srgb,var(--m2) 70%,transparent)!important}
+.slot-id:has([class*="ns-d20"]) em::before{filter:drop-shadow(0 1px 0 color-mix(in srgb,var(--m1) 60%,transparent))}
+.slot-name[class*="ns-d20"]{background:linear-gradient(100deg,var(--m4) 0%,var(--m2) 10%,var(--m1) 20%,#fff 26%,var(--m2) 34%,var(--m4) 46%,var(--m3) 54%,var(--m1) 64%,#fff 70%,var(--m2) 78%,var(--m4) 92%,var(--m3))!important;background-size:240% 100%!important;
+ -webkit-background-clip:text!important;background-clip:text!important;filter:drop-shadow(0 1px 0 rgba(0,0,0,.55)) drop-shadow(0 0 .12em color-mix(in srgb,var(--m2) 45%,transparent))}
+.slot-id:has([class*="ns-d20"])::before,.slot-id:has([class*="ns-d20"])::after{border-color:var(--m1);filter:drop-shadow(0 0 1.5px var(--m2)) drop-shadow(0 1px 0 rgba(0,0,0,.5))}
+.slot-id:has([class*="ns-d20"])::before{border-width:2px 2px 0 0}
+.slot-id:has([class*="ns-d20"])::after{border-width:0 2px 2px 0}
+.slot-id:has([class*="ns-d20"]) .slot-name::after{height:2px;background:linear-gradient(90deg,transparent,var(--m3) 10%,var(--m1) 30%,#fff 50%,var(--m1) 70%,var(--m3) 90%,transparent);box-shadow:0 0 4px color-mix(in srgb,var(--m2) 70%,transparent)}
+/* 象牙白：浅底上金字要更深更重 */
+.slot-name.ns-d20i{background:linear-gradient(100deg,#4a3208,#9c6f17 12%,#e9b949 22%,#fff3c4 27%,#b8842a 36%,#4a3208 48%,#7a520e 56%,#d9a63a 66%,#fff3c4 71%,#9c6f17 80%,#4a3208 94%)!important;background-size:240% 100%!important;-webkit-background-clip:text!important;background-clip:text!important;filter:drop-shadow(0 1px 0 rgba(255,255,255,.7))}
+.sw-d20{--b1:#4a0a1c;--b2:#1e020a;--m2:#e9b949}
+.sw-d20k{--b1:#1a1a1c;--b2:#050506;--m2:#e9b949}
+.sw-d20g{--b1:#073a2c;--b2:#021610;--m2:#e9b949}
+.sw-d20n{--b1:#0b1c44;--b2:#030a1c;--m2:#cfd8e6}
+.sw-d20i{--b1:#fbf7ee;--b2:#ece3cf;--m2:#d9a63a}
+.sw-d20p{--b1:#22083a;--b2:#10031d;--m2:#e9b949}

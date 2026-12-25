@@ -55,8 +55,8 @@ function pack(R,n=5){
  c.lineWidth=2;c.strokeStyle=PAPER;c.beginPath();c.moveTo(0,yl(0)-1);c.lineTo(PW,yl(PW)-1);c.stroke();
  c.lineWidth=3;c.strokeStyle=HOT;c.beginPath();c.moveTo(0,yl(0)+6);c.lineTo(PW,yl(PW)+6);c.stroke();
  // ⟦guild_en⟧ 大字：白到浅灰，底部红色描影
- c.font=`80px ${F}`;sp(c,1);c.fillStyle=DEEP;c.fillText('⟦guild_en⟧',EX+1,276+3);
- g=c.createLinearGradient(0,220,0,276);g.addColorStop(0,'#ffffff');g.addColorStop(.55,PAPER);g.addColorStop(1,'#c9c3bd');c.fillStyle=g;c.fillText('⟦guild_en⟧',EX,276);
+ c.font=`80px ${F}`;sp(c,1);c.fillStyle=DEEP;c.fillText('⟦guild_en⟧',EX+1,276+3,PW-28);
+ g=c.createLinearGradient(0,220,0,276);g.addColorStop(0,'#ffffff');g.addColorStop(.55,PAPER);g.addColorStop(1,'#c9c3bd');c.fillStyle=g;c.fillText('⟦guild_en⟧',EX,276,PW-28);
  c.font=`15px ${F}`;sp(c,7);c.fillStyle=HOT;c.fillText('BATTLE CARDS',EX+3,298);
  // 稀有度四点 + 季度
  const pip=['#8d949b','#e8ecef','#b86bff',HOT];pip.forEach((col,i)=>{const x=EX-21+i*14,y=314;c.fillStyle=col;c.beginPath();c.moveTo(x,y-4);c.lineTo(x+4,y);c.lineTo(x,y+4);c.lineTo(x-4,y);c.closePath();c.fill()});

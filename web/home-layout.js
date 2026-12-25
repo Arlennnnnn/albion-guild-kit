@@ -30,7 +30,7 @@
   if(!on)return;
   const mq=matchMedia('(min-width:1024px)');
   const make=(id,html,cls)=>{const e=document.createElement('div');e.id=id;if(cls)e.className=cls;if(html)e.innerHTML=html;document.body.appendChild(e);return e};
-  const sb=make('pcSb','<div class="pc-logo notranslate" translate="no" lang="en" aria-label="⟦guild_en⟧">⟦guild_en⟧</div><div class="pc-sub">GUILD</div><div class="pc-me" id="pcMe"></div>');
+  const sb=make('pcSb','<div style="font-size:'+Math.min(52,Math.max(15,Math.floor(290/'⟦guild_en⟧'.length)))+'px" class="pc-logo notranslate" translate="no" lang="en" aria-label="⟦guild_en⟧">⟦guild_en⟧</div><div class="pc-sub">GUILD</div><div class="pc-me" id="pcMe"></div>');
   const slab=make('pcSlab'),sweep=make('pcSweep'),ret=make('pcRet','<i></i><i></i><i></i><i></i>');
   let lastHref=null;
   const place=()=>{

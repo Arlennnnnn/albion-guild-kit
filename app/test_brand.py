@@ -33,6 +33,17 @@ class BrandTests(unittest.IsolatedAsyncioTestCase):
                 self.assertEqual((await client.get('/', headers={'Host': 'evil.example'})).status, 403)
                 self.assertEqual((await client.get('/../config.toml', headers=headers)).status, 404)
 
+    async def test_island_is_served_with_the_configured_guild_name(self):
+        web = Path(brand.__file__).resolve().parent.parent / 'web'
+        assets = set(json.loads((web / 'assets.json').read_text('utf-8')))
+        self.assertFalse([n for n in assets if n.startswith('island/island6/ic/')])      # 游戏图标不随项目分发
+        async with TestClient(TestServer(create_app(web, assets, 'http://127.0.0.1:18799'))) as client:
+            headers = {'Host': '127.0.0.1:18799'}
+            page = await client.get('/island/', headers=headers)
+            self.assertIn('<title>%s公会岛' % brand.VALUES['guild'], await page.text())
+            for name in ('island6/main.js', 'island6/panels.js', 'surf/isle.js', 'surf/surfer.bin', 'three.module.min.js', 'island6/cloud0.webp'):
+                self.assertEqual((await client.get('/island/' + name, headers=headers)).status, 200, name)
+
     def test_plain_http_is_only_for_this_computer(self):
         for url in ('http://example.com', 'http://127.0.0.1.evil.com:80', 'https://a.com/'):
             with self.assertRaises(ValueError):

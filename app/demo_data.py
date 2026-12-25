@@ -1,10 +1,12 @@
 """演示模式的虚构公会：成员、绑定和几场战报全部是编的。"""
+from datetime import datetime, timedelta, timezone
 import json
 import random
 import secrets
 import time
 
 import brand
+import card_packs
 import mass_assets
 from member_portal import password_hash
 
@@ -49,4 +51,18 @@ def seed(dash):
     for battle in battles:
         dash.albion.archive.capture(battle)
         dash.albion.history.index(battle)
+    card_packs.save_settings(db, 2_000_000, 5, True, staff_only=False)      # 战卡默认只给管理员看，演示里打开
+    signup(dash.mass)
     return password
+
+
+def signup(mass):
+    """没有开放中的 MASS 时，发一场明晚的（两个场次），让一部分虚构成员先报上名。"""
+    now = datetime.now(timezone(timedelta(hours=8)))      # 活动的开始时间按北京时间存
+    if any(a['start'] > now.strftime('%Y-%m-%dT%H:%M') for a in mass.overview()['activities']):
+        return
+    day = now + timedelta(days=1)
+    made = mass.publish(day.month, day.day, '21:00', 'builtin', 2, '集合点', second_time='22:30')
+    keys = [row['key'] for row in mass.activity(made['ids'][0])['rows'] if not row['member']]
+    for name, key in list(zip(NAMES[1:], keys[::2])):      # Aria 不报，留给试用的人自己点
+        mass.member_signup_multi(made['ids'], key, name)

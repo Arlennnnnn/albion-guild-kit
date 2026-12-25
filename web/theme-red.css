@@ -1,4 +1,4 @@
-/* ⟦guild_en⟧ red theme: colour and surface only. Layout stays in style.css / visual-system.css. */
+/* GuildDisplay red theme: colour and surface only. Layout stays in style.css / visual-system.css. */
 :root{color-scheme:light;--ink:#18181b;--muted:#75757b;--paper:#fff;--line:#e6e3de;--red:#dc2f36;--action:#dc2f36;--cobalt:#18181b;--lime:#e8a91c;--metal-bg:#f3f1ee;
  --r:#dc2f36;--r-d:#b3202a;--r-t:#fdeceb;--k:#18181b;--page:#f3f1ee;--soft:#faf9f7;--bd:#e6e3de;--bd2:#d9d5ce;--mid:#55555b}
 *{scrollbar-color:#c9c5be var(--page)}html,body{background:var(--page);color:var(--k)}::selection{background:var(--r);color:#fff}:focus-visible{outline-color:var(--r)}input,textarea{caret-color:var(--r)}
@@ -796,8 +796,8 @@ html[data-pc] #view:has(.battle-duo) .guild-war-summary{grid-column:1;grid-row:4
 html[data-pc] #view:has(.battle-duo)>.battle-groups{grid-column:1;grid-row:5;overflow:auto}
 html[data-pc] #view:has(.battle-duo)>:nth-child(6){grid-column:3;grid-row:3/5;overflow:auto}
 html[data-pc] #view:has(.battle-duo)>.wt{grid-column:3;grid-row:5;overflow:auto}
-html[data-pc] #view:has(.battle-duo)>:nth-child(8){grid-column:2;grid-row:3/6;display:flex;flex-direction:column;overflow:hidden}
-html[data-pc] #view:has(.battle-duo)>:nth-child(8) #realBattleRows{flex:1 1 0;min-height:0;overflow-y:auto}
+html[data-pc] #view:has(.battle-duo)>:nth-child(n+7):not(.wt){grid-column:2;grid-row:3/6;display:flex;flex-direction:column;overflow:hidden}
+html[data-pc] #view:has(.battle-duo)>:nth-child(n+7):not(.wt) #realBattleRows{flex:1 1 0;min-height:0;overflow-y:auto}
 /* 海报粗线卡片 */
 html[data-pc] #view:has(.battle-duo) .personal-war-summary,
 html[data-pc] #view:has(.battle-duo) .guild-war-summary,
@@ -805,7 +805,7 @@ html[data-pc] #view:has(.battle-duo)>.battle-groups,
 html[data-pc] #view:has(.battle-duo)>.battle-controls,
 html[data-pc] #view:has(.battle-duo)>:nth-child(6),
 html[data-pc] #view:has(.battle-duo)>.wt,
-html[data-pc] #view:has(.battle-duo)>:nth-child(8){background:#fff;border:2px solid #0e0e11!important;box-shadow:4px 4px 0 #0e0e11!important;border-radius:4px!important}
+html[data-pc] #view:has(.battle-duo)>:nth-child(n+7):not(.wt){background:#fff;border:2px solid #0e0e11!important;box-shadow:4px 4px 0 #0e0e11!important;border-radius:4px!important}
 
 /* MASS 报名页：一屏放下所有队伍（方案A 四列并排，不滚动） */
 html[data-pc] #view:has(.pc-teams){--prow:clamp(24px,calc((100vh - 292px)/20),42px);display:flex!important;flex-direction:column;gap:8px;max-width:none;height:auto;min-height:calc(100vh - 80px);padding:10px 12px 12px}
@@ -926,12 +926,12 @@ html[data-pc] #view:has(.battle-duo) .battle-group-grid{display:grid!important;g
 html[data-pc] #view:has(.battle-duo) .battle-group-card{padding:8px 10px!important}
 html[data-pc] #view:has(.battle-duo) .battle-group-card h3{margin:0 0 2px;font-size:13px}
 html[data-pc] #view:has(.battle-duo)>:nth-child(6){padding:10px 12px!important}
-html[data-pc] #view:has(.battle-duo)>:nth-child(6) h2,html[data-pc] #view:has(.battle-duo)>.wt h2,html[data-pc] #view:has(.battle-duo)>:nth-child(8)>h2{margin:0 0 6px;font-size:15px}
+html[data-pc] #view:has(.battle-duo)>:nth-child(6) h2,html[data-pc] #view:has(.battle-duo)>.wt h2,html[data-pc] #view:has(.battle-duo)>:nth-child(n+7):not(.wt)>h2{margin:0 0 6px;font-size:15px}
 html[data-pc] #view:has(.battle-duo) .battle-weapon-row{padding:6px 8px!important;min-height:0!important}
 html[data-pc] #view:has(.battle-duo) .battle-weapon-row img{width:26px!important;height:26px!important}
 html[data-pc] #view:has(.battle-duo)>:nth-child(6) .hint{display:none}
 html[data-pc] #view:has(.battle-duo)>.wt{padding:10px 12px!important}
-html[data-pc] #view:has(.battle-duo)>:nth-child(8){padding:10px 12px!important}
+html[data-pc] #view:has(.battle-duo)>:nth-child(n+7):not(.wt){padding:10px 12px!important}
 html[data-pc] #view:has(.battle-duo) #battleMergeControls{margin:0 0 6px!important}
 html[data-pc] #view:has(.battle-duo) .bd-merge-toolbar{display:flex!important;flex-wrap:wrap;align-items:center;gap:6px!important}
 html[data-pc] #view:has(.battle-duo) .bd-merge-toolbar button{height:28px!important;min-height:0!important;padding:0 10px!important;font-size:12px}

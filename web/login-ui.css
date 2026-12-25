@@ -1,4 +1,4 @@
-/* 登录：整屏⟦guild⟧红，开场像片头——红底闪过一排排 ⟦guild_en⟧，随后白色标志定格，表单淡入。 */
+/* 登录：整屏⟦guild⟧红，开场像片头——红底闪过一排排 GuildDisplay，随后白色标志定格，表单淡入。 */
 body[data-auth="out"]{background:#c8242c}
 body[data-auth="out"] header,body[data-auth="out"] #siteSyncStatus,body[data-auth="out"] #demoBanner,body[data-auth="out"] #nav{display:none}
 body[data-auth="out"] main{max-width:none;padding:0;margin:0}
