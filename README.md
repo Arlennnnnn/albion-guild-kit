@@ -1,5 +1,7 @@
 # Albion Guild Kit
 
+中文 | [English](README.en.md)
+
 《阿尔比恩 Online》公会管理系统：KOOK / Discord 机器人、管理后台、成员网站。
 
 **现状：测试版。** 从一个亚服公会长期在用的系统整理而来；这份开源版还没有在真实的 KOOK / Discord 服务器和 Linux 上完整跑过，先用 `main.py demo` 试，再接自己的公会。
@@ -36,7 +38,7 @@ python -m venv .venv
    再把你们 KOOK 服务器的 ID 填进 `[kook] server_id`（KOOK 设置里打开开发者模式，右键服务器图标可以复制）。**必填**：机器人只听这个服务器的命令，别人把它拉进自己的服务器也用不了
 3. `python main.py check`，没有报错再运行 `python main.py run`
 4. 后台地址在 `data/打开公会后台.url` 里，只有本机能打开。进后台后先同步公会名册
-5. 要用 Discord，填好 `[discord]` 后另开一个窗口运行 `python main.py discord`
+5. 要用 Discord，先在 [Discord 开发者后台](https://discord.com/developers/applications) 建机器人并打开 **Message Content Intent**，填好 `[discord]` 后另开一个窗口运行 `python main.py discord`
 
 ## 放到服务器上
 
@@ -58,6 +60,7 @@ proxy_set_header X-Forwarded-For $remote_addr;
 
 ## 已知限制
 
+- 目前必须有 KOOK：后台和成员站由 KOOK 机器人的进程启动，只用 Discord 的公会暂时跑不了整套，Discord 只能作为第二个机器人
 - 只有亚服经过长期实际使用，欧服和美服的接口地址已写好但没有实测
 - 出勤口径按大型公会战设定（整场至少 100 人、本公会至少 20 人），在 `app/zvz_policy.py` 里改
 - 公会岛只在电脑上开放，要能用 WebGL 2 的显卡；手机和平板自动用经典版。划船成绩由浏览器上报，只适合当荣誉榜，别拿来发奖
